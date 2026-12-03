@@ -1,0 +1,76 @@
+{
+  "capturedAt": "2026-12-03T20:02:45.025435+01:00",
+  "gameId": "V75_2026-12-05_6_5",
+  "sources": [
+    {
+      "name": "Travia omgångsanalys",
+      "url": "https://travia.se/v75/aby-2026-12-05",
+      "capturedAt": "2026-12-03T19:02:45.059317+00:00",
+      "status": "captured_public_page",
+      "evidenceFile": "source-evidence.json",
+      "strictOrderedTop3": false,
+      "spike": {
+        "leg": 2,
+        "number": 3,
+        "name": "Prince Harry"
+      },
+      "outsider": {
+        "leg": 4,
+        "number": 10,
+        "name": "Do it Dorothy"
+      },
+      "overplayed": {
+        "leg": 5,
+        "number": 2,
+        "name": "Five Billion"
+      },
+      "publicationTimeText": "Uppdaterad 19:53, observerat i webbkällan",
+      "note": "Oordnade grupper; höjdpunkter verifierade i webbkällan vid denna körning.",
+      "originalResponseSha256": "09fcfe4f965501c4d5a06bf2644ce01ce1fe10a1f2114f7a182c2927d9d99f7e"
+    },
+    {
+      "name": "Tipper Trav",
+      "url": "https://tippertrav.se/",
+      "capturedAt": "2026-12-03T19:02:51.714972+00:00",
+      "status": "captured_public_page",
+      "evidenceFile": "source-evidence.json",
+      "strictOrderedTop3": false,
+      "note": "Offentligt system, inga spel lagda. Numeriska index har inte normaliserats till strikt topp tre i denna observation.",
+      "originalResponseSha256": "690aeb0377f339e9f686a34e3599e39d44040ec74a8bd1f47fafd79c40613add"
+    },
+    {
+      "name": "Travtips AI",
+      "url": "https://travtips.ai/sv/tips/v75",
+      "capturedAt": "2026-12-03T19:02:57.482481+00:00",
+      "status": "captured_public_page",
+      "evidenceFile": "source-evidence.json",
+      "strictOrderedTop3": false,
+      "note": "Aktuell strikt Åby-ranking kunde inte verifieras; webbsvaren visade blandad aktualitet.",
+      "originalResponseSha256": "ff19d5d3eafc78fd9752e3ea65c32d197b0cd3407139be56364a9287353647ff"
+    },
+    {
+      "name": "Travmaskinen",
+      "status": "current_prediction_not_captured"
+    },
+    {
+      "name": "V46",
+      "status": "current_prediction_not_captured"
+    },
+    {
+      "name": "Travia AI",
+      "status": "current_prediction_not_captured"
+    },
+    {
+      "name": "Travtipsaren",
+      "status": "current_prediction_not_captured"
+    },
+    {
+      "name": "ATG Elli",
+      "status": "current_prediction_not_captured"
+    },
+    {
+      "name": "Simsalabim Heat Rank",
+      "status": "current_prediction_not_captured"
+    }
+  ]
+}

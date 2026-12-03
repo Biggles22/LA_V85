@@ -1,0 +1,26 @@
+{
+  "sources": [
+    {
+      "name": "Travia omgångsanalys",
+      "url": "https://travia.se/v75/aby-2026-12-05",
+      "capturedAt": "2026-12-03T19:02:45.059317+00:00",
+      "sha256": "09fcfe4f965501c4d5a06bf2644ce01ce1fe10a1f2114f7a182c2927d9d99f7e",
+      "note": "Oordnade grupper; höjdpunkter verifierade i webbkällan vid denna körning."
+    },
+    {
+      "name": "Tipper Trav",
+      "url": "https://tippertrav.se/",
+      "capturedAt": "2026-12-03T19:02:51.714972+00:00",
+      "sha256": "690aeb0377f339e9f686a34e3599e39d44040ec74a8bd1f47fafd79c40613add",
+      "note": "Offentligt system, inga spel lagda. Numeriska index har inte normaliserats till strikt topp tre i denna observation."
+    },
+    {
+      "name": "Travtips AI",
+      "url": "https://travtips.ai/sv/tips/v75",
+      "capturedAt": "2026-12-03T19:02:57.482481+00:00",
+      "sha256": "ff19d5d3eafc78fd9752e3ea65c32d197b0cd3407139be56364a9287353647ff",
+      "note": "Aktuell strikt Åby-ranking kunde inte verifieras; webbsvaren visade blandad aktualitet."
+    }
+  ],
+  "note": "Normalized attributable evidence only; full third-party pages are not redistributed."
+}
