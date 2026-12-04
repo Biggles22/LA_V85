@@ -1,0 +1,207 @@
+{
+  "comparedAt": "2026-12-04T20:04:24.814726+01:00",
+  "changes": [
+    {
+      "leg": 1,
+      "number": 2,
+      "name": "Lucky Silver",
+      "type": "pct",
+      "before": 45.35,
+      "after": 41.45
+    },
+    {
+      "leg": 1,
+      "number": 6,
+      "name": "Graces Bird",
+      "type": "pct",
+      "before": 17.56,
+      "after": 19.5
+    },
+    {
+      "leg": 1,
+      "number": 10,
+      "name": "Selmina Venit",
+      "type": "scratched",
+      "before": false,
+      "after": true
+    },
+    {
+      "leg": 1,
+      "number": 11,
+      "name": "Dats Bella",
+      "type": "pct",
+      "before": 4.04,
+      "after": 5.61
+    },
+    {
+      "leg": 2,
+      "number": 3,
+      "name": "Prince Harry",
+      "type": "pct",
+      "before": 60.78,
+      "after": 64.27
+    },
+    {
+      "leg": 2,
+      "number": 11,
+      "name": "Halina S.H.",
+      "type": "pct",
+      "before": 15.63,
+      "after": 13.68
+    },
+    {
+      "leg": 3,
+      "number": 2,
+      "name": "Karat River",
+      "type": "pct",
+      "before": 20.02,
+      "after": 24.47
+    },
+    {
+      "leg": 3,
+      "number": 10,
+      "name": "Boscha Diablo",
+      "type": "pct",
+      "before": 39.81,
+      "after": 38.51
+    },
+    {
+      "leg": 4,
+      "number": 1,
+      "name": "Frances Will",
+      "type": "pct",
+      "before": 31.57,
+      "after": 28.38
+    },
+    {
+      "leg": 4,
+      "number": 2,
+      "name": "Älvdans",
+      "type": "pct",
+      "before": 3.84,
+      "after": 4.89
+    },
+    {
+      "leg": 4,
+      "number": 11,
+      "name": "Masters DunderBeda",
+      "type": "pct",
+      "before": 21.94,
+      "after": 23.68
+    },
+    {
+      "leg": 4,
+      "number": 15,
+      "name": "Popup Pellini",
+      "type": "pct",
+      "before": 4.3,
+      "after": 5.38
+    },
+    {
+      "leg": 5,
+      "number": 1,
+      "name": "Eugenius Face",
+      "type": "pct",
+      "before": 13.44,
+      "after": 16.3
+    },
+    {
+      "leg": 5,
+      "number": 2,
+      "name": "Five Billion",
+      "type": "pct",
+      "before": 33.97,
+      "after": 27.56
+    },
+    {
+      "leg": 5,
+      "number": 6,
+      "name": "Martin Palema",
+      "type": "pct",
+      "before": 26.06,
+      "after": 29.18
+    },
+    {
+      "leg": 5,
+      "number": 9,
+      "name": "Pauhunri Boko",
+      "type": "pct",
+      "before": 7.01,
+      "after": 8.24
+    },
+    {
+      "leg": 6,
+      "number": 5,
+      "name": "Headstrong",
+      "type": "pct",
+      "before": 15.27,
+      "after": 14.16
+    },
+    {
+      "leg": 6,
+      "number": 6,
+      "name": "Neil Jung",
+      "type": "pct",
+      "before": 45.82,
+      "after": 48.98
+    },
+    {
+      "leg": 6,
+      "number": 10,
+      "name": "Superstitious",
+      "type": "scratched",
+      "before": false,
+      "after": true
+    },
+    {
+      "leg": 6,
+      "number": 11,
+      "name": "Kung Fu Dot Com",
+      "type": "pct",
+      "before": 16.58,
+      "after": 19.9
+    },
+    {
+      "leg": 7,
+      "number": 2,
+      "name": "Langli",
+      "type": "pct",
+      "before": 4.37,
+      "after": 6.68
+    },
+    {
+      "leg": 7,
+      "number": 3,
+      "name": "Xanthis J.R.",
+      "type": "pct",
+      "before": 2.17,
+      "after": 3.68
+    },
+    {
+      "leg": 7,
+      "number": 6,
+      "name": "Ugalli",
+      "type": "pct",
+      "before": 39.47,
+      "after": 33.99
+    },
+    {
+      "leg": 7,
+      "number": 10,
+      "name": "Mr Carnation",
+      "type": "scratched",
+      "before": false,
+      "after": true
+    },
+    {
+      "leg": 7,
+      "number": 12,
+      "name": "Godfather",
+      "type": "pct",
+      "before": 20.4,
+      "after": 23.35
+    }
+  ],
+  "previousTurnoverSEK": 2290559.0,
+  "turnoverSEK": 7883867.0
+}

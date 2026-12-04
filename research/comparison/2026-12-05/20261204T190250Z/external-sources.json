@@ -1,0 +1,543 @@
+{
+  "gameId": "V75_2026-12-05_6_5",
+  "sources": [
+    {
+      "name": "Travia omgångsanalys",
+      "url": "https://travia.se/v75/aby-2026-12-05",
+      "capturedAt": "2026-12-04T19:05:51+00:00",
+      "status": "public_partial_unordered",
+      "attempts": [
+        {
+          "name": "Travia omgångsanalys",
+          "url": "https://travia.se/v75/aby-2026-12-05",
+          "capturedAt": "2026-12-04T19:04:24.853316+00:00",
+          "status": "capture_failed",
+          "error": "HTTPError"
+        }
+      ],
+      "captureMethod": "web retrieval",
+      "publicationTimeText": "Uppdaterad 19:57",
+      "strictOrderedTop3": false,
+      "highlights": [
+        {
+          "type": "spike",
+          "leg": 2,
+          "number": 3,
+          "name": "Prince Harry"
+        },
+        {
+          "type": "outsider",
+          "leg": 4,
+          "number": 10,
+          "name": "Do it Dorothy"
+        },
+        {
+          "type": "overplayed",
+          "leg": 5,
+          "number": 2,
+          "name": "Five Billion"
+        }
+      ],
+      "evidence": {
+        "url": "https://travia.se/v75/aby-2026-12-05",
+        "retrievalReference": "turn527803866view0",
+        "note": "Offentliga höjdpunkter från rätt daterad Åby-sida. A/B/C-grupper är oordnade; inga kontolåsta grupper har öppnats."
+      }
+    },
+    {
+      "name": "Tipper Trav",
+      "url": "https://tippertrav.se/",
+      "capturedAt": "2026-12-04T19:04:35.094235+00:00",
+      "responseSha256": "e6d428f2cfdeab4b0feaef26c77755162b30de6d2a849fdfcd5b484bed2c1d9c",
+      "status": "public_numeric_index",
+      "publishedAt": null,
+      "races": [
+        {
+          "leg": 1,
+          "raceId": "2026-12-05_6_5",
+          "firstChoice": 2,
+          "top3": [
+            2,
+            6,
+            5
+          ],
+          "indices": [
+            {
+              "number": 2,
+              "index": 77.0
+            },
+            {
+              "number": 6,
+              "index": 46.0
+            },
+            {
+              "number": 5,
+              "index": 43.0
+            },
+            {
+              "number": 3,
+              "index": 34.0
+            },
+            {
+              "number": 1,
+              "index": 32.0
+            },
+            {
+              "number": 11,
+              "index": 30.0
+            },
+            {
+              "number": 4,
+              "index": 26.0
+            },
+            {
+              "number": 9,
+              "index": 20.0
+            },
+            {
+              "number": 7,
+              "index": 19.0
+            },
+            {
+              "number": 8,
+              "index": 17.0
+            },
+            {
+              "number": 12,
+              "index": 11.0
+            }
+          ],
+          "strictOrderedTop3Eligible": true
+        },
+        {
+          "leg": 2,
+          "raceId": "2026-12-05_6_6",
+          "firstChoice": 3,
+          "top3": [
+            3,
+            11,
+            4
+          ],
+          "indices": [
+            {
+              "number": 3,
+              "index": 78.0
+            },
+            {
+              "number": 11,
+              "index": 35.0
+            },
+            {
+              "number": 4,
+              "index": 28.0
+            },
+            {
+              "number": 1,
+              "index": 26.0
+            },
+            {
+              "number": 13,
+              "index": 25.0
+            },
+            {
+              "number": 2,
+              "index": 23.0
+            },
+            {
+              "number": 15,
+              "index": 22.0
+            },
+            {
+              "number": 5,
+              "index": 20.0
+            },
+            {
+              "number": 14,
+              "index": 20.0
+            },
+            {
+              "number": 6,
+              "index": 19.0
+            },
+            {
+              "number": 12,
+              "index": 16.0
+            },
+            {
+              "number": 8,
+              "index": 14.0
+            },
+            {
+              "number": 10,
+              "index": 14.0
+            },
+            {
+              "number": 9,
+              "index": 12.0
+            },
+            {
+              "number": 7,
+              "index": 9.0
+            }
+          ],
+          "strictOrderedTop3Eligible": true
+        },
+        {
+          "leg": 3,
+          "raceId": "2026-12-05_6_7",
+          "firstChoice": 10,
+          "top3": [
+            10,
+            2,
+            9
+          ],
+          "indices": [
+            {
+              "number": 10,
+              "index": 79.0
+            },
+            {
+              "number": 2,
+              "index": 39.0
+            },
+            {
+              "number": 9,
+              "index": 37.0
+            },
+            {
+              "number": 1,
+              "index": 23.0
+            },
+            {
+              "number": 12,
+              "index": 18.0
+            },
+            {
+              "number": 3,
+              "index": 16.0
+            },
+            {
+              "number": 7,
+              "index": 15.0
+            },
+            {
+              "number": 11,
+              "index": 15.0
+            },
+            {
+              "number": 5,
+              "index": 13.0
+            },
+            {
+              "number": 6,
+              "index": 10.0
+            },
+            {
+              "number": 4,
+              "index": 9.0
+            },
+            {
+              "number": 8,
+              "index": 7.0
+            }
+          ],
+          "strictOrderedTop3Eligible": true
+        },
+        {
+          "leg": 4,
+          "raceId": "2026-12-05_6_8",
+          "firstChoice": 11,
+          "top3": [
+            11,
+            1,
+            12
+          ],
+          "indices": [
+            {
+              "number": 11,
+              "index": 72.0
+            },
+            {
+              "number": 1,
+              "index": 62.0
+            },
+            {
+              "number": 12,
+              "index": 48.0
+            },
+            {
+              "number": 2,
+              "index": 44.0
+            },
+            {
+              "number": 7,
+              "index": 37.0
+            },
+            {
+              "number": 10,
+              "index": 34.0
+            },
+            {
+              "number": 9,
+              "index": 33.0
+            },
+            {
+              "number": 14,
+              "index": 33.0
+            },
+            {
+              "number": 5,
+              "index": 32.0
+            },
+            {
+              "number": 15,
+              "index": 32.0
+            },
+            {
+              "number": 13,
+              "index": 25.0
+            },
+            {
+              "number": 3,
+              "index": 23.0
+            },
+            {
+              "number": 4,
+              "index": 18.0
+            },
+            {
+              "number": 8,
+              "index": 12.0
+            },
+            {
+              "number": 6,
+              "index": 9.0
+            }
+          ],
+          "strictOrderedTop3Eligible": true
+        },
+        {
+          "leg": 5,
+          "raceId": "2026-12-05_6_9",
+          "firstChoice": 6,
+          "top3": [
+            6,
+            2,
+            1
+          ],
+          "indices": [
+            {
+              "number": 6,
+              "index": 72.0
+            },
+            {
+              "number": 2,
+              "index": 66.0
+            },
+            {
+              "number": 1,
+              "index": 54.0
+            },
+            {
+              "number": 5,
+              "index": 52.0
+            },
+            {
+              "number": 9,
+              "index": 36.0
+            },
+            {
+              "number": 11,
+              "index": 25.0
+            },
+            {
+              "number": 4,
+              "index": 24.0
+            },
+            {
+              "number": 7,
+              "index": 23.0
+            },
+            {
+              "number": 10,
+              "index": 23.0
+            },
+            {
+              "number": 8,
+              "index": 14.0
+            },
+            {
+              "number": 12,
+              "index": 13.0
+            },
+            {
+              "number": 3,
+              "index": 12.0
+            }
+          ],
+          "strictOrderedTop3Eligible": true
+        },
+        {
+          "leg": 6,
+          "raceId": "2026-12-05_6_10",
+          "firstChoice": 6,
+          "top3": [
+            6,
+            11,
+            4
+          ],
+          "indices": [
+            {
+              "number": 6,
+              "index": 79.0
+            },
+            {
+              "number": 11,
+              "index": 62.0
+            },
+            {
+              "number": 4,
+              "index": 46.0
+            },
+            {
+              "number": 5,
+              "index": 36.0
+            },
+            {
+              "number": 13,
+              "index": 31.0
+            },
+            {
+              "number": 12,
+              "index": 23.0
+            },
+            {
+              "number": 8,
+              "index": 19.0
+            },
+            {
+              "number": 14,
+              "index": 19.0
+            },
+            {
+              "number": 1,
+              "index": 17.0
+            },
+            {
+              "number": 2,
+              "index": 13.0
+            },
+            {
+              "number": 3,
+              "index": 13.0
+            }
+          ],
+          "strictOrderedTop3Eligible": true
+        },
+        {
+          "leg": 7,
+          "raceId": "2026-12-05_6_11",
+          "firstChoice": 6,
+          "top3": [
+            6,
+            2,
+            12
+          ],
+          "indices": [
+            {
+              "number": 6,
+              "index": 74.0
+            },
+            {
+              "number": 2,
+              "index": 60.0
+            },
+            {
+              "number": 12,
+              "index": 57.0
+            },
+            {
+              "number": 3,
+              "index": 33.0
+            },
+            {
+              "number": 5,
+              "index": 32.0
+            },
+            {
+              "number": 8,
+              "index": 28.0
+            },
+            {
+              "number": 11,
+              "index": 28.0
+            },
+            {
+              "number": 7,
+              "index": 27.0
+            },
+            {
+              "number": 14,
+              "index": 26.0
+            },
+            {
+              "number": 15,
+              "index": 25.0
+            },
+            {
+              "number": 13,
+              "index": 22.0
+            },
+            {
+              "number": 1,
+              "index": 17.0
+            },
+            {
+              "number": 9,
+              "index": 15.0
+            },
+            {
+              "number": 4,
+              "index": 10.0
+            }
+          ],
+          "strictOrderedTop3Eligible": true
+        }
+      ],
+      "note": "Olösta ties ger ingen strikt topp tre; numeriskt index är inte kalibrerad vinstchans."
+    },
+    {
+      "name": "Travtips AI",
+      "url": "https://travtips.ai/sv/tips/v75",
+      "capturedAt": "2026-12-04T19:04:41.418709+00:00",
+      "responseSha256": "2c41a2dd67fa241d8284e832112fa5e5cd17992b28aeffc1c7ac1d8baef870e8",
+      "status": "current_prediction_not_verified",
+      "publishedAt": null,
+      "note": "Aktuell strikt Åby-ranking kunde inte verifieras; inga äldre förstaval återanvänds."
+    },
+    {
+      "name": "Travmaskinen",
+      "status": "current_prediction_not_captured"
+    },
+    {
+      "name": "V46",
+      "status": "current_prediction_not_captured"
+    },
+    {
+      "name": "Travia AI",
+      "status": "current_prediction_not_captured"
+    },
+    {
+      "name": "Travtipsaren",
+      "status": "current_prediction_not_captured"
+    },
+    {
+      "name": "ATG Elli",
+      "status": "current_prediction_not_captured"
+    },
+    {
+      "name": "Simsalabim Heat Rank",
+      "status": "current_prediction_not_captured"
+    }
+  ]
+}

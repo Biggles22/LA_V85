@@ -1,0 +1,63 @@
+"""Capture normalized public evidence; never redistribute third-party pages."""
+import datetime as dt
+import hashlib
+import re
+import urllib.request
+from html.parser import HTMLParser
+
+class Tables(HTMLParser):
+    def __init__(self):
+        super().__init__();self.tables=[];self.rows=None;self.row=None;self.cell=None;self.text=[]
+    def handle_starttag(self,tag,attrs):
+        if tag=='table':self.rows=[]
+        if tag=='tr':self.row=[]
+        if tag in ('td','th'):self.cell=[]
+    def handle_data(self,value):
+        self.text.append(value)
+        if self.cell is not None:self.cell.append(value)
+    def handle_endtag(self,tag):
+        if tag in ('td','th') and self.cell is not None:
+            if self.row is not None:self.row.append(' '.join(' '.join(self.cell).split()))
+            self.cell=None
+        if tag=='tr' and self.rows is not None and self.row is not None:self.rows.append(self.row);self.row=None
+        if tag=='table' and self.rows is not None:self.tables.append(self.rows);self.rows=None
+
+def capture(data):
+    sources=[]
+    for label,url in [('Travia omgångsanalys','https://travia.se/v75/aby-2026-12-05'),('Tipper Trav','https://tippertrav.se/'),('Travtips AI','https://travtips.ai/sv/tips/v75')]:
+        record={'name':label,'url':url,'capturedAt':dt.datetime.now(dt.timezone.utc).isoformat()}
+        try:
+            with urllib.request.urlopen(urllib.request.Request(url,headers={'User-Agent':'V75travet research'}),timeout=25) as response:raw=response.read()
+            parser=Tables();parser.feed(raw.decode('utf-8'));text=' '.join(' '.join(parser.text).split())
+            record.update(responseSha256=hashlib.sha256(raw).hexdigest(),status='public_page_captured',publishedAt=None)
+            if label=='Tipper Trav':
+                tables=[rows for rows in parser.tables if rows and any('Tipper AI' in c for c in rows[0])]
+                records=[]
+                if len(tables)==data['legs'] and '2026-12-05' in text and 'Åby' in text:
+                    for leg,rows in enumerate(tables,1):
+                        column=next(i for i,c in enumerate(rows[0]) if 'Tipper AI' in c)
+                        known={h['number']:h for h in data['races'][leg-1]['starts'] if not h['scratched']}
+                        indices=[]
+                        for row in rows[1:]:
+                            if len(row)<=column:continue
+                            n=re.match(r'\d+',row[0]);v=re.fullmatch(r'\d+(?:[,.]\d+)?',row[column])
+                            if n and v and int(n[0]) in known:indices.append((int(n[0]),float(v[0].replace(',','.'))))
+                        indices.sort(key=lambda p:(-p[1],p[0]))
+                        if len({n for n,v in indices})!=len(indices):raise ValueError('Duplicate index runner')
+                        if len(indices)<4:continue
+                        first=[indices[0][0]] if indices[0][1]>indices[1][1] else None
+                        strict=all(indices[i][1]>indices[i+1][1] for i in range(3))
+                        records.append({'leg':leg,'raceId':data['races'][leg-1]['raceId'],'firstChoice':first[0] if first else None,'top3':[n for n,v in indices[:3]] if strict else None,'indices':[{'number':n,'index':v} for n,v in indices],'strictOrderedTop3Eligible':strict})
+                record.update(status='public_numeric_index' if records else 'current_ranking_not_normalized',races=records,note='Olösta ties ger ingen strikt topp tre; numeriskt index är inte kalibrerad vinstchans.')
+            elif label=='Travia omgångsanalys':
+                picks=[]
+                for kind,leg,n,name in [('spike',2,3,'Prince Harry'),('outsider',4,10,'Do it Dorothy'),('overplayed',5,2,'Five Billion')]:
+                    h=next((h for h in data['races'][leg-1]['starts'] if h['number']==n and h['name']==name and not h['scratched']),None)
+                    if h and name in text and ('5 december 2026' in text):picks.append({'type':kind,'leg':leg,'number':n,'name':name})
+                stamp=re.search(r'Uppdaterad\s+(\d\d:\d\d)',text)
+                record.update(status='public_partial_unordered',highlights=picks,publicationTimeText=stamp[0] if stamp else None,strictOrderedTop3=False,note='Offentliga höjdpunkter verifierade i webbkällan under körningen; A/B/C-grupper förblir oordnade.')
+            else:record.update(status='current_prediction_not_verified',note='Aktuell strikt Åby-ranking kunde inte verifieras; inga äldre förstaval återanvänds.')
+        except Exception as error:record.update(status='capture_failed',error=type(error).__name__)
+        sources.append(record)
+    sources += [{'name':n,'status':'current_prediction_not_captured'} for n in ['Travmaskinen','V46','Travia AI','Travtipsaren','ATG Elli','Simsalabim Heat Rank']]
+    return {'gameId':data['gameId'],'sources':sources}

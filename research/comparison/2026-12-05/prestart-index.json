@@ -2,11 +2,26 @@
   "schemaVersion": 1,
   "roundId": "2026-12-05-aby",
   "gameId": "V75_2026-12-05_6_5",
-  "primaryBatch": "20261203T190244Z",
-  "snapshotId": "4b9932831d35bfe47d0e2ac8bbcec1cf2eea55d6658fd1b20071aab2ec593870",
-  "sourceAt": "2026-12-03T19:48:00+01:00",
-  "selectedAt": "2026-12-03T20:02:45.025435+01:00",
+  "primaryBatch": "20261204T190250Z",
+  "snapshotId": "8476c85b7b360878c2fba334da7bd0e143d1b1023f4fe7fb2e1269ba6b159b51",
+  "sourceAt": "2026-12-04T19:58:30+01:00",
+  "selectedAt": "2026-12-04T19:04:48.822768+00:00",
+  "observedAt": "2026-12-04T19:03:04.138572+00:00",
+  "captureWindow": {
+    "startedAt": "2026-12-04T19:02:50.849937+00:00",
+    "finishedAt": "2026-12-04T19:06:25.756116+00:00"
+  },
+  "files": {
+    "manifest": "20261204T190250Z/manifest.json",
+    "models": "20261204T190250Z/models.json",
+    "market": "20261204T190250Z/market.json",
+    "analysis": "20261204T190250Z/analysis.json",
+    "manualReview": "20261204T190250Z/manual-review.json",
+    "externalSources": "20261204T190250Z/external-sources.json",
+    "verification": "20261204T190250Z/verification.json",
+    "versions": "20261204T190250Z/versions.json"
+  },
   "bettingDeadline": "2026-12-05T15:00:00+01:00",
-  "status": "THURSDAY_PRELIMINARY",
+  "status": "FRIDAY_PRELIMINARY",
   "note": "Inte den slutliga lördagsobservationen."
 }

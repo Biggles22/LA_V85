@@ -2,8 +2,8 @@
   "schemaVersion": 2,
   "roundId": "2026-12-05-aby",
   "gameId": "V75_2026-12-05_6_5",
-  "snapshotId": "4b9932831d35bfe47d0e2ac8bbcec1cf2eea55d6658fd1b20071aab2ec593870",
-  "retrievedAt": "2026-12-03T19:58:51.777185+01:00",
+  "snapshotId": "8476c85b7b360878c2fba334da7bd0e143d1b1023f4fe7fb2e1269ba6b159b51",
+  "retrievedAt": "2026-12-04T19:59:31.165452+01:00",
   "method": "Preliminär delranking från historisk form, klass och tempo/spår där underlag finns. Ingen kalibrerad vinstchans eller tränad XGBoost/CatBoost-prognos.",
   "races": [
     {
@@ -82,7 +82,7 @@
           "scores": {
             "form": 1.8,
             "pace": 3.31,
-            "class": 2.83,
+            "class": 2.85,
             "gear": null,
             "risk": null
           },
@@ -94,7 +94,7 @@
               "SE"
             ],
             "modelCoverageWeight": 75,
-            "partialRankScore": 51.6
+            "partialRankScore": 51.7
           },
           "coverage": {
             "form": true,
@@ -176,7 +176,7 @@
           "scores": {
             "form": 4.14,
             "pace": 4.35,
-            "class": 3.37,
+            "class": 3.39,
             "gear": null,
             "risk": null
           },
@@ -188,7 +188,7 @@
               "SE"
             ],
             "modelCoverageWeight": 75,
-            "partialRankScore": 80.1
+            "partialRankScore": 80.2
           },
           "coverage": {
             "form": true,
@@ -270,7 +270,7 @@
           "scores": {
             "form": 2.57,
             "pace": null,
-            "class": 1.89,
+            "class": 1.9,
             "gear": null,
             "risk": null
           },
@@ -364,7 +364,7 @@
           "scores": {
             "form": 1.44,
             "pace": 2.48,
-            "class": 1.36,
+            "class": 1.37,
             "gear": null,
             "risk": 2.0
           },
@@ -458,7 +458,7 @@
           "scores": {
             "form": 3.34,
             "pace": 3.24,
-            "class": 2.24,
+            "class": 2.26,
             "gear": null,
             "risk": null
           },
@@ -470,7 +470,7 @@
               "SE"
             ],
             "modelCoverageWeight": 75,
-            "partialRankScore": 60.3
+            "partialRankScore": 60.4
           },
           "coverage": {
             "form": true,
@@ -552,7 +552,7 @@
           "scores": {
             "form": 3.06,
             "pace": 4.26,
-            "class": 2.82,
+            "class": 2.85,
             "gear": null,
             "risk": null
           },
@@ -564,7 +564,7 @@
               "SE"
             ],
             "modelCoverageWeight": 75,
-            "partialRankScore": 67.9
+            "partialRankScore": 68.1
           },
           "coverage": {
             "form": true,
@@ -832,7 +832,7 @@
           "scores": {
             "form": 2.67,
             "pace": null,
-            "class": 2.81,
+            "class": 2.85,
             "gear": null,
             "risk": null
           },
@@ -844,7 +844,7 @@
               "SE"
             ],
             "modelCoverageWeight": 50,
-            "partialRankScore": 54.5
+            "partialRankScore": 54.8
           },
           "coverage": {
             "form": true,
@@ -859,7 +859,7 @@
         {
           "number": 10,
           "name": "Selmina Venit",
-          "scratched": false,
+          "scratched": true,
           "previousStarts": 5,
           "lastFive": [
             {
@@ -926,29 +926,27 @@
           "scores": {
             "form": 0.72,
             "pace": null,
-            "class": 2.09,
+            "class": null,
             "gear": null,
             "risk": 2.0
           },
           "distanceOnlyScore": 0.2,
           "evidence": {
-            "classStarts": 5,
+            "classStarts": 0,
             "paceStarts": 0,
-            "classCountries": [
-              "SE"
-            ],
-            "modelCoverageWeight": 60,
-            "partialRankScore": 27.8
+            "classCountries": [],
+            "modelCoverageWeight": 0,
+            "partialRankScore": null
           },
           "coverage": {
             "form": true,
             "risk": true,
             "pace": false,
-            "class": true,
+            "class": false,
             "gear": false
           },
           "status": "partial",
-          "note": "Historisk prestations-, tempo/spår- och klassproxy där data finns; ingen säker spetsprognos."
+          "note": "Form från tidigare starter; spår/tempo och klass beräknas först när jämförbar historik räcker."
         },
         {
           "number": 11,
@@ -1020,7 +1018,7 @@
           "scores": {
             "form": 2.43,
             "pace": 2.96,
-            "class": 3.08,
+            "class": 3.11,
             "gear": null,
             "risk": null
           },
@@ -1032,7 +1030,7 @@
               "SE"
             ],
             "modelCoverageWeight": 75,
-            "partialRankScore": 55.6
+            "partialRankScore": 55.8
           },
           "coverage": {
             "form": true,
@@ -6322,7 +6320,7 @@
           "scores": {
             "form": 2.11,
             "pace": null,
-            "class": 1.69,
+            "class": 1.76,
             "gear": null,
             "risk": null
           },
@@ -6334,7 +6332,7 @@
               "SE"
             ],
             "modelCoverageWeight": 50,
-            "partialRankScore": 38.8
+            "partialRankScore": 39.4
           },
           "coverage": {
             "form": true,
@@ -6416,7 +6414,7 @@
           "scores": {
             "form": 3.38,
             "pace": null,
-            "class": 2.18,
+            "class": 2.26,
             "gear": null,
             "risk": null
           },
@@ -6428,7 +6426,7 @@
               "SE"
             ],
             "modelCoverageWeight": 50,
-            "partialRankScore": 58.0
+            "partialRankScore": 58.6
           },
           "coverage": {
             "form": true,
@@ -6510,7 +6508,7 @@
           "scores": {
             "form": 1.48,
             "pace": null,
-            "class": 2.23,
+            "class": 2.34,
             "gear": null,
             "risk": 2.0
           },
@@ -6522,7 +6520,7 @@
               "SE"
             ],
             "modelCoverageWeight": 60,
-            "partialRankScore": 36.3
+            "partialRankScore": 37.1
           },
           "coverage": {
             "form": true,
@@ -6604,7 +6602,7 @@
           "scores": {
             "form": 3.77,
             "pace": null,
-            "class": 2.41,
+            "class": 2.5,
             "gear": null,
             "risk": null
           },
@@ -6616,7 +6614,7 @@
               "SE"
             ],
             "modelCoverageWeight": 50,
-            "partialRankScore": 64.5
+            "partialRankScore": 65.2
           },
           "coverage": {
             "form": true,
@@ -6698,7 +6696,7 @@
           "scores": {
             "form": 3.89,
             "pace": null,
-            "class": 3.86,
+            "class": 3.95,
             "gear": null,
             "risk": null
           },
@@ -6710,7 +6708,7 @@
               "SE"
             ],
             "modelCoverageWeight": 50,
-            "partialRankScore": 77.6
+            "partialRankScore": 78.3
           },
           "coverage": {
             "form": true,
@@ -6792,7 +6790,7 @@
           "scores": {
             "form": 4.56,
             "pace": null,
-            "class": 3.78,
+            "class": 3.83,
             "gear": null,
             "risk": null
           },
@@ -6804,7 +6802,7 @@
               "SE"
             ],
             "modelCoverageWeight": 50,
-            "partialRankScore": 85.0
+            "partialRankScore": 85.4
           },
           "coverage": {
             "form": true,
@@ -6978,7 +6976,7 @@
           "scores": {
             "form": 3.12,
             "pace": null,
-            "class": 1.79,
+            "class": 1.85,
             "gear": null,
             "risk": null
           },
@@ -6990,7 +6988,7 @@
               "SE"
             ],
             "modelCoverageWeight": 50,
-            "partialRankScore": 51.8
+            "partialRankScore": 52.2
           },
           "coverage": {
             "form": true,
@@ -7097,7 +7095,7 @@
         {
           "number": 10,
           "name": "Superstitious",
-          "scratched": false,
+          "scratched": true,
           "previousStarts": 5,
           "lastFive": [
             {
@@ -7164,29 +7162,27 @@
           "scores": {
             "form": 3.26,
             "pace": null,
-            "class": 3.55,
+            "class": null,
             "gear": null,
             "risk": null
           },
           "distanceOnlyScore": 3.7,
           "evidence": {
-            "classStarts": 5,
+            "classStarts": 0,
             "paceStarts": 0,
-            "classCountries": [
-              "SE"
-            ],
-            "modelCoverageWeight": 50,
-            "partialRankScore": 67.5
+            "classCountries": [],
+            "modelCoverageWeight": 0,
+            "partialRankScore": null
           },
           "coverage": {
             "form": true,
             "risk": false,
             "pace": false,
-            "class": true,
+            "class": false,
             "gear": false
           },
           "status": "partial",
-          "note": "Historisk prestations-, tempo/spår- och klassproxy där data finns; ingen säker spetsprognos."
+          "note": "Form från tidigare starter; spår/tempo och klass beräknas först när jämförbar historik räcker."
         },
         {
           "number": 11,
@@ -7258,7 +7254,7 @@
           "scores": {
             "form": 3.67,
             "pace": null,
-            "class": 3.56,
+            "class": 3.63,
             "gear": null,
             "risk": null
           },
@@ -7270,7 +7266,7 @@
               "SE"
             ],
             "modelCoverageWeight": 50,
-            "partialRankScore": 72.5
+            "partialRankScore": 73.1
           },
           "coverage": {
             "form": true,
@@ -7352,7 +7348,7 @@
           "scores": {
             "form": 2.4,
             "pace": null,
-            "class": 1.81,
+            "class": 1.88,
             "gear": null,
             "risk": null
           },
@@ -7364,7 +7360,7 @@
               "SE"
             ],
             "modelCoverageWeight": 50,
-            "partialRankScore": 43.3
+            "partialRankScore": 43.8
           },
           "coverage": {
             "form": true,
@@ -7446,7 +7442,7 @@
           "scores": {
             "form": 2.11,
             "pace": null,
-            "class": 2.65,
+            "class": 2.69,
             "gear": null,
             "risk": 2.0
           },
@@ -7458,7 +7454,7 @@
               "SE"
             ],
             "modelCoverageWeight": 60,
-            "partialRankScore": 45.4
+            "partialRankScore": 45.7
           },
           "coverage": {
             "form": true,
@@ -7540,7 +7536,7 @@
           "scores": {
             "form": 2.17,
             "pace": null,
-            "class": 2.73,
+            "class": 2.78,
             "gear": null,
             "risk": null
           },
@@ -7552,7 +7548,7 @@
               "SE"
             ],
             "modelCoverageWeight": 50,
-            "partialRankScore": 47.9
+            "partialRankScore": 48.3
           },
           "coverage": {
             "form": true,
@@ -7642,7 +7638,7 @@
           "scores": {
             "form": 2.24,
             "pace": null,
-            "class": 2.29,
+            "class": 2.35,
             "gear": null,
             "risk": null
           },
@@ -7654,7 +7650,7 @@
               "SE"
             ],
             "modelCoverageWeight": 50,
-            "partialRankScore": 45.2
+            "partialRankScore": 45.7
           },
           "coverage": {
             "form": true,
@@ -7736,7 +7732,7 @@
           "scores": {
             "form": 3.09,
             "pace": null,
-            "class": 3.15,
+            "class": 3.16,
             "gear": null,
             "risk": null
           },
@@ -7748,7 +7744,7 @@
               "SE"
             ],
             "modelCoverageWeight": 50,
-            "partialRankScore": 62.3
+            "partialRankScore": 62.4
           },
           "coverage": {
             "form": true,
@@ -7830,7 +7826,7 @@
           "scores": {
             "form": 2.38,
             "pace": null,
-            "class": 2.67,
+            "class": 2.69,
             "gear": null,
             "risk": 2.0
           },
@@ -7842,7 +7838,7 @@
               "SE"
             ],
             "modelCoverageWeight": 60,
-            "partialRankScore": 48.3
+            "partialRankScore": 48.4
           },
           "coverage": {
             "form": true,
@@ -7924,7 +7920,7 @@
           "scores": {
             "form": 2.9,
             "pace": null,
-            "class": 2.05,
+            "class": 2.1,
             "gear": null,
             "risk": null
           },
@@ -7936,7 +7932,7 @@
               "SE"
             ],
             "modelCoverageWeight": 50,
-            "partialRankScore": 51.2
+            "partialRankScore": 51.6
           },
           "coverage": {
             "form": true,
@@ -8018,7 +8014,7 @@
           "scores": {
             "form": 2.49,
             "pace": null,
-            "class": 1.82,
+            "class": 1.87,
             "gear": null,
             "risk": null
           },
@@ -8030,7 +8026,7 @@
               "SE"
             ],
             "modelCoverageWeight": 50,
-            "partialRankScore": 44.4
+            "partialRankScore": 44.8
           },
           "coverage": {
             "form": true,
@@ -8112,7 +8108,7 @@
           "scores": {
             "form": 4.39,
             "pace": null,
-            "class": 3.38,
+            "class": 3.42,
             "gear": null,
             "risk": null
           },
@@ -8124,7 +8120,7 @@
               "SE"
             ],
             "modelCoverageWeight": 50,
-            "partialRankScore": 79.7
+            "partialRankScore": 80.0
           },
           "coverage": {
             "form": true,
@@ -8206,7 +8202,7 @@
           "scores": {
             "form": 2.84,
             "pace": null,
-            "class": 2.38,
+            "class": 2.42,
             "gear": null,
             "risk": null
           },
@@ -8218,7 +8214,7 @@
               "SE"
             ],
             "modelCoverageWeight": 50,
-            "partialRankScore": 53.1
+            "partialRankScore": 53.4
           },
           "coverage": {
             "form": true,
@@ -8300,7 +8296,7 @@
           "scores": {
             "form": 3.64,
             "pace": null,
-            "class": 3.07,
+            "class": 3.12,
             "gear": null,
             "risk": null
           },
@@ -8312,7 +8308,7 @@
               "SE"
             ],
             "modelCoverageWeight": 50,
-            "partialRankScore": 68.2
+            "partialRankScore": 68.6
           },
           "coverage": {
             "form": true,
@@ -8394,7 +8390,7 @@
           "scores": {
             "form": 2.18,
             "pace": null,
-            "class": 1.95,
+            "class": 2.0,
             "gear": null,
             "risk": 2.0
           },
@@ -8406,7 +8402,7 @@
               "SE"
             ],
             "modelCoverageWeight": 60,
-            "partialRankScore": 41.5
+            "partialRankScore": 41.8
           },
           "coverage": {
             "form": true,
@@ -8421,7 +8417,7 @@
         {
           "number": 10,
           "name": "Mr Carnation",
-          "scratched": false,
+          "scratched": true,
           "previousStarts": 5,
           "lastFive": [
             {
@@ -8488,29 +8484,27 @@
           "scores": {
             "form": 2.18,
             "pace": null,
-            "class": 3.0,
+            "class": null,
             "gear": null,
             "risk": null
           },
           "distanceOnlyScore": null,
           "evidence": {
-            "classStarts": 5,
+            "classStarts": 0,
             "paceStarts": 0,
-            "classCountries": [
-              "SE"
-            ],
-            "modelCoverageWeight": 50,
-            "partialRankScore": 50.2
+            "classCountries": [],
+            "modelCoverageWeight": 0,
+            "partialRankScore": null
           },
           "coverage": {
             "form": true,
             "risk": false,
             "pace": false,
-            "class": true,
+            "class": false,
             "gear": false
           },
           "status": "partial",
-          "note": "Historisk prestations-, tempo/spår- och klassproxy där data finns; ingen säker spetsprognos."
+          "note": "Form från tidigare starter; spår/tempo och klass beräknas först när jämförbar historik räcker."
         },
         {
           "number": 11,
@@ -8582,7 +8576,7 @@
           "scores": {
             "form": 2.43,
             "pace": null,
-            "class": 2.57,
+            "class": 2.61,
             "gear": null,
             "risk": null
           },
@@ -8594,7 +8588,7 @@
               "SE"
             ],
             "modelCoverageWeight": 50,
-            "partialRankScore": 49.7
+            "partialRankScore": 50.0
           },
           "coverage": {
             "form": true,
@@ -8676,7 +8670,7 @@
           "scores": {
             "form": 3.36,
             "pace": null,
-            "class": 3.05,
+            "class": 3.09,
             "gear": null,
             "risk": null
           },
@@ -8688,7 +8682,7 @@
               "SE"
             ],
             "modelCoverageWeight": 50,
-            "partialRankScore": 64.7
+            "partialRankScore": 65.0
           },
           "coverage": {
             "form": true,
@@ -8862,7 +8856,7 @@
           "scores": {
             "form": 2.87,
             "pace": null,
-            "class": 2.79,
+            "class": 2.83,
             "gear": null,
             "risk": null
           },
@@ -8874,7 +8868,7 @@
               "SE"
             ],
             "modelCoverageWeight": 50,
-            "partialRankScore": 56.8
+            "partialRankScore": 57.1
           },
           "coverage": {
             "form": true,
@@ -8956,7 +8950,7 @@
           "scores": {
             "form": 3.91,
             "pace": null,
-            "class": 2.46,
+            "class": 2.5,
             "gear": null,
             "risk": null
           },
@@ -8968,7 +8962,7 @@
               "SE"
             ],
             "modelCoverageWeight": 50,
-            "partialRankScore": 66.6
+            "partialRankScore": 66.9
           },
           "coverage": {
             "form": true,
