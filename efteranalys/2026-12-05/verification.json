@@ -1,0 +1,73 @@
+{
+  "verifiedAt": "2026-12-05T21:12:07.833744+01:00",
+  "status": "verified",
+  "gameId": "V75_2026-12-05_6_5",
+  "roundId": "2026-12-05-aby",
+  "prestartIndex": "research/comparison/2026-12-05/prestart-index.json",
+  "primaryBatch": "20261205T110316Z",
+  "manifestVerified": true,
+  "manifestFiles": 20,
+  "officialSha256": "4dcb2c569120c63f0f2db91b7d9c7b54401fe2bd0f2a8a401421704cd19d907b",
+  "officialSourceAt": "2026-12-05 17:43:15",
+  "racesVerified": 7,
+  "payoutComplete": true,
+  "deadHeats": 0,
+  "lateScratchCount": 0,
+  "independentRaceEvidence": [
+    {
+      "sourceUrl": "https://www.atg.se/services/racinginfo/v1/api/races/2026-12-05_6_5/extended",
+      "capturedAt": "2026-12-05T21:11:48.268205+01:00",
+      "sha256": "3f935aa7cfb6bf827031fb981adfa2487c3771b9419d406b115912e301be79eb",
+      "savedAs": "official-2026-12-05_6_5.json.gz"
+    },
+    {
+      "sourceUrl": "https://www.atg.se/services/racinginfo/v1/api/races/2026-12-05_6_6/extended",
+      "capturedAt": "2026-12-05T21:11:48.412862+01:00",
+      "sha256": "1edc69cf7634e40e7a00dc03f6acf992932678841171afb260878b64662923aa",
+      "savedAs": "official-2026-12-05_6_6.json.gz"
+    },
+    {
+      "sourceUrl": "https://www.atg.se/services/racinginfo/v1/api/races/2026-12-05_6_7/extended",
+      "capturedAt": "2026-12-05T21:12:02.816879+01:00",
+      "sha256": "df2551cd8bc17656bce85df827a39299623eb753b6ced23df76d3e756dffdf77",
+      "savedAs": "official-2026-12-05_6_7.json.gz"
+    },
+    {
+      "sourceUrl": "https://www.atg.se/services/racinginfo/v1/api/races/2026-12-05_6_8/extended",
+      "capturedAt": "2026-12-05T21:12:03.469358+01:00",
+      "sha256": "a91d07418bbe71de70809e3a5137141f3526d2a619d0b2366c074f67aa69b38b",
+      "savedAs": "official-2026-12-05_6_8.json.gz"
+    },
+    {
+      "sourceUrl": "https://www.atg.se/services/racinginfo/v1/api/races/2026-12-05_6_9/extended",
+      "capturedAt": "2026-12-05T21:11:54.101325+01:00",
+      "sha256": "fdb0e9e416e66cdf374e6d43235a55f46250189fce46831bb36a586e386f13e8",
+      "savedAs": "official-2026-12-05_6_9.json.gz"
+    },
+    {
+      "sourceUrl": "https://www.atg.se/services/racinginfo/v1/api/races/2026-12-05_6_10/extended",
+      "capturedAt": "2026-12-05T21:12:02.982529+01:00",
+      "sha256": "80599ee39cdfda48007173d4667f812bc65b9283276fdd7095e9e93c3f05512b",
+      "savedAs": "official-2026-12-05_6_10.json.gz"
+    },
+    {
+      "sourceUrl": "https://www.atg.se/services/racinginfo/v1/api/races/2026-12-05_6_11/extended",
+      "capturedAt": "2026-12-05T21:12:07.784978+01:00",
+      "sha256": "ae96a8b21283e18bad18b9f623b49ece4c3e478c00500a5e4b6f8737aac7e2db",
+      "savedAs": "official-2026-12-05_6_11.json.gz"
+    }
+  ],
+  "prestartTimingNote": "Indexets captureWindow.finishedAt sattes före de sista externa hämtningarna. Verklig sista fångsttid var 2026-12-05T11:12:10.574500+00:00. Samtliga källor och den publicerade committen föregår spelstopp.",
+  "generator": {
+    "path": "scripts/publish_postrace_report.py",
+    "sha256": "87859d6206ba3046193d0a8cfdb99c8e76f7c1601e3b97934984508cafab8bf3"
+  },
+  "checks": {
+    "scoringUnitTestsPassed": 6,
+    "domainTestsPassed": 11,
+    "internalLinksChecked": 102,
+    "systemRowsIndependentlyEnumerated": true,
+    "prestartFilesUnchanged": true,
+    "visualBrowserCheck": "unavailable_browser_download_http_403"
+  }
+}

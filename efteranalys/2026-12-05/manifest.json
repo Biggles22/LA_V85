@@ -1,0 +1,53 @@
+{
+  "publishedAt": "2026-12-05T21:12:07.833744+01:00",
+  "files": {
+    "index.html": {
+      "sha256": "2a176aa8e2fc593e2b1696bd3012e4cf05d6d7ead1e7d3737376d3088a78d63f",
+      "bytes": 16132
+    },
+    "lessons.json": {
+      "sha256": "ab6d6a5bda7dc7da892f7146d2c699425167759636ffcd9df74dbe93f1e970d1",
+      "bytes": 1652
+    },
+    "official-2026-12-05_6_10.json.gz": {
+      "sha256": "74f7602d5a2075e9fcbe1517338090f9237a1900010b08ebe98258791b27fa50",
+      "bytes": 14394
+    },
+    "official-2026-12-05_6_11.json.gz": {
+      "sha256": "1ec7beda7c0c24bf46127e386b00c8d0e4c2b3173e309900190a5bf37469ffbd",
+      "bytes": 15158
+    },
+    "official-2026-12-05_6_5.json.gz": {
+      "sha256": "59c02dccd3b76a2ddf741fb2e9eeea00f33f1e0963632603d89922283c0758e6",
+      "bytes": 12120
+    },
+    "official-2026-12-05_6_6.json.gz": {
+      "sha256": "e871552517dc5be01c69844fafd7fd3ea18f0a9c6b1b5f73a62111ac160201c9",
+      "bytes": 15534
+    },
+    "official-2026-12-05_6_7.json.gz": {
+      "sha256": "3decd823f1774ac7bc186cc906e6603d7ec827972b3a768b75f3bc36dad6e2df",
+      "bytes": 12979
+    },
+    "official-2026-12-05_6_8.json.gz": {
+      "sha256": "ed12ce3458f36c8d3287de2c918454cb3976cecc5b679a316cff82ade0255bdb",
+      "bytes": 15213
+    },
+    "official-2026-12-05_6_9.json.gz": {
+      "sha256": "6e3deadd8eb47133496b4d7609699d35d22847874fbf40f43e93661b2d032b89",
+      "bytes": 12047
+    },
+    "official-game.json.gz": {
+      "sha256": "9d92ad64174428b359bc514cf7f28bc8ecf3936aa634dfa83cd7d8d689e7dcaa",
+      "bytes": 51713
+    },
+    "results.json": {
+      "sha256": "db9f5e959b1f72578519931e0136c46964a829b45bfc56c3b2f26342f249083e",
+      "bytes": 130832
+    },
+    "verification.json": {
+      "sha256": "3f2e5911cf9426ca9e5997ff14b66a396c9e7b745c8ba56779d8708c5b1620b6",
+      "bytes": 3336
+    }
+  }
+}

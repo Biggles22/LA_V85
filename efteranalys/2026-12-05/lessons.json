@@ -1,0 +1,18 @@
+{
+  "publishedAt": "2026-12-05T21:12:07.833744+01:00",
+  "roundId": "2026-12-05-aby",
+  "source": "verified frozen comparison and official ATG result",
+  "observations": [
+    "De tre vinnarna Twelve O’Clock, Popup Pellini och Hobart fanns bland 19 kvalificerade lågprocentare men föll bort i prioriteringen. Högst tre-regeln gav 0/3, medan hela kvalificerade mängden gav 3/19. Nästa prövning behöver skilja kandidatupptäckt från prioritering.",
+    "Spikgarderingarna Karat River och Godfather gav ingen extra vinnare. Alla tre system missade avdelning 2, 4 och 7 och stannade på fyra rätt.",
+    "Båda modellerna fångade Pauhunri Boko utanför marknadens topp tre. Han var över 10 procent vid lördagsfrysningen och räknas därför som utmanare i denna observation.",
+    "Spikgranskningen utgick från fredagens två arbetsspikar. Neil Jung var rankad 2/1 med formproxy 1/11 och vann. Alla aktiva kandidater behöver prövas före nästa systemval.",
+    "Den utökade modellens Rokka Tiger M.G. var trea med censurerat odds och svagt stöd från historikmodellen. Databrister och marknadsberoende måste granskas före systemurval.",
+    "Indexets slut på observationsfönstret var tidigare än externa källors sista fångst. Efteranalysen redovisar den verkliga sluttiden utan att ändra förhandsindexet."
+  ],
+  "followUp": [
+    "Pröva prioritering och fullständig spikgranskning på kommande frysta omgångar.",
+    "Behåll den redan beslutade skrällregelns utfall och nämnare synliga under fortsatt utvärdering.",
+    "Registrera captureWindow.finishedAt efter sista externa hämtningen i framtida frysningar."
+  ]
+}
