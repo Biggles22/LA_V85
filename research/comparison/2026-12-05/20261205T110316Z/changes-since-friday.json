@@ -1,0 +1,253 @@
+{
+  "comparedAt": "2026-12-05T12:11:58.403431+01:00",
+  "previousTurnoverSEK": 7883867.0,
+  "turnoverSEK": 30436081.0,
+  "changes": [
+    {
+      "leg": 1,
+      "number": 2,
+      "name": "Lucky Silver",
+      "type": "marketPct",
+      "before": 41.45,
+      "after": 34.91
+    },
+    {
+      "leg": 1,
+      "number": 3,
+      "name": "Kind of Magic F.R.",
+      "type": "marketPct",
+      "before": 3.04,
+      "after": 4.48
+    },
+    {
+      "leg": 1,
+      "number": 5,
+      "name": "Nikki Lane",
+      "type": "marketPct",
+      "before": 16.31,
+      "after": 17.62
+    },
+    {
+      "leg": 1,
+      "number": 6,
+      "name": "Graces Bird",
+      "type": "marketPct",
+      "before": 19.5,
+      "after": 20.97
+    },
+    {
+      "leg": 1,
+      "number": 11,
+      "name": "Dats Bella",
+      "type": "marketPct",
+      "before": 5.61,
+      "after": 8.03
+    },
+    {
+      "leg": 2,
+      "number": 3,
+      "name": "Prince Harry",
+      "type": "marketPct",
+      "before": 64.27,
+      "after": 65.7
+    },
+    {
+      "leg": 2,
+      "number": 11,
+      "name": "Halina S.H.",
+      "type": "marketPct",
+      "before": 13.68,
+      "after": 11.31
+    },
+    {
+      "leg": 3,
+      "number": 2,
+      "name": "Karat River",
+      "type": "marketPct",
+      "before": 24.47,
+      "after": 27.57
+    },
+    {
+      "leg": 3,
+      "number": 4,
+      "name": "Luckisanattitude",
+      "type": "driver",
+      "before": "Christoffer Eriksson",
+      "after": "Gustav Johansson"
+    },
+    {
+      "leg": 3,
+      "number": 9,
+      "name": "Baron Tilly",
+      "type": "marketPct",
+      "before": 16.32,
+      "after": 17.54
+    },
+    {
+      "leg": 3,
+      "number": 10,
+      "name": "Boscha Diablo",
+      "type": "marketPct",
+      "before": 38.51,
+      "after": 35.98
+    },
+    {
+      "leg": 4,
+      "number": 1,
+      "name": "Frances Will",
+      "type": "marketPct",
+      "before": 28.38,
+      "after": 24.56
+    },
+    {
+      "leg": 4,
+      "number": 2,
+      "name": "Älvdans",
+      "type": "marketPct",
+      "before": 4.89,
+      "after": 6.59
+    },
+    {
+      "leg": 4,
+      "number": 15,
+      "name": "Popup Pellini",
+      "type": "marketPct",
+      "before": 5.38,
+      "after": 6.73
+    },
+    {
+      "leg": 5,
+      "number": 1,
+      "name": "Eugenius Face",
+      "type": "marketPct",
+      "before": 16.3,
+      "after": 20.67
+    },
+    {
+      "leg": 5,
+      "number": 2,
+      "name": "Five Billion",
+      "type": "marketPct",
+      "before": 27.56,
+      "after": 25.13
+    },
+    {
+      "leg": 5,
+      "number": 5,
+      "name": "Tactical",
+      "type": "marketPct",
+      "before": 12.85,
+      "after": 16.12
+    },
+    {
+      "leg": 5,
+      "number": 9,
+      "name": "Pauhunri Boko",
+      "type": "marketPct",
+      "before": 8.24,
+      "after": 11.9
+    },
+    {
+      "leg": 6,
+      "number": 5,
+      "name": "Headstrong",
+      "type": "marketPct",
+      "before": 14.16,
+      "after": 11.48
+    },
+    {
+      "leg": 6,
+      "number": 6,
+      "name": "Neil Jung",
+      "type": "marketPct",
+      "before": 48.98,
+      "after": 51.48
+    },
+    {
+      "leg": 6,
+      "number": 11,
+      "name": "Kung Fu Dot Com",
+      "type": "marketPct",
+      "before": 19.9,
+      "after": 23.39
+    },
+    {
+      "leg": 6,
+      "number": 13,
+      "name": "Sefyr Lane",
+      "type": "marketPct",
+      "before": 3.05,
+      "after": 4.11
+    },
+    {
+      "leg": 7,
+      "number": 2,
+      "name": "Langli",
+      "type": "marketPct",
+      "before": 6.68,
+      "after": 9.42
+    },
+    {
+      "leg": 7,
+      "number": 3,
+      "name": "Xanthis J.R.",
+      "type": "marketPct",
+      "before": 3.68,
+      "after": 7.27
+    },
+    {
+      "leg": 7,
+      "number": 6,
+      "name": "Ugalli",
+      "type": "marketPct",
+      "before": 33.99,
+      "after": 27.87
+    },
+    {
+      "leg": 7,
+      "number": 7,
+      "name": "Monster Wine",
+      "type": "marketPct",
+      "before": 1.68,
+      "after": 2.69
+    },
+    {
+      "leg": 7,
+      "number": 8,
+      "name": "De Chambeau",
+      "type": "marketPct",
+      "before": 6.0,
+      "after": 7.48
+    },
+    {
+      "leg": 7,
+      "number": 12,
+      "name": "Godfather",
+      "type": "marketPct",
+      "before": 23.35,
+      "after": 24.62
+    }
+  ],
+  "newScratches": [
+    {
+      "leg": 3,
+      "number": 12,
+      "name": "Västerbo Exciting"
+    },
+    {
+      "leg": 4,
+      "number": 6,
+      "name": "Lucky Day"
+    },
+    {
+      "leg": 5,
+      "number": 6,
+      "name": "Martin Palema"
+    },
+    {
+      "leg": 5,
+      "number": 12,
+      "name": "Lancelot"
+    }
+  ]
+}

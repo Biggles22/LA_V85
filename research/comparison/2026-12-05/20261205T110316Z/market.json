@@ -1,0 +1,161 @@
+{
+  "capturedAt": "2026-12-05T12:02:10.957373+01:00",
+  "sourceAt": "2026-12-05T12:00:30+01:00",
+  "snapshotId": "f029fff028b465d2e0f13742189c2c935f66964c0ff6ebf1c082b052eff3dd34",
+  "races": [
+    {
+      "leg": 1,
+      "raceId": "2026-12-05_6_5",
+      "top3": [
+        {
+          "number": 2,
+          "name": "Lucky Silver",
+          "pct": 34.91
+        },
+        {
+          "number": 6,
+          "name": "Graces Bird",
+          "pct": 20.97
+        },
+        {
+          "number": 5,
+          "name": "Nikki Lane",
+          "pct": 17.62
+        }
+      ],
+      "strictOrderedTop3Eligible": true
+    },
+    {
+      "leg": 2,
+      "raceId": "2026-12-05_6_6",
+      "top3": [
+        {
+          "number": 3,
+          "name": "Prince Harry",
+          "pct": 65.7
+        },
+        {
+          "number": 11,
+          "name": "Halina S.H.",
+          "pct": 11.31
+        },
+        {
+          "number": 1,
+          "name": "Mr Gaagaa",
+          "pct": 7.76
+        }
+      ],
+      "strictOrderedTop3Eligible": true
+    },
+    {
+      "leg": 3,
+      "raceId": "2026-12-05_6_7",
+      "top3": [
+        {
+          "number": 10,
+          "name": "Boscha Diablo",
+          "pct": 35.98
+        },
+        {
+          "number": 2,
+          "name": "Karat River",
+          "pct": 27.57
+        },
+        {
+          "number": 9,
+          "name": "Baron Tilly",
+          "pct": 17.54
+        }
+      ],
+      "strictOrderedTop3Eligible": true
+    },
+    {
+      "leg": 4,
+      "raceId": "2026-12-05_6_8",
+      "top3": [
+        {
+          "number": 1,
+          "name": "Frances Will",
+          "pct": 24.56
+        },
+        {
+          "number": 11,
+          "name": "Masters DunderBeda",
+          "pct": 23.6
+        },
+        {
+          "number": 12,
+          "name": "Turfmans Nancy",
+          "pct": 12.39
+        }
+      ],
+      "strictOrderedTop3Eligible": true
+    },
+    {
+      "leg": 5,
+      "raceId": "2026-12-05_6_9",
+      "top3": [
+        {
+          "number": 2,
+          "name": "Five Billion",
+          "pct": 25.13
+        },
+        {
+          "number": 1,
+          "name": "Eugenius Face",
+          "pct": 20.67
+        },
+        {
+          "number": 5,
+          "name": "Tactical",
+          "pct": 16.12
+        }
+      ],
+      "strictOrderedTop3Eligible": true
+    },
+    {
+      "leg": 6,
+      "raceId": "2026-12-05_6_10",
+      "top3": [
+        {
+          "number": 6,
+          "name": "Neil Jung",
+          "pct": 51.48
+        },
+        {
+          "number": 11,
+          "name": "Kung Fu Dot Com",
+          "pct": 23.39
+        },
+        {
+          "number": 5,
+          "name": "Headstrong",
+          "pct": 11.48
+        }
+      ],
+      "strictOrderedTop3Eligible": true
+    },
+    {
+      "leg": 7,
+      "raceId": "2026-12-05_6_11",
+      "top3": [
+        {
+          "number": 6,
+          "name": "Ugalli",
+          "pct": 27.87
+        },
+        {
+          "number": 12,
+          "name": "Godfather",
+          "pct": 24.62
+        },
+        {
+          "number": 2,
+          "name": "Langli",
+          "pct": 9.42
+        }
+      ],
+      "strictOrderedTop3Eligible": true
+    }
+  ]
+}

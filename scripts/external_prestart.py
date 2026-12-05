@@ -51,11 +51,19 @@ def capture(data):
                 record.update(status='public_numeric_index' if records else 'current_ranking_not_normalized',races=records,note='Olösta ties ger ingen strikt topp tre; numeriskt index är inte kalibrerad vinstchans.')
             elif label=='Travia omgångsanalys':
                 picks=[]
-                for kind,leg,n,name in [('spike',2,3,'Prince Harry'),('outsider',4,10,'Do it Dorothy'),('overplayed',5,2,'Five Billion')]:
-                    h=next((h for h in data['races'][leg-1]['starts'] if h['number']==n and h['name']==name and not h['scratched']),None)
-                    if h and name in text and ('5 december 2026' in text):picks.append({'type':kind,'leg':leg,'number':n,'name':name})
+                kinds={'SPIK':'spike','SKRÄLL':'outsider','ÖVERSPELAD':'overplayed'}
+                pattern=r'\b(SPIK|SKRÄLL|ÖVERSPELAD)\s+V75-(\d)\s+(?:\d+(?:[,.]\d+)?\s*%\s+spelad\s+)?(\d+)\s+'
+                for raw_kind,raw_leg,raw_number in re.findall(pattern,text):
+                    leg,number=int(raw_leg),int(raw_number)
+                    if not (1<=leg<=data['legs']):continue
+                    h=next((h for h in data['races'][leg-1]['starts'] if h['number']==number and not h['scratched']),None)
+                    item={'type':kinds[raw_kind],'leg':leg,'number':number,'name':h['name']} if h else None
+                    if item and item not in picks:picks.append(item)
                 stamp=re.search(r'Uppdaterad\s+(\d\d:\d\d)',text)
-                record.update(status='public_partial_unordered',highlights=picks,publicationTimeText=stamp[0] if stamp else None,strictOrderedTop3=False,note='Offentliga höjdpunkter verifierade i webbkällan under körningen; A/B/C-grupper förblir oordnade.')
+                current_date=dt.date.fromisoformat(data['date'])
+                date_text=f'{current_date.day} december {current_date.year}'
+                status='public_partial_unordered' if picks and date_text in text and data['track'] in text else 'current_prediction_not_verified'
+                record.update(status=status,highlights=picks,publicationTimeText=stamp[0] if stamp else None,strictOrderedTop3=False,note='Offentliga höjdpunkter verifierade i webbkällan under körningen; A/B/C-grupper förblir oordnade.' if status=='public_partial_unordered' else 'Rätt aktuell omgång eller aktiva höjdpunkter kunde inte verifieras.')
             else:record.update(status='current_prediction_not_verified',note='Aktuell strikt Åby-ranking kunde inte verifieras; inga äldre förstaval återanvänds.')
         except Exception as error:record.update(status='capture_failed',error=type(error).__name__)
         sources.append(record)

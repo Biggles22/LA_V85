@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "batchId": "20261205T110316Z",
+  "roundId": "2026-12-05-aby",
+  "gameId": "V75_2026-12-05_6_5",
+  "snapshotId": "f029fff028b465d2e0f13742189c2c935f66964c0ff6ebf1c082b052eff3dd34",
+  "capturedAt": "2026-12-05T12:11:58.403431+01:00",
+  "immutable": true,
+  "files": {
+    "analysis.json": {
+      "sha256": "47ca693f77a760da74a3ead53203cc97a1f5054b2cae5b66466ad53406ac78bf",
+      "bytes": 87730
+    },
+    "changes-since-friday.json": {
+      "sha256": "a4cb37b0e5c8670ff03b663b38a240527cf216075a27c9d04506fad4cbe29617",
+      "bytes": 4632
+    },
+    "data.json": {
+      "sha256": "33890676d5440854ddec15b24be430697df05d00ee6bd8d1ca77273881c79682",
+      "bytes": 37369
+    },
+    "external-sources.json": {
+      "sha256": "056cef92128dc2c60868590d4669585c82306f0a72c35161abeff48e6a27c348",
+      "bytes": 11429
+    },
+    "form.json": {
+      "sha256": "8a8152b034de32b7cd2100dd0b555d104aff41f420b4acb688ff61b40cba772b",
+      "bytes": 267913
+    },
+    "manual-review.json": {
+      "sha256": "451cba4f54567b6df9c9964caec51fc48ac4634db26f24b5d1adae20c5e18b94",
+      "bytes": 255601
+    },
+    "market.json": {
+      "sha256": "c4285d64a2849325f0edc2e432f0e67f1b04e5190fbd7b81f38f43b81e6ac558",
+      "bytes": 3193
+    },
+    "model.json": {
+      "sha256": "8414e535dc7e6a337b9d1a96f2f9266a75c5031cee4dbb91c8e5838210327cc3",
+      "bytes": 165213
+    },
+    "models.json": {
+      "sha256": "a8529d3178f881ef832578545ecf070ca87b88eb7c4c63236b2328d0587c0c6c",
+      "bytes": 945304
+    },
+    "published-data.json": {
+      "sha256": "280e19543eec1edb040777c03e5f051f5b5e10a6b509b19747f81ff2816874e5",
+      "bytes": 37370
+    },
+    "raw/20261205T110316Z_2026-12-05_6_10.json.gz": {
+      "sha256": "ce79b2cf993f73dbb83e46642a5f45a941dc248e7a8d78467a062e930c2dab66",
+      "bytes": 14007
+    },
+    "raw/20261205T110316Z_2026-12-05_6_11.json.gz": {
+      "sha256": "56f080a278e1415ef37feef669443549571fb148a4ab1165b20925218d34bc26",
+      "bytes": 14584
+    },
+    "raw/20261205T110316Z_2026-12-05_6_5.json.gz": {
+      "sha256": "9e55d0b0af81d27be4aecd87b7b6447aa1050ad0944da99bab979084d86dcf42",
+      "bytes": 11721
+    },
+    "raw/20261205T110316Z_2026-12-05_6_6.json.gz": {
+      "sha256": "69344d2f0f5642372029867d7122886455393f3bd630508d20bf370153a281aa",
+      "bytes": 14789
+    },
+    "raw/20261205T110316Z_2026-12-05_6_7.json.gz": {
+      "sha256": "5671fcef75c68b7603f3e4cb518da54abcac8c9aa74748be5b1f80e62c885f05",
+      "bytes": 12476
+    },
+    "raw/20261205T110316Z_2026-12-05_6_8.json.gz": {
+      "sha256": "39afb5d97d32e7efaa5803d5d309ecf4899265fddb989bc5b50a1df677557be6",
+      "bytes": 14554
+    },
+    "raw/20261205T110316Z_2026-12-05_6_9.json.gz": {
+      "sha256": "74cc796a725204b8b6c71d070880ce9231aa9609aee5cb8f80684cbdb4c40899",
+      "bytes": 11529
+    },
+    "raw/20261205T110316Z_game.json.gz": {
+      "sha256": "c4fc0bef76854ee03632fa53b5f3af7012304a6ed70eeaa6413662371ef84fac",
+      "bytes": 46780
+    },
+    "verification.json": {
+      "sha256": "406eea1d58a8e7c04532f688e3da4b9d001030c923553789694db319b4c4864d",
+      "bytes": 5217
+    },
+    "versions.json": {
+      "sha256": "342654bb8cc766baa4220f2daaf23bb8ddff324ae44704667f5d08cb42338503",
+      "bytes": 1438
+    }
+  }
+}
