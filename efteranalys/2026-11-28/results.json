@@ -1505,8 +1505,27 @@
     }
   },
   "confirmedUserCoupon": {
-    "status": "missing",
-    "note": "Ingen uttryckligen bekräftad Solvalla-bong finns i repot. De tre systemen är teoretiska förhandsalternativ."
+    "status": "verified",
+    "receiptCheckedAt": "2026-12-07T23:32:37.232922+01:00",
+    "dataPath": "resultat/data.json",
+    "receiptEvidence": {
+      "path": "resultat/kvitton/2026-11-28.png",
+      "sha256": "7df1b6d8021fddd55afc2bcfce389b90526004dbc057ed4f04752c6a69f5304c",
+      "confirmedAt": "2026-12-07T23:32:37.232922+01:00"
+    },
+    "submittedAt": "2026-11-28 11:54",
+    "rows": 2000,
+    "rowPriceSEK": 0.6,
+    "stakeFraction": 1,
+    "costSEK": 1200,
+    "hits": 6,
+    "winningRows": {
+      "5": 70,
+      "6": 5,
+      "7": 0
+    },
+    "prizeSEK": 230.0,
+    "netSEK": -970.0
   },
   "cumulative": {
     "scope": "Primärfrysningar 7, 14, 21 och 28 november 2026",
@@ -1536,5 +1555,16 @@
       "rounds": 1
     },
     "note": "Olika källtäckning och nämnare bevaras. Dagens Travtips AI hade endast förstaval, ingen topp tre."
-  }
+  },
+  "correctedAt": "2026-12-07T23:32:37.232922+01:00",
+  "corrections": [
+    {
+      "at": "2026-12-07T23:32:37.232922+01:00",
+      "reason": "Inlämningskvitto tillagt efter användarens bekräftelse 7 december 2026.",
+      "previousConfirmedUserCoupon": {
+        "status": "missing",
+        "note": "Ingen uttryckligen bekräftad Solvalla-bong finns i repot. De tre systemen är teoretiska förhandsalternativ."
+      }
+    }
+  ]
 }

@@ -5,8 +5,8 @@
   "gameId": "V75_2026-11-28_5_5",
   "files": {
     "index.html": {
-      "sha256": "395c022effe0c27421104ad40fbab4bdc30cf4a82821a48dd2b9347e2cce7859",
-      "bytes": 12104
+      "sha256": "2a8f17a99f1938f75e4cac2c4ee8b36d37e10a23ba6e1d15365d7e2286d8340a",
+      "bytes": 12568
     },
     "lessons.json": {
       "sha256": "a13a922a2a90c7da9585bcf1adc46d028d1a2842cc80ddd9c41e2be53f258674",
@@ -17,12 +17,13 @@
       "bytes": 46057
     },
     "results.json": {
-      "sha256": "6825d8adea7c89a6fa45f3f789d5b8cddad1156dd1d409db6f09522f6740288a",
-      "bytes": 33869
+      "sha256": "ef0ef0155d7ead93537f7008db7fcebb36b2bc745189356384684e3d4405d271",
+      "bytes": 34755
     },
     "verification.json": {
-      "sha256": "82648fe6839d8abc33cf7ce3fa271c434ff1778138a49766f9e9cf5aa757dfad",
-      "bytes": 544
+      "sha256": "eb87a35c0efb4776152d247994dc3e1f6eb1c07ac6d1e8ebf8d607a33b5c0988",
+      "bytes": 603
     }
-  }
+  },
+  "correctedAt": "2026-12-07T23:32:37.232922+01:00"
 }

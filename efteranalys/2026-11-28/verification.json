@@ -11,6 +11,7 @@
   "racesVerified": 7,
   "payoutComplete": true,
   "deadHeats": 0,
-  "confirmedUserCoupon": false,
-  "lateScratchCount": 2
+  "confirmedUserCoupon": true,
+  "lateScratchCount": 2,
+  "receiptCorrectedAt": "2026-12-07T23:32:37.232922+01:00"
 }

@@ -4940,8 +4940,27 @@
     }
   },
   "confirmedUserCoupon": {
-    "status": "missing",
-    "note": "Ingen uttryckligen bekräftad Åby-bong för 5 december finns i repot. Senaste sparade kvittot gäller 21 november."
+    "status": "verified",
+    "receiptCheckedAt": "2026-12-07T23:32:37.232922+01:00",
+    "dataPath": "resultat/data.json",
+    "receiptEvidence": {
+      "path": "resultat/kvitton/2026-12-05.png",
+      "sha256": "e3b00b25a135560ed647cc96b4ab8fd56f7676995b4f42b1d89e1688cd27d5b7",
+      "confirmedAt": "2026-12-07T23:32:37.232922+01:00"
+    },
+    "submittedAt": "2026-12-05 13:08",
+    "rows": 1536,
+    "rowPriceSEK": 0.6,
+    "stakeFraction": 1,
+    "costSEK": 921.6,
+    "hits": 4,
+    "winningRows": {
+      "5": 0,
+      "6": 0,
+      "7": 0
+    },
+    "prizeSEK": 0.0,
+    "netSEK": -921.6
   },
   "cumulative": {
     "roundDates": [
@@ -5169,5 +5188,16 @@
       "candidates": 6
     },
     "note": "Skilda veckoversioner och källtäckning. Kumulativ uppföljning av publicerade primärfrysningar."
-  }
+  },
+  "correctedAt": "2026-12-07T23:32:37.232922+01:00",
+  "corrections": [
+    {
+      "at": "2026-12-07T23:32:37.232922+01:00",
+      "reason": "Inlämningskvitto tillagt efter användarens bekräftelse 7 december 2026.",
+      "previousConfirmedUserCoupon": {
+        "status": "missing",
+        "note": "Ingen uttryckligen bekräftad Åby-bong för 5 december finns i repot. Senaste sparade kvittot gäller 21 november."
+      }
+    }
+  ]
 }

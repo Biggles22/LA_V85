@@ -14,24 +14,26 @@ class ResultsTest(unittest.TestCase):
         cls.html = (ROOT / 'resultat/index.html').read_text()
 
     def test_receipt_costs_and_independent_row_enumeration(self):
-        expected = {'Boden': (486, 6, 595.5), 'Solvalla': (720, 5, 56),
-                    'Gävle': (540, 2, 0), 'Jägersro': (486, 5, 108),
-                    'Bjerke': (648, 8, 1338), 'Bergsåker': (1000, 7, 12.5), 'Eskilstuna': (960, 6, 238.5)}
+        expected = {'2026-10-03': (486, 6, 595.5), '2026-10-10': (720, 5, 56),
+                    '2026-10-17': (540, 2, 0), '2026-10-24': (486, 5, 108),
+                    '2026-10-31': (648, 8, 1338), '2026-11-07': (1000, 7, 12.5),
+                    '2026-11-14': (960, 6, 238.5), '2026-11-21': (900, 4, 0),
+                    '2026-11-28': (1200, 6, 230), '2026-12-05': (921.6, 4, 0)}
         for round_ in self.data['rounds']:
             with self.subTest(track=round_['track']):
                 choices = [[h['number'] for h in leg['selected']] for leg in round_['legs']]
                 winners = [{h['number'] for h in leg['winners']} for leg in round_['legs']]
-                counts = {str(k): 0 for k in range(5, 9)}
+                counts = {str(k): 0 for k in range(5, len(choices) + 1)}
                 rows = list(itertools.product(*choices))
                 for row in rows:
                     correct = sum(n in valid for n, valid in zip(row, winners))
                     if correct >= 5:
                         counts[str(correct)] += 1
                 self.assertEqual(counts, round_['winningRows'])
-                self.assertEqual(len(rows) * .25, round_['costSEK'])
-                prize = sum(counts[k] * p['amountSEK'] * .5 for k, p in round_['payouts'].items())
+                self.assertEqual(round(len(rows) * round_.get('rowPriceSEK', .5) * round_['stakeFraction'], 2), round_['costSEK'])
+                prize = sum(counts[k] * p['amountSEK'] * round_['stakeFraction'] for k, p in round_['payouts'].items())
                 self.assertEqual(prize, round_['prizeSEK'])
-                self.assertEqual((round_['costSEK'], round_['hits'], prize), expected[round_['track']])
+                self.assertEqual((round_['costSEK'], round_['hits'], prize), expected[round_['date']])
                 self.assertIn('omgang-' + round_['date'], self.html)
 
     def test_bergsaker_receipt_and_unused_reserve(self):
@@ -50,23 +52,41 @@ class ResultsTest(unittest.TestCase):
 
     def test_totals_and_home_navigation(self):
         rounds = self.data['rounds']
-        self.assertEqual(sum(r['costSEK'] for r in rounds), 4840)
-        self.assertEqual(sum(r['prizeSEK'] for r in rounds), 2348.5)
-        self.assertEqual(sum(r['netSEK'] for r in rounds), -2491.5)
+        self.assertAlmostEqual(sum(r['costSEK'] for r in rounds), 7861.6)
+        self.assertEqual(sum(r['prizeSEK'] for r in rounds), 2578.5)
+        self.assertAlmostEqual(sum(r['netSEK'] for r in rounds), -5283.1)
         self.assertEqual(sum(r['netSEK'] > 0 for r in rounds), 2)
-        for value in ['4 840', '2 348,50', '−2 491,50', '48,5']:
+        for value in ['7 861,60', '2 578,50', '−5 283,10', '32,8']:
             self.assertIn(value, self.html)
         self.assertIn('href="./resultat/"', (ROOT / 'index.html').read_text())
         self.assertIn("url('resultat/')", (ROOT / 'site-navigation.js').read_text())
 
     def test_dead_heats_and_jackpot(self):
-        jagersro = next(r for r in self.data['rounds'] if r['track'] == 'Jägersro')
+        jagersro = next(r for r in self.data['rounds'] if r['date'] == '2026-10-24')
         self.assertEqual([w['number'] for w in jagersro['legs'][2]['winners']], [2, 9])
         self.assertEqual([w['number'] for w in jagersro['legs'][6]['winners']], [5, 6])
         bjerke = next(r for r in self.data['rounds'] if r['track'] == 'Bjerke')
         self.assertEqual(bjerke['winningRows']['7'], 15)
         self.assertTrue(bjerke['payouts']['6']['jackpot'])
         self.assertEqual(bjerke['payouts']['6']['amountSEK'], 0)
+
+    def test_new_v75_receipts_keep_full_stake_and_reserves(self):
+        self.assertEqual(len({r['date'] for r in self.data['rounds']}), 10)
+        aby = next(r for r in self.data['rounds'] if r['date'] == '2026-12-05')
+        self.assertEqual(aby['rows'], 1536)
+        self.assertEqual(aby['stakeFraction'], 1)
+        self.assertEqual(aby['submittedAt'], '2026-12-05 13:08')
+        self.assertEqual([[h['number'] for h in leg['selected']] for leg in aby['legs']],
+                         [[1,2,5,6],[3],[1,2,9,10],[1,5,8,9,11,12],[1,2,5,9],[6],[3,6,8,12]])
+        self.assertEqual([leg['reserves'] for leg in aby['legs']],
+                         [[11,3],[11,1],[7,3],[2,15],[10,11],[5,11],[2,14]])
+        solvalla = next(r for r in self.data['rounds'] if r['date'] == '2026-11-28')
+        self.assertEqual(solvalla['rows'], 2000)
+        self.assertEqual(solvalla['stakeFraction'], 1)
+        self.assertEqual(solvalla['submittedAt'], '2026-11-28 11:54')
+        self.assertEqual(solvalla['winningRows']['6'], 5)
+        self.assertEqual(solvalla['winningRows']['5'], 70)
+        self.assertIn('100 % insats', self.html)
 
 
 if __name__ == '__main__':

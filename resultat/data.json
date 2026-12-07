@@ -1,9 +1,541 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-11-22",
-  "systemSource": "Åtta inlämningskvitton från 3 oktober till 21 november 2026. Samtliga spelade med 50 % insats.",
+  "checkedAt": "2026-12-07T23:32:37.232922+01:00",
+  "systemSource": "Tio inlämningskvitton från 3 oktober till 5 december 2026. V85-kupongerna har 50 % insats och V75-kupongerna 100 % insats.",
   "settlementNote": "Beräknad utdelning från kupongens rader och ATG:s slutliga utdelningar, utan Boost. Inte bekräftad kontoutbetalning. Inga valda hästar var strukna. Döda lopp behandlas som flera godkända vinnare i samma avdelning.",
   "rounds": [
+    {
+      "date": "2026-12-05",
+      "track": "Åby",
+      "gameType": "V75",
+      "gameId": "V75_2026-12-05_6_5",
+      "submittedAt": "2026-12-05 13:08",
+      "costSEK": 921.6,
+      "stakeFraction": 1,
+      "rowPriceSEK": 0.6,
+      "rows": 1536,
+      "legs": [
+        {
+          "leg": 1,
+          "selected": [
+            {
+              "number": 1,
+              "name": "M.T.Tomorrows Hope"
+            },
+            {
+              "number": 2,
+              "name": "Lucky Silver"
+            },
+            {
+              "number": 5,
+              "name": "Nikki Lane"
+            },
+            {
+              "number": 6,
+              "name": "Graces Bird"
+            }
+          ],
+          "reserves": [
+            11,
+            3
+          ],
+          "winners": [
+            {
+              "number": 2,
+              "name": "Lucky Silver"
+            }
+          ],
+          "hit": true,
+          "scratchedSelected": []
+        },
+        {
+          "leg": 2,
+          "selected": [
+            {
+              "number": 3,
+              "name": "Prince Harry"
+            }
+          ],
+          "reserves": [
+            11,
+            1
+          ],
+          "winners": [
+            {
+              "number": 14,
+              "name": "Twelve O'Clock"
+            }
+          ],
+          "hit": false,
+          "scratchedSelected": []
+        },
+        {
+          "leg": 3,
+          "selected": [
+            {
+              "number": 1,
+              "name": "Dancer Brodde"
+            },
+            {
+              "number": 2,
+              "name": "Karat River"
+            },
+            {
+              "number": 9,
+              "name": "Baron Tilly"
+            },
+            {
+              "number": 10,
+              "name": "Boscha Diablo"
+            }
+          ],
+          "reserves": [
+            7,
+            3
+          ],
+          "winners": [
+            {
+              "number": 10,
+              "name": "Boscha Diablo"
+            }
+          ],
+          "hit": true,
+          "scratchedSelected": []
+        },
+        {
+          "leg": 4,
+          "selected": [
+            {
+              "number": 1,
+              "name": "Frances Will"
+            },
+            {
+              "number": 5,
+              "name": "Isaia Degato"
+            },
+            {
+              "number": 8,
+              "name": "Rokka Tiger M.G."
+            },
+            {
+              "number": 9,
+              "name": "Good Guessing"
+            },
+            {
+              "number": 11,
+              "name": "Masters DunderBeda"
+            },
+            {
+              "number": 12,
+              "name": "Turfmans Nancy"
+            }
+          ],
+          "reserves": [
+            2,
+            15
+          ],
+          "winners": [
+            {
+              "number": 15,
+              "name": "Popup Pellini"
+            }
+          ],
+          "hit": false,
+          "scratchedSelected": []
+        },
+        {
+          "leg": 5,
+          "selected": [
+            {
+              "number": 1,
+              "name": "Eugenius Face"
+            },
+            {
+              "number": 2,
+              "name": "Five Billion"
+            },
+            {
+              "number": 5,
+              "name": "Tactical"
+            },
+            {
+              "number": 9,
+              "name": "Pauhunri Boko"
+            }
+          ],
+          "reserves": [
+            10,
+            11
+          ],
+          "winners": [
+            {
+              "number": 9,
+              "name": "Pauhunri Boko"
+            }
+          ],
+          "hit": true,
+          "scratchedSelected": []
+        },
+        {
+          "leg": 6,
+          "selected": [
+            {
+              "number": 6,
+              "name": "Neil Jung"
+            }
+          ],
+          "reserves": [
+            5,
+            11
+          ],
+          "winners": [
+            {
+              "number": 6,
+              "name": "Neil Jung"
+            }
+          ],
+          "hit": true,
+          "scratchedSelected": []
+        },
+        {
+          "leg": 7,
+          "selected": [
+            {
+              "number": 3,
+              "name": "Xanthis J.R."
+            },
+            {
+              "number": 6,
+              "name": "Ugalli"
+            },
+            {
+              "number": 8,
+              "name": "De Chambeau"
+            },
+            {
+              "number": 12,
+              "name": "Godfather"
+            }
+          ],
+          "reserves": [
+            2,
+            14
+          ],
+          "winners": [
+            {
+              "number": 15,
+              "name": "Hobart"
+            }
+          ],
+          "hit": false,
+          "scratchedSelected": []
+        }
+      ],
+      "payouts": {
+        "5": {
+          "amountSEK": 126.0,
+          "jackpot": false
+        },
+        "6": {
+          "amountSEK": 2246.0,
+          "jackpot": false
+        },
+        "7": {
+          "amountSEK": 1046734.0,
+          "jackpot": false
+        }
+      },
+      "hits": 4,
+      "winningRows": {
+        "5": 0,
+        "6": 0,
+        "7": 0
+      },
+      "prizeSEK": 0.0,
+      "netSEK": -921.6,
+      "reviewUrl": "../efteranalys/2026-12-05/",
+      "sourceUrl": "https://www.atg.se/services/racinginfo/v1/api/games/V75_2026-12-05_6_5",
+      "sourceSha256": "ae9aea5e23a11bbf86fcf9c82181025b8528136d6b85b20d7a7dd234452f3f0b",
+      "sourceTimestamp": "2026-12-05 17:43:15",
+      "sourceCapturedAt": "2026-12-07T23:32:44.547045+01:00",
+      "sourceEvidencePath": "resultat/evidence/2026-12-05-official-game.json.gz",
+      "resultUrl": "https://www.atg.se/spel/2026-12-05/V75/aby/resultat",
+      "receiptSource": "Användarens inlämningskvitto, bekräftat 7 december 2026.",
+      "receiptEvidence": {
+        "path": "resultat/kvitton/2026-12-05.png",
+        "sha256": "e3b00b25a135560ed647cc96b4ab8fd56f7676995b4f42b1d89e1688cd27d5b7",
+        "confirmedAt": "2026-12-07T23:32:37.232922+01:00"
+      },
+      "stakeEvidence": "Full insats och radpris 0,60 kr verifieras av radantalet och kvittots kostnad."
+    },
+    {
+      "date": "2026-11-28",
+      "track": "Solvalla",
+      "gameType": "V75",
+      "gameId": "V75_2026-11-28_5_5",
+      "submittedAt": "2026-11-28 11:54",
+      "costSEK": 1200,
+      "stakeFraction": 1,
+      "rowPriceSEK": 0.6,
+      "rows": 2000,
+      "legs": [
+        {
+          "leg": 1,
+          "selected": [
+            {
+              "number": 5,
+              "name": "Fine Manners"
+            }
+          ],
+          "reserves": [
+            8,
+            11
+          ],
+          "winners": [
+            {
+              "number": 5,
+              "name": "Fine Manners"
+            }
+          ],
+          "hit": true,
+          "scratchedSelected": []
+        },
+        {
+          "leg": 2,
+          "selected": [
+            {
+              "number": 2,
+              "name": "Crazy Mary"
+            },
+            {
+              "number": 3,
+              "name": "Hola Que Tal"
+            },
+            {
+              "number": 4,
+              "name": "Capo"
+            },
+            {
+              "number": 5,
+              "name": "Dixon Face"
+            },
+            {
+              "number": 8,
+              "name": "The Pope"
+            }
+          ],
+          "reserves": [
+            7,
+            10
+          ],
+          "winners": [
+            {
+              "number": 3,
+              "name": "Hola Que Tal"
+            }
+          ],
+          "hit": true,
+          "scratchedSelected": []
+        },
+        {
+          "leg": 3,
+          "selected": [
+            {
+              "number": 2,
+              "name": "Stens Rubin"
+            },
+            {
+              "number": 3,
+              "name": "Double Deceiver"
+            },
+            {
+              "number": 6,
+              "name": "Makalu Doc"
+            },
+            {
+              "number": 10,
+              "name": "Diva Ek"
+            }
+          ],
+          "reserves": [
+            5,
+            9
+          ],
+          "winners": [
+            {
+              "number": 10,
+              "name": "Diva Ek"
+            }
+          ],
+          "hit": true,
+          "scratchedSelected": []
+        },
+        {
+          "leg": 4,
+          "selected": [
+            {
+              "number": 1,
+              "name": "Kahbean"
+            },
+            {
+              "number": 4,
+              "name": "Snowqueen"
+            },
+            {
+              "number": 5,
+              "name": "Raina Schermer"
+            },
+            {
+              "number": 6,
+              "name": "Haute Couture"
+            },
+            {
+              "number": 11,
+              "name": "Hankypanky Leonie"
+            }
+          ],
+          "reserves": [
+            2,
+            9
+          ],
+          "winners": [
+            {
+              "number": 14,
+              "name": "Lotusorchide"
+            }
+          ],
+          "hit": false,
+          "scratchedSelected": []
+        },
+        {
+          "leg": 5,
+          "selected": [
+            {
+              "number": 1,
+              "name": "Medavoy"
+            },
+            {
+              "number": 5,
+              "name": "Tangelo Lane"
+            },
+            {
+              "number": 6,
+              "name": "Justice for All"
+            },
+            {
+              "number": 7,
+              "name": "Ice Cubes"
+            }
+          ],
+          "reserves": [
+            8,
+            12
+          ],
+          "winners": [
+            {
+              "number": 1,
+              "name": "Medavoy"
+            }
+          ],
+          "hit": true,
+          "scratchedSelected": []
+        },
+        {
+          "leg": 6,
+          "selected": [
+            {
+              "number": 7,
+              "name": "Barn Bank"
+            }
+          ],
+          "reserves": [
+            1,
+            4
+          ],
+          "winners": [
+            {
+              "number": 7,
+              "name": "Barn Bank"
+            }
+          ],
+          "hit": true,
+          "scratchedSelected": []
+        },
+        {
+          "leg": 7,
+          "selected": [
+            {
+              "number": 1,
+              "name": "Likeaboss"
+            },
+            {
+              "number": 4,
+              "name": "Joker Ima"
+            },
+            {
+              "number": 5,
+              "name": "Global Dependable"
+            },
+            {
+              "number": 6,
+              "name": "River Tooma"
+            },
+            {
+              "number": 11,
+              "name": "Overdrive Steel"
+            }
+          ],
+          "reserves": [
+            2,
+            10
+          ],
+          "winners": [
+            {
+              "number": 4,
+              "name": "Joker Ima"
+            }
+          ],
+          "hit": true,
+          "scratchedSelected": []
+        }
+      ],
+      "payouts": {
+        "5": {
+          "amountSEK": 0.0,
+          "jackpot": true
+        },
+        "6": {
+          "amountSEK": 46.0,
+          "jackpot": false
+        },
+        "7": {
+          "amountSEK": 3538.0,
+          "jackpot": false
+        }
+      },
+      "hits": 6,
+      "winningRows": {
+        "5": 70,
+        "6": 5,
+        "7": 0
+      },
+      "prizeSEK": 230.0,
+      "netSEK": -970.0,
+      "reviewUrl": "../efteranalys/2026-11-28/",
+      "sourceUrl": "https://www.atg.se/services/racinginfo/v1/api/games/V75_2026-11-28_5_5",
+      "sourceSha256": "b049b02a76667d7fd97830cabbdb13d9987ab894046e864b53ec85a1b0062ed8",
+      "sourceTimestamp": "2026-11-28 17:39:00",
+      "sourceCapturedAt": "2026-12-07T23:32:48.307178+01:00",
+      "sourceEvidencePath": "resultat/evidence/2026-11-28-official-game.json.gz",
+      "resultUrl": "https://www.atg.se/spel/2026-11-28/V75/solvalla/resultat",
+      "receiptSource": "Användarens inlämningskvitto, bekräftat 7 december 2026.",
+      "receiptEvidence": {
+        "path": "resultat/kvitton/2026-11-28.png",
+        "sha256": "7df1b6d8021fddd55afc2bcfce389b90526004dbc057ed4f04752c6a69f5304c",
+        "confirmedAt": "2026-12-07T23:32:37.232922+01:00"
+      },
+      "stakeEvidence": "Full insats och radpris 0,60 kr verifieras av radantalet och kvittots kostnad."
+    },
     {
       "date": "2026-11-21",
       "track": "Jägersro",
@@ -286,7 +818,12 @@
       "sourceTimestamp": "2026-11-21 18:03:30",
       "sourceEvidencePath": "efteranalys/2026-11-21/official-game.json.gz",
       "resultUrl": "https://www.atg.se/spel/2026-11-21/V85/jagersro/resultat",
-      "receiptSource": "Användarens inlämningskvitto för Jägersro 21 november 2026."
+      "receiptSource": "Användarens inlämningskvitto för Jägersro 21 november 2026.",
+      "receiptEvidence": {
+        "path": "resultat/kvitton/2026-11-21.png",
+        "sha256": "999d01a270ad2c2f81f097618369cc229b6bfeeb499cadbaa861ddd4198074ae",
+        "confirmedAt": "2026-12-07T23:32:37.232922+01:00"
+      }
     },
     {
       "date": "2026-11-14",
@@ -570,7 +1107,12 @@
       "sourceTimestamp": "2026-11-14 18:09:30",
       "sourceEvidencePath": "efteranalys/2026-11-14/evidence/games_V85_2026-11-14_14_5.json.gz",
       "resultUrl": "https://www.atg.se/spel/2026-11-14/V85/eskilstuna/resultat",
-      "receiptSource": "Användarens uppladdade inlämningskvitto för Eskilstuna 14 november 2026."
+      "receiptSource": "Användarens uppladdade inlämningskvitto för Eskilstuna 14 november 2026.",
+      "receiptEvidence": {
+        "path": "resultat/kvitton/2026-11-14.png",
+        "sha256": "4cedf3c6ef9bdf14e2e493d9fb094ae3f97ec906e381a1cffd4422a30f89e4f0",
+        "confirmedAt": "2026-12-07T23:32:37.232922+01:00"
+      }
     },
     {
       "date": "2026-11-07",

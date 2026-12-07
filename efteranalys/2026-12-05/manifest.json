@@ -2,8 +2,8 @@
   "publishedAt": "2026-12-05T21:12:07.833744+01:00",
   "files": {
     "index.html": {
-      "sha256": "2a176aa8e2fc593e2b1696bd3012e4cf05d6d7ead1e7d3737376d3088a78d63f",
-      "bytes": 16132
+      "sha256": "d5bc014b65b0c886b2b7a00110012eca402a0dd3e8115168e9eb739d02ef62e7",
+      "bytes": 16499
     },
     "lessons.json": {
       "sha256": "ab6d6a5bda7dc7da892f7146d2c699425167759636ffcd9df74dbe93f1e970d1",
@@ -42,12 +42,13 @@
       "bytes": 51713
     },
     "results.json": {
-      "sha256": "db9f5e959b1f72578519931e0136c46964a829b45bfc56c3b2f26342f249083e",
-      "bytes": 130832
+      "sha256": "970f78cb0518404f282df4b638edfc445277d2675a08882dbc405cab436ac4de",
+      "bytes": 131716
     },
     "verification.json": {
-      "sha256": "3f2e5911cf9426ca9e5997ff14b66a396c9e7b745c8ba56779d8708c5b1620b6",
-      "bytes": 3336
+      "sha256": "ff96f825eec34d1f087019287f7d0553d560743c060101dc3a3b454c67d8cc08",
+      "bytes": 3427
     }
-  }
+  },
+  "correctedAt": "2026-12-07T23:32:37.232922+01:00"
 }
