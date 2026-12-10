@@ -1,6 +1,18 @@
 {
-  "current": "2026-12-05-aby",
+  "current": "2026-12-12-ostersund",
   "rounds": [
+    {
+      "id": "2026-12-12-ostersund",
+      "date": "2026-12-12",
+      "track": "Östersund",
+      "gameType": "V75",
+      "legs": 7,
+      "status": "upcoming",
+      "data": "rounds/2026-12-12-ostersund/data.json",
+      "analysis": "rounds/2026-12-12-ostersund/analysis.json",
+      "overview": "uppdateringar/2026-12-10/",
+      "sourceUrl": "https://www.atg.se/spel/2026-12-12/V75/ostersund"
+    },
     {
       "id": "2026-12-05-aby",
       "date": "2026-12-05",
@@ -10,7 +22,7 @@
       "status": "completed",
       "data": "rounds/2026-12-05-aby/data.json",
       "analysis": "rounds/2026-12-05-aby/analysis.json",
-      "overview": "uppdateringar/2026-12-05/",
+      "overview": "archive/2026-12-05-aby/forhand.html",
       "sourceUrl": "https://www.atg.se/spel/2026-12-05/V75/aby",
       "review": "efteranalys/2026-12-05/"
     },

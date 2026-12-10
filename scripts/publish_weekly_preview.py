@@ -64,6 +64,9 @@ def main():
             for key,label in [('front_shoe','fram'),('back_shoe','bak')]:
                 gear.append(('skor ' if equipment.get(key)==1 else 'barfota ' if equipment.get(key)==0 else 'okänt ')+label)
             argument+=' Anmält: '+', '.join(gear)+'. Kusk: '+h['driver']+'.'
+            if r['startMethod']=='volte':risk+=' Voltstart: startmomentet är osäkert; bakspår eller tillägg kan kräva extra mark. '
+            if h['distance']>r['distance']:risk+=f" Hästen står {h['distance']-r['distance']} meter bakom grunddistansen."
+            if r['distance']>=2600:risk+=' Ingen individuell uthållighetsbedömning kan säkerställas av enbart femstartsproxyer.'
             item={**h,'leg':l,'historicalRank':m['historyScoreRank'],'expandedRank':m['expandedScoreRank'],'formProxy':proxy(l,h['number'],'form'),'classProxy':proxy(l,h['number'],'class'),'lastFive':f.get('lastFive',[]),'equipment':equipment,'reason':argument,'risk':risk,'sources':[data['sourceUrl'],f"https://www.atg.se/services/racinginfo/v1/api/races/{r['raceId']}/extended"]}
             reviewed.append(item)
             if h['pct']<10 and m['historyScoreRank']<=6 and proofs:qualified.append({**item,'qualifyingProxies':proofs})
@@ -74,14 +77,15 @@ def main():
             picks.append({**p,'type':'outsider'});used.add(p['leg'])
     # Reviewed consensus candidates, with explicit opposition and no probability claim.
     spikes=[]
-    for l,n in ((3,10),(7,6)):
+    for l,n in [(r['leg'], r['top3']['historyScore'][0]) for r in models['races'] if r['top3']['historyScore'][0]==r['top3']['expandedScore'][0]]:
         m=mh[l,n]
         if m['historyScoreRank']>2 or m['expandedScoreRank']>2:continue
         p=next(x for x in reviewed if x['leg']==l and x['number']==n)
-        if l==3:p={**p,'risk':p['risk']+' Bakspår 10 kräver rätt ryggar och tempo; Karat River och Baron Tilly har starkt marknadsstöd.'}
-        if l==7:p={**p,'risk':p['risk']+' Fem topp tre och tre segrar i senaste fem ger formstöd, men jämförbart fartmått över lång distans saknas.'}
         challengers=[h['name'] for h in sorted(active(l),key=lambda h:-h['pct']) if h['number']!=n][:2]
-        spikes.append({**p,'challengers':challengers,'reason':p['reason']+' Preliminär arbetsspik, inte kalibrerad vinstchans.'})
+        spikes.append({**p,'type':'spike','challengers':challengers,'reason':p['reason']+' Preliminär arbetsspik, inte kalibrerad vinstchans.'})
+    spikes=sorted(spikes,key=lambda p:(-p['pct'],p['leg']))[:2]
+    latest=sorted(read(ROOT/'resultat/data.json')['rounds'],key=lambda r:r['date'])[-1]
+    budget_limit=latest['costSEK']
     systems={}; base=[];reserves=[]
     for l in races:
         hist=next(r for r in models['races'] if r['leg']==l)['top3']['historyScore']
@@ -90,9 +94,9 @@ def main():
         spike=next((p for p in spikes if p['leg']==l),None)
         base.append([spike['number']] if spike else ns[:5])
         reserves.append({'leg':l,'numbers':[h['number'] for h in sorted(active(l),key=lambda h:(-h['pct'],h['number']))]})
-    # Latest confirmed stake: 900 SEK. Trim the lowest-priority tail until
+    # Trim the lowest-priority tail to the latest confirmed stake example;
     # the explicit example budget is met; keep spike legs untouched.
-    while math.prod(map(len,base))*.6>900:
+    while math.prod(map(len,base))*.6>budget_limit:
         candidates=[(len(ns),i) for i,ns in enumerate(base) if len(ns)>1 and not any(p['leg']==i+1 for p in spikes)]
         if not candidates:break
         _,i=max(candidates);base[i].pop()
@@ -100,15 +104,15 @@ def main():
     for p in spikes:
         opp=next(h['number'] for h in active(p['leg']) if h['name']==p['challengers'][0]);b[p['leg']-1].append(opp)
     for key,sel in [('A',base),('BUncut',b)]:
-        rows=math.prod(map(len,sel));systems[key]={'selections':sel,'reserveOrder':reserves,'rows':rows,'costSEK':round(rows*.6,2)}
+        rows=math.prod(map(len,sel));systems[key]={'selections':sel,'reserveOrder':[{'leg':r['leg'],'numbers':[n for n in r['numbers'] if n not in sel[r['leg']-1]]} for r in reserves],'rows':rows,'costSEK':round(rows*.6,2)}
     budget=systems['A']['costSEK'];limited=[list(x) for x in b];removed=[]
     while math.prod(map(len,limited))*.6>budget:
         candidates=[(len(ns),i) for i,ns in enumerate(limited) if len(ns)>1 and not any(p['leg']==i+1 for p in spikes)]
         if not candidates:break
         _,i=max(candidates);removed.append({'leg':i+1,'number':limited[i].pop()})
-    rows=math.prod(map(len,limited));systems['BWithinBudget']={'selections':limited,'reserveOrder':reserves,'rows':rows,'costSEK':round(rows*.6,2),'removedToFit':removed}
+    rows=math.prod(map(len,limited));systems['BWithinBudget']={'selections':limited,'reserveOrder':[{'leg':r['leg'],'numbers':[n for n in r['numbers'] if n not in limited[r['leg']-1]]} for r in reserves],'rows':rows,'costSEK':round(rows*.6,2),'removedToFit':removed}
     removed_text=', '.join(f"V75-{p['leg']} #{p['number']} {name(p['leg'],p['number'])}" for p in removed)
-    analysis={'schemaVersion':1,'roundId':info['id'],'gameId':data['gameId'],'snapshotId':data['snapshotId'],'sourceAt':data['sourceAt'],'reviewedAt':now.isoformat(),'version':now.isoformat(),'status':phase,'picks':picks,'spikeCandidates':spikes,'qualifiedOutsiders':qualified,'outsiderRuleSource':'efteranalys/2026-11-21/lessons.json#followUp','theoreticalSystems':{'rowPriceSEK':.6,'stakeFraction':1,'budgetExampleSEK':budget,**systems},'limitations':['Samma aktuella snapshot för marknad och båda modeller.','Modellpoäng är inte kalibrerade vinstchanser.','B inom budget tar bort sista garderingsstreck enligt den frysta ordningen; det är ett teoretiskt jämförelsealternativ.']}
+    analysis={'schemaVersion':1,'roundId':info['id'],'gameId':data['gameId'],'snapshotId':data['snapshotId'],'sourceAt':data['sourceAt'],'reviewedAt':now.isoformat(),'version':now.isoformat(),'status':phase,'picks':picks+spikes,'spikeCandidates':spikes,'qualifiedOutsiders':qualified,'outsiderRuleSource':'efteranalys/2026-11-21/lessons.json#followUp','theoreticalSystems':{'rowPriceSEK':.6,'pricingBasis':'Räkneantagande från senast bekräftade V75-kvitto; aktuell omgång har inget verifierat radpris i importerad ATG-data.','stakeFraction':1,'budgetExampleSEK':budget,'budgetLimitSEK':budget_limit,'budgetSource':f"Senast bekräftad kupong {latest['date']}: {budget_limit} kr.",**systems},'limitations':['Samma aktuella snapshot för marknad och båda modeller.','Modellpoäng är inte kalibrerade vinstchanser.','B inom budget tar bort sista garderingsstreck enligt den frysta ordningen; det är ett teoretiskt jämförelsealternativ.']}
     write(rd/'analysis.json',analysis);write(batch/'analysis.json',analysis)
     write(batch/'manual-review.json',{'snapshotId':data['snapshotId'],'reviewedAt':now.isoformat(),'activeHorsesReviewed':len(reviewed),'horses':reviewed})
     write(batch/'market.json',{'capturedAt':data['retrievedAt'],'sourceAt':data['sourceAt'],'snapshotId':data['snapshotId'],'races':market})
@@ -125,47 +129,36 @@ def main():
     write(batch.parent/'prestart-index.json',{'schemaVersion':1,'roundId':info['id'],'gameId':data['gameId'],'primaryBatch':batch.name,'snapshotId':data['snapshotId'],'sourceAt':data['sourceAt'],'selectedAt':dt.datetime.now(dt.timezone.utc).isoformat(),'observedAt':models['observedAt'],'captureWindow':{'startedAt':models['runStartedAt'],'finishedAt':dt.datetime.now(dt.timezone.utc).isoformat()},'files':{k:batch.name+'/'+v for k,v in {'manifest':'manifest.json','models':'models.json','market':'market.json','analysis':'analysis.json','manualReview':'manual-review.json','externalSources':'external-sources.json','verification':'verification.json','versions':'versions.json'}.items()},'bettingDeadline':data['startTime'],'status':phase,'note':'Inte den slutliga lördagsobservationen.'})
     info['overview']='uppdateringar/'+now.date().isoformat()+'/'
     write(ROOT/'rounds.json',cfg)
-    previous=read(ROOT/'research/comparison/2026-12-05/20261203T190244Z/published-data.json')
-    changes=[]
-    prior={(r['leg'],h['number']):h for r in previous['races'] for h in r['starts']}
-    for r in data['races']:
-        for h in r['starts']:
-            p=prior[r['leg'],h['number']]
-            for k in ('scratched','driver'):
-                if h[k]!=p[k]:changes.append({'leg':r['leg'],'number':h['number'],'name':h['name'],'type':k,'before':p[k],'after':h[k]})
-            if not h['scratched'] and abs(h['pct']-p['pct'])>=1:changes.append({'leg':r['leg'],'number':h['number'],'name':h['name'],'type':'pct','before':p['pct'],'after':h['pct']})
-    previous_models=read(ROOT/'research/comparison/2026-12-05/20261203T190244Z/models.json')
-    pe={(r['leg'],h['number']):h['equipment'] for r in previous_models['races'] for h in r['horses']}
-    for key,h in mh.items():
-        if key in pe and pe[key]!=h['equipment']:changes.append({'leg':key[0],'number':key[1],'name':h['name'],'type':'equipment','before':pe[key],'after':h['equipment']})
-    write(batch/'changes-since-thursday.json',{'comparedAt':now.isoformat(),'changes':changes,'previousTurnoverSEK':previous['turnoverSEK'],'turnoverSEK':data['turnoverSEK']})
-    manifest=read(batch/'manifest.json')
-    p=batch/'changes-since-thursday.json';manifest['files'][p.name]={'sha256':digest(p),'bytes':p.stat().st_size}
-    write(batch/'manifest.json',manifest)
-    report=ROOT/'uppdateringar'/now.date().isoformat(); report.mkdir(parents=True,exist_ok=True)
+    title=f"{data['track']} {data['date']} — preliminär {weekday}"
     prefix='../../'+str(batch.relative_to(ROOT))+'/'
-    cards=''.join(f"<article class='panel'><h3>V75-{p['leg']} #{p['number']} {esc(p['name'])} · {p['pct']} %</h3><p>{esc(p['reason'])}</p><p>Risk: {esc(p['risk'])}</p></article>" for p in picks)
-    spikescards=''.join(f"<article class='panel'><h3>V75-{p['leg']} #{p['number']} {esc(p['name'])}</h3><p>{esc(p['reason'])}</p><p>{esc(p['risk'])}</p></article>" for p in spikes) or '<p>Ingen tillräckligt granskad arbetsspik i denna observation.</p>'
-    rows=''
-    for r in models['races']:
-        l=r['leg']; rows+=f"<tr><td>{l}</td><td>{esc(', '.join(str(n)+' '+name(l,n) for n in r['top3']['historyScore']))}</td><td>{esc(', '.join(str(n)+' '+name(l,n) for n in r['top3']['expandedScore']))}</td><td>{esc(', '.join(str(h['number'])+' '+h['name'] for h in market[l-1]['top3']))}</td></tr>"
-    st=''.join(f"<tr><td>{key}</td><td>{' / '.join(','.join(map(str,ns)) for ns in s['selections'])}</td><td>{s['rows']}</td><td>{s['costSEK']} kr</td></tr>" for key,s in systems.items())
-    content=f'''<!doctype html><html lang="sv"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Åby 5 december – preliminär {weekday} | V75travet.se</title><link rel="stylesheet" href="../../site-shell.css"><link rel="stylesheet" href="../../v75-brand.css"><link rel="stylesheet" href="../../efteranalys/reports.css"><script src="../../site-navigation.js" defer></script></head><body class="review-page"><main><a href="../../">V75travet.se</a><h1>Åby 5 december – preliminär {weekday}</h1><p>ATG-källtid {data['sourceAt']}, hämtad {data['retrievedAt']}. {len(reviewed)} aktiva av 95 anmälda. Omsättning {data['turnoverSEK']} kr. Spelstopp {data['startTime']}.</p><p>Modellpoäng är inte kalibrerade vinstchanser. Båda modellerna använder samma marknadssnapshot. Den utökade modellen är experimentell och marknadspåverkad; historiska testmått gäller V85.</p><h2>Prioriterade skrällar</h2>{cards}<p>Urval enligt beslutet 22 november: under 10 %, historikrank 1–6, bästa tredjedelen i form eller klass med minst halva fältet täckt; högst tre och en per lopp.</p><h2>Preliminära arbetsspikar</h2>{spikescards}<h2>Modeller och marknadsbaslinje</h2><p>Sex vinnarodds är censurerade vid 99,99. Den utökade modellen placerar Global Bodyguard och Ture L.A. i topp tre trots saknade exakta odds. De signalerna kräver försiktighet och är inte automatiskt garderingsförslag.</p><div class="table-wrap"><table><tr><th>Avd</th><th>Historisk CatBoost</th><th>Utökad CatBoost</th><th>Marknad topp tre</th></tr>{rows}</table></div><h2>Teoretiska system</h2><p>Radpris 0,60 kr, insatsandel 100 %. A-budgeten är ett räkneexempel på {budget} kr, härledd ur de frysta urvalen. Inga spel är lagda.</p><div class="table-wrap"><table><tr><th>Alternativ</th><th>Val avd 1–7</th><th>Rader</th><th>Kostnad</th></tr>{st}</table></div><p>Oskuret B kostar {systems['BUncut']['costSEK']-budget} kr mer än A. B inom budget tar bort {esc(removed_text)}. Full reservordning och samtliga val finns i analysfilen.</p><h2>Förändringar sedan torsdag</h2><ul>{''.join('<li>V75-'+str(c['leg'])+' #'+str(c['number'])+' '+esc(c['name'])+': '+esc(c['type'])+' '+esc(c['before'])+' → '+esc(c['after'])+'</li>' for c in changes)}</ul><p>Omsättning torsdag {previous['turnoverSEK']} kr → fredag {data['turnoverSEK']} kr. <a href="{prefix}changes-since-thursday.json">Alla verifierade förändringar</a>.</p><h2>Granskning och källor</h2><p>Samtliga aktiva hästar har dokumenterade form- och klassproxyer, spår, distans, aktuella kuskar och anmäld utrustning. Faktisk spetschans och dagsform saknar verifierat underlag. Fredagens ändringar sedan torsdag redovisas nedan; tidigare observation är bevarad. Utrustningsflaggor i ATG-underlaget gäller rapporterade ändringar, inte säkra prestationsförbättringar.</p><p>Travia publicerade Prince Harry som spik och Do it Dorothy som outsider. Grupperna är oordnade. Tipper visar ett offentligt system; deras ranking har inte gjorts om till strikt topp tre här. Travtips AI gav svar med blandad aktualitet. Övriga källor saknar fångad aktuell prognos.</p><p><a href="{prefix}manual-review.json">Granskning av alla aktiva</a> · <a href="{prefix}analysis.json">Urval, system och reserver</a> · <a href="{prefix}models.json">Båda modellernas frysta prognoser</a> · <a href="{prefix}external-sources.json">Externa källor</a> · <a href="../../archive/2026-11-28-solvalla/forhand.html">Solvallas arkiverade startsida</a></p></main></body></html>'''
+    def names(l,ns):return ', '.join(str(n)+' '+name(l,n) for n in ns)
+    def cards(items):
+        return ''.join(f"<article class='panel'><h3>{data['gameType']}-{p['leg']} #{p['number']} {esc(p['name'])} · {p['pct']} %</h3><p>{esc(p['reason'])}</p><p><strong>Risk:</strong> {esc(p['risk'])}</p></article>" for p in items) or '<p>Inga kandidater klarar granskningen i denna observation.</p>'
+    comparison=''.join(f"<tr><td>{r['leg']}</td><td>{esc(names(r['leg'],r['top3']['historyScore']))}</td><td>{esc(names(r['leg'],r['top3']['expandedScore']))}</td><td>{esc(names(r['leg'],[h['number'] for h in market[r['leg']-1]['top3']]))}</td></tr>" for r in models['races'])
+    system_rows=''.join(f"<tr><td>{key}</td><td>{' / '.join(','.join(map(str,ns)) for ns in s['selections'])}</td><td>{s['rows']}</td><td>{s['costSEK']:.2f} kr</td></tr>" for key,s in systems.items())
+    field=''
+    for r in data['races']:
+        l=r['leg'];field+=f"<h3>{data['gameType']}-{l} · {r['distance']} m {esc(r['startMethod'])}</h3>"
+        for p in (h for h in reviewed if h['leg']==l):
+            category='favorit' if p['number']==market[l-1]['top3'][0]['number'] else 'lågprocentare' if p['pct']<10 else 'utmanare'
+            field+=f"<details><summary>#{p['number']} {esc(p['name'])} · {category} · {p['pct']} % · odds {p['odds'] if p['odds'] else 'saknas/censurerat'}</summary><p>{esc(p['reason'])}</p><p>{esc(p['risk'])}</p><p><a href='{esc(p['sources'][1])}'>ATG form- och identitetskälla</a></p></details>"
+    external=read(batch/'external-sources.json')
+    external_text=''.join('<li>'+esc(s['name'])+': '+esc(s['status'])+'</li>' for s in external['sources'])
+    total=sum(len(r['starts']) for r in data['races']); scratched=total-len(reviewed)
+    report=ROOT/'uppdateringar'/now.date().isoformat();report.mkdir(parents=True,exist_ok=True)
+    content=f'''<!doctype html><html lang="sv"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{esc(title)} | V75travet.se</title><link rel="stylesheet" href="../../site-shell.css"><link rel="stylesheet" href="../../v75-brand.css"><link rel="stylesheet" href="../../efteranalys/reports.css"><script src="../../site-navigation.js" defer></script></head><body class="review-page"><main><a href="../../">V75travet.se</a><h1>{esc(title)}</h1><p>ATG-källtid {data['sourceAt']}. Hämtad {data['retrievedAt']}. {len(reviewed)} aktiva av {total} anmälda, {scratched} strukna. Omsättning {data['turnoverSEK']:.2f} kr. Verifierat spelstopp {data['startTime']}.</p><p>GameId {data['gameId']}. Snapshot {data['snapshotId']}. Preliminärt underlag som kan ändras före start. Inga spel är lagda.</p><h2>Prioriterade skrällar</h2>{cards(picks)}<p>Urval enligt beslutet 22 november: under 10 %, historikrank 1–6 och bästa tredjedelen i form eller klass med minst halva fältet täckt. Högst tre totalt och en per avdelning. Detta är en oprövad urvalsregel.</p><h2>Preliminära arbetsspikar</h2>{cards(spikes)}<p>Arbetsspik är ett redaktionellt systemval. Ingen kalibrerad vinstchans över 50 % har fastställts. Motbuden ingår i alternativ B.</p><h2>Båda modellerna och marknadsbaslinjen</h2><p>Modellpoäng är inte kalibrerade vinstchanser. Historisk CatBoost är historikbaserad; utökad CatBoost är experimentell och marknadspåverkad. Historiska testmått gäller V85, inte separat V75-validering. Tidiga odds med låg omsättning och censurerade 99,99-odds kräver försiktighet.</p><div class="table-wrap"><table><tr><th>Avd</th><th>Historisk CatBoost</th><th>Utökad CatBoost</th><th>Marknad topp tre</th></tr>{comparison}</table></div><h2>Teoretiska jämförelsesystem</h2><p>Räkneantagande: radpris 0,60 kr från senast bekräftade V75-kvitto och insatsandel 100 %. ATG-importen saknar verifierat radpris för den aktuella omgången; kostnaderna är därför preliminära. Räkneexemplets budgettak {budget_limit:.2f} kr kommer från senast bekräftad kupong {latest['date']}. A:s faktiska kostnad {budget:.2f} kr används för den parade jämförelsen.</p><div class="table-wrap"><table><tr><th>Alternativ</th><th>Val avd 1–{data['legs']}</th><th>Rader</th><th>Kostnad</th></tr>{system_rows}</table></div><p>Oskuret B kostar {systems['BUncut']['costSEK']-budget:.2f} kr mer än A. B inom budget tar bort: {esc(removed_text) or 'inga streck'}. Full reservordning finns i <a href="{prefix}analysis.json">analysfilen</a>.</p><h2>Samtliga aktiva hästar</h2><p>Form, klass och distans bedöms genom dokumenterade historiska proxyer. Spår och startmetod visas, men faktisk spetschans och dagsform är inte verifierade. Anmäld utrustning är en aktuell uppgift, inte ett påstående om ändring från tidigare start. Kusk- och utrustningsförändringar kräver en jämförbar tidigare observation för samma omgång; det saknas i denna första veckosnapshot. Ingen tidigare omgång har använts som förändringsbas.</p>{field}<h2>Externa källor och begränsningar</h2><ul>{external_text}</ul><p>Olösta ties och oordnade grupper blir inte strikt topp tre. Saknade eller låsta prognoser har inte återskapats.</p><p><a href="{prefix}manual-review.json">Full granskning</a> · <a href="{prefix}models.json">Båda modellernas frysta prognoser</a> · <a href="{prefix}market.json">Marknadsbaslinje</a> · <a href="{prefix}external-sources.json">Externa källbevis och capture-tider</a> · <a href="{prefix}manifest.json">Manifest</a> · <a href="../../archive/2026-12-05-aby/forhand.html">Åbys arkiverade startsida</a></p></main></body></html>'''
     (report/'index.html').write_text(content)
     home=(ROOT/'index.html').read_text()
-    home=home.replace('Solvalla 28 november','Åby 5 december').replace('Solvalla.','Åby.').replace('28 NOVEMBER 2026','5 DECEMBER 2026').replace('Lördag 28 november','Lördag 5 december').replace('2026-11-28/V75/solvalla','2026-12-05/V75/aby').replace('Slutlig lördagsfrysning','Preliminär torsdag').replace('28 november 11.03','3 december 19.48').replace('rounds/2026-11-28-solvalla/model.json','rounds/2026-12-05-aby/model.json')
+    home=home.replace('Åby 5 december','Östersund 12 december').replace('Åby.','Östersund.').replace('5 DECEMBER 2026','12 DECEMBER 2026').replace('Lördag 5 december','Lördag 12 december').replace('2026-12-05/V75/aby','2026-12-12/V75/ostersund').replace('Slutlig lördagsfrysning','Preliminär '+weekday).replace('rounds/2026-12-05-aby/model.json',f"rounds/{info['id']}/model.json").replace('verifierade Åby-snapshoten','verifierade Östersund-snapshoten')
     home=re.sub(r'<div id="data-status".*?</div>',f'<div id="data-status" class="data-notice">Verifierat ATG-underlag: {len(reviewed)} aktiva. Källtid {data["sourceAt"]}.</div>',home,count=1)
-    home=re.sub(r'<p class="data-notice"><strong>Fryst före start\.</strong>.*?</p>',f'<p class="data-notice"><strong>Preliminär torsdag.</strong> Omsättning {data["turnoverSEK"]} kr. <a href="./uppdateringar/{now.date()}/">Veckans rapport och system</a></p>',home,count=1)
-    home=home.replace('./uppdateringar/2026-11-28/',f'./uppdateringar/{now.date()}/').replace('Lördagsrapport','Torsdagsrapport').replace('lördagsrapporten','torsdagsrapporten')
-    home=re.sub(r'<p class="data-notice">Lördagens prioriterade skrällar.*?</p>', '<p class="data-notice">Prioriterade skrällar: '+esc(', '.join(f"V75-{p['leg']} {p['number']} {p['name']} ({p['pct']} %)" for p in picks))+'.</p>',home)
-    home=re.sub(r'<p>(?:Fine Manners i V75-1|Preliminära arbetsspikar:).*?</p>','<p>Preliminära arbetsspikar: '+esc(', '.join(f"V75-{p['leg']} {p['number']} {p['name']}" for p in spikes))+'. Motbud och risker finns i korten och rapporten.</p>',home)
-    source_local=dt.datetime.fromisoformat(data['sourceAt']).strftime('%d december %H.%M')
-    home=re.sub(r'(<dd id="source-time">).*?(</dd>)',lambda m:m[1]+source_local+m[2],home)
-    home=home.replace('Preliminär torsdag','Preliminär '+weekday).replace('Torsdagsrapport','Fredagsrapport').replace('torsdagsrapporten','fredagsrapporten')
-    home=home.replace('./uppdateringar/2026-12-03/','./uppdateringar/'+now.date().isoformat()+'/')
-    home=re.sub(r'<p class="data-notice"><strong>Preliminär .*?</p>',f'<p class="data-notice"><strong>Preliminär {weekday}.</strong> Omsättning {data["turnoverSEK"]} kr. <a href="./uppdateringar/{now.date()}/">Veckans rapport och system</a> · <a href="./uppdateringar/2026-12-03/">Bevarad torsdagsrapport</a></p>',home,count=1)
-    home=re.sub(r'<p class="data-notice">Prioriterade skrällar:.*?</p>','<p class="data-notice">Prioriterade skrällar: '+esc(', '.join(f"V75-{p['leg']} {p['number']} {p['name']} ({p['pct']} %)" for p in picks))+'.</p>',home)
+    home=re.sub(r'<p class="data-notice"><strong>.*?</p>',f'<p class="data-notice"><strong>Preliminär {weekday}.</strong> Omsättning {data["turnoverSEK"]} kr. <a href="./uppdateringar/{now.date()}/">Veckans rapport, system och marknadsbaslinje</a></p>',home,count=1)
+    home=home.replace('./uppdateringar/2026-12-05/',f'./uppdateringar/{now.date()}/').replace('Slutlig lördagsrapport','Preliminär veckorapport').replace('lördagsrapporten','veckorapporten')
+    home=re.sub(r'<p class="data-notice">Prioriterade skrällar:.*?</p>','<p class="data-notice">Prioriterade skrällar: '+esc(', '.join(f"V75-{p['leg']} #{p['number']} {p['name']} ({p['pct']} %)" for p in picks))+'.</p>',home)
+    home=re.sub(r'<p>(?:Slutliga|Preliminära) arbetsspikar:.*?</p>','<p>Preliminära arbetsspikar: '+esc(', '.join(f"V75-{p['leg']} #{p['number']} {p['name']}" for p in spikes))+'. Motbud och risker finns i korten och rapporten.</p>',home)
+    home=re.sub(r'(<dd id="source-time">).*?(</dd>)',lambda m:m[1]+esc(data['sourceAt'])+m[2],home)
     (ROOT/'index.html').write_text(home)
-    print(json.dumps({'batch':str(batch.relative_to(ROOT)),'picks':[(p['leg'],p['number'],p['name']) for p in picks],'spikes':[(p['leg'],p['number']) for p in spikes],'systems':systems},ensure_ascii=False))
+    structure=ROOT/'SITE_STRUCTURE.md';text=structure.read_text();start=text.index('`rounds.json` väljer');end=text.index('\n\nHuvudmenyn',start)
+    text=text[:start]+f"`rounds.json` väljer aktuell omgång. Aktuell arbetsyta är V75 Östersund 12 december 2026 med sju avdelningar. ATG-källtid {data['sourceAt']}; {len(reviewed)} aktiva av {total} anmälda. Båda modellvarianterna, formrapporten och marknadsbaslinjen är bundna till snapshot {data['snapshotId']}. Veckans preliminära rapport finns under `uppdateringar/{now.date()}/`. Åbys tidigare startsida är bevarad under `archive/2026-12-05-aby/forhand.html`; arkivering efter loppen är inte en ny förhandsfrysning."+text[end:];structure.write_text(text)
+    print(json.dumps({'batch':str(batch.relative_to(ROOT)),'picks':[(p['leg'],p['number'],p['name']) for p in picks],'spikes':[(p['leg'],p['number'],p['name']) for p in spikes],'systems':systems},ensure_ascii=False))
 
 if __name__=='__main__':main()

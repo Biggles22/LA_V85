@@ -24,7 +24,7 @@ class Tables(HTMLParser):
 
 def capture(data):
     sources=[]
-    for label,url in [('Travia omgångsanalys','https://travia.se/v75/aby-2026-12-05'),('Tipper Trav','https://tippertrav.se/'),('Travtips AI','https://travtips.ai/sv/tips/v75')]:
+    for label,url in [('Travia omgångsanalys','https://travia.se/'+data.get('gameType','V75').lower()+'/'+data['roundId'].split('-',3)[3]+'-'+data['date']),('Tipper Trav','https://tippertrav.se/'),('Travtips AI','https://travtips.ai/sv/tips/v75')]:
         record={'name':label,'url':url,'capturedAt':dt.datetime.now(dt.timezone.utc).isoformat()}
         try:
             with urllib.request.urlopen(urllib.request.Request(url,headers={'User-Agent':'V75travet research'}),timeout=25) as response:raw=response.read()
@@ -33,7 +33,7 @@ def capture(data):
             if label=='Tipper Trav':
                 tables=[rows for rows in parser.tables if rows and any('Tipper AI' in c for c in rows[0])]
                 records=[]
-                if len(tables)==data['legs'] and '2026-12-05' in text and 'Åby' in text:
+                if len(tables)==data['legs'] and data['date'] in text and data['track'] in text:
                     for leg,rows in enumerate(tables,1):
                         column=next(i for i,c in enumerate(rows[0]) if 'Tipper AI' in c)
                         known={h['number']:h for h in data['races'][leg-1]['starts'] if not h['scratched']}
@@ -63,8 +63,8 @@ def capture(data):
                 current_date=dt.date.fromisoformat(data['date'])
                 date_text=f'{current_date.day} december {current_date.year}'
                 status='public_partial_unordered' if picks and date_text in text and data['track'] in text else 'current_prediction_not_verified'
-                record.update(status=status,highlights=picks,publicationTimeText=stamp[0] if stamp else None,strictOrderedTop3=False,note='Offentliga höjdpunkter verifierade i webbkällan under körningen; A/B/C-grupper förblir oordnade.' if status=='public_partial_unordered' else 'Rätt aktuell omgång eller aktiva höjdpunkter kunde inte verifieras.')
-            else:record.update(status='current_prediction_not_verified',note='Aktuell strikt Åby-ranking kunde inte verifieras; inga äldre förstaval återanvänds.')
+                record.update(status=status,highlights=picks if status=='public_partial_unordered' else [],publicationTimeText=stamp[0] if stamp else None,strictOrderedTop3=False,note='Offentliga höjdpunkter verifierade i webbkällan under körningen; A/B/C-grupper förblir oordnade.' if status=='public_partial_unordered' else 'Rätt aktuell omgång eller aktiva höjdpunkter kunde inte verifieras.')
+            else:record.update(status='current_prediction_not_verified',note='Aktuell strikt omgångsranking kunde inte verifieras; inga äldre förstaval återanvänds.')
         except Exception as error:record.update(status='capture_failed',error=type(error).__name__)
         sources.append(record)
     sources += [{'name':n,'status':'current_prediction_not_captured'} for n in ['Travmaskinen','V46','Travia AI','Travtipsaren','ATG Elli','Simsalabim Heat Rank']]

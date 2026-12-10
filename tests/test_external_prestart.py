@@ -23,7 +23,7 @@ class TableEvidenceTests(unittest.TestCase):
             if leg==5:starts=[{'number':2,'name':'Five Billion','scratched':False}]
             if leg==6:starts=[{'number':4,'name':'O.M.Lewis','scratched':False}]
             races.append({'leg':leg,'raceId':f'r{leg}','starts':starts})
-        data={'date':'2026-12-05','track':'Åby','legs':7,'gameId':'g','races':races}
+        data={'roundId':'2026-12-05-aby','date':'2026-12-05','track':'Åby','legs':7,'gameId':'g','races':races}
         with patch('urllib.request.urlopen',return_value=Response()):
             source=capture(data)['sources'][0]
         self.assertEqual(source['status'],'public_partial_unordered')

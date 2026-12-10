@@ -1,0 +1,7965 @@
+{
+  "schemaVersion": 1,
+  "kind": "CATBOOST_PRESTART_RANKING",
+  "roundId": "2026-12-12-ostersund",
+  "gameId": "V75_2026-12-12_33_5",
+  "snapshotId": "0a7fba3f30208d6044cbd505216cb8c5645078d4648068629b6c3be19940d2f5",
+  "generatedAt": "2026-12-10T19:03:37.602053+00:00",
+  "model": "CatBoostClassifier",
+  "parameters": {
+    "iterations": 220,
+    "learning_rate": 0.045,
+    "depth": 5,
+    "l2_leaf_reg": 6,
+    "loss_function": "Logloss",
+    "thread_count": 2,
+    "random_seed": 214,
+    "verbose": false,
+    "allow_writing_files": false
+  },
+  "software": {
+    "catboost": "1.2.10",
+    "numpy": "2.3.5",
+    "python": "3.12.16",
+    "xgboost": "3.4.1"
+  },
+  "training": {
+    "starts": 12247,
+    "races": 1047,
+    "dates": 145,
+    "from": "2024-01-06",
+    "until": "2026-10-31",
+    "source": "research/historical_expanded_2024_2026.json",
+    "sha256": "e22dedcaa2c8c623ced57641b85dd1ae1025ab2b4c6caaa95b97be523e5c0975",
+    "excludedRaces": 21,
+    "byGameType": {
+      "V75": {
+        "races": 634,
+        "starts": 7441
+      },
+      "V85": {
+        "races": 413,
+        "starts": 4806
+      }
+    }
+  },
+  "features": [
+    "post",
+    "distance",
+    "field",
+    "auto",
+    "starts5",
+    "form_place_mean",
+    "win5",
+    "top3_5",
+    "days_off",
+    "gallop5",
+    "km_median",
+    "past_purse_log",
+    "post_field_ratio",
+    "form_percentile",
+    "wins_percentile",
+    "recent_km_percentile",
+    "purse_percentile"
+  ],
+  "validation": {
+    "scope": "V85_ONLY",
+    "folds": [
+      {
+        "date": "2025-10-25",
+        "trainUntil": "2025-10-18",
+        "trainStarts": 7441,
+        "trainV75Starts": 7441,
+        "metrics": {
+          "races": 8,
+          "top1Count": 3,
+          "top3Count": 5,
+          "top1Rate": 0.375,
+          "top3Rate": 0.625,
+          "raceLogLoss": 1.9127,
+          "horseBrier": 0.07449
+        }
+      },
+      {
+        "date": "2025-11-01",
+        "trainUntil": "2025-10-25",
+        "trainStarts": 7527,
+        "trainV75Starts": 7441,
+        "metrics": {
+          "races": 8,
+          "top1Count": 0,
+          "top3Count": 3,
+          "top1Rate": 0.0,
+          "top3Rate": 0.375,
+          "raceLogLoss": 2.4294,
+          "horseBrier": 0.08276
+        }
+      },
+      {
+        "date": "2025-11-08",
+        "trainUntil": "2025-11-01",
+        "trainStarts": 7620,
+        "trainV75Starts": 7441,
+        "metrics": {
+          "races": 8,
+          "top1Count": 3,
+          "top3Count": 4,
+          "top1Rate": 0.375,
+          "top3Rate": 0.5,
+          "raceLogLoss": 1.9642,
+          "horseBrier": 0.07494
+        }
+      },
+      {
+        "date": "2025-11-15",
+        "trainUntil": "2025-11-08",
+        "trainStarts": 7710,
+        "trainV75Starts": 7441,
+        "metrics": {
+          "races": 8,
+          "top1Count": 2,
+          "top3Count": 6,
+          "top1Rate": 0.25,
+          "top3Rate": 0.75,
+          "raceLogLoss": 1.8278,
+          "horseBrier": 0.06408
+        }
+      },
+      {
+        "date": "2025-11-22",
+        "trainUntil": "2025-11-15",
+        "trainStarts": 7808,
+        "trainV75Starts": 7441,
+        "metrics": {
+          "races": 8,
+          "top1Count": 2,
+          "top3Count": 5,
+          "top1Rate": 0.25,
+          "top3Rate": 0.625,
+          "raceLogLoss": 1.9447,
+          "horseBrier": 0.06767
+        }
+      },
+      {
+        "date": "2025-11-29",
+        "trainUntil": "2025-11-22",
+        "trainStarts": 7901,
+        "trainV75Starts": 7441,
+        "metrics": {
+          "races": 8,
+          "top1Count": 1,
+          "top3Count": 4,
+          "top1Rate": 0.125,
+          "top3Rate": 0.5,
+          "raceLogLoss": 2.3021,
+          "horseBrier": 0.07419
+        }
+      },
+      {
+        "date": "2025-12-06",
+        "trainUntil": "2025-11-29",
+        "trainStarts": 7993,
+        "trainV75Starts": 7441,
+        "metrics": {
+          "races": 8,
+          "top1Count": 2,
+          "top3Count": 4,
+          "top1Rate": 0.25,
+          "top3Rate": 0.5,
+          "raceLogLoss": 2.085,
+          "horseBrier": 0.06536
+        }
+      },
+      {
+        "date": "2025-12-13",
+        "trainUntil": "2025-12-06",
+        "trainStarts": 8089,
+        "trainV75Starts": 7441,
+        "metrics": {
+          "races": 8,
+          "top1Count": 1,
+          "top3Count": 4,
+          "top1Rate": 0.125,
+          "top3Rate": 0.5,
+          "raceLogLoss": 2.4214,
+          "horseBrier": 0.07478
+        }
+      },
+      {
+        "date": "2025-12-20",
+        "trainUntil": "2025-12-13",
+        "trainStarts": 8187,
+        "trainV75Starts": 7441,
+        "metrics": {
+          "races": 8,
+          "top1Count": 1,
+          "top3Count": 3,
+          "top1Rate": 0.125,
+          "top3Rate": 0.375,
+          "raceLogLoss": 2.4392,
+          "horseBrier": 0.07448
+        }
+      },
+      {
+        "date": "2025-12-27",
+        "trainUntil": "2025-12-20",
+        "trainStarts": 8282,
+        "trainV75Starts": 7441,
+        "metrics": {
+          "races": 8,
+          "top1Count": 1,
+          "top3Count": 3,
+          "top1Rate": 0.125,
+          "top3Rate": 0.375,
+          "raceLogLoss": 2.2407,
+          "horseBrier": 0.07423
+        }
+      },
+      {
+        "date": "2026-01-03",
+        "trainUntil": "2025-12-27",
+        "trainStarts": 8381,
+        "trainV75Starts": 7441,
+        "metrics": {
+          "races": 8,
+          "top1Count": 5,
+          "top3Count": 7,
+          "top1Rate": 0.625,
+          "top3Rate": 0.875,
+          "raceLogLoss": 1.5083,
+          "horseBrier": 0.05814
+        }
+      },
+      {
+        "date": "2026-01-10",
+        "trainUntil": "2026-01-03",
+        "trainStarts": 8468,
+        "trainV75Starts": 7441,
+        "metrics": {
+          "races": 8,
+          "top1Count": 2,
+          "top3Count": 5,
+          "top1Rate": 0.25,
+          "top3Rate": 0.625,
+          "raceLogLoss": 1.8993,
+          "horseBrier": 0.07237
+        }
+      },
+      {
+        "date": "2026-01-17",
+        "trainUntil": "2026-01-10",
+        "trainStarts": 8558,
+        "trainV75Starts": 7441,
+        "metrics": {
+          "races": 8,
+          "top1Count": 2,
+          "top3Count": 6,
+          "top1Rate": 0.25,
+          "top3Rate": 0.75,
+          "raceLogLoss": 2.0177,
+          "horseBrier": 0.0725
+        }
+      },
+      {
+        "date": "2026-01-24",
+        "trainUntil": "2026-01-17",
+        "trainStarts": 8647,
+        "trainV75Starts": 7441,
+        "metrics": {
+          "races": 8,
+          "top1Count": 0,
+          "top3Count": 5,
+          "top1Rate": 0.0,
+          "top3Rate": 0.625,
+          "raceLogLoss": 2.222,
+          "horseBrier": 0.07571
+        }
+      },
+      {
+        "date": "2026-01-31",
+        "trainUntil": "2026-01-24",
+        "trainStarts": 8741,
+        "trainV75Starts": 7441,
+        "metrics": {
+          "races": 8,
+          "top1Count": 2,
+          "top3Count": 3,
+          "top1Rate": 0.25,
+          "top3Rate": 0.375,
+          "raceLogLoss": 2.3114,
+          "horseBrier": 0.07748
+        }
+      },
+      {
+        "date": "2026-02-07",
+        "trainUntil": "2026-01-31",
+        "trainStarts": 8832,
+        "trainV75Starts": 7441,
+        "metrics": {
+          "races": 8,
+          "top1Count": 2,
+          "top3Count": 4,
+          "top1Rate": 0.25,
+          "top3Rate": 0.5,
+          "raceLogLoss": 2.0841,
+          "horseBrier": 0.07077
+        }
+      },
+      {
+        "date": "2026-02-14",
+        "trainUntil": "2026-02-07",
+        "trainStarts": 8926,
+        "trainV75Starts": 7441,
+        "metrics": {
+          "races": 8,
+          "top1Count": 2,
+          "top3Count": 6,
+          "top1Rate": 0.25,
+          "top3Rate": 0.75,
+          "raceLogLoss": 1.8357,
+          "horseBrier": 0.07985
+        }
+      },
+      {
+        "date": "2026-02-21",
+        "trainUntil": "2026-02-14",
+        "trainStarts": 9011,
+        "trainV75Starts": 7441,
+        "metrics": {
+          "races": 8,
+          "top1Count": 3,
+          "top3Count": 5,
+          "top1Rate": 0.375,
+          "top3Rate": 0.625,
+          "raceLogLoss": 2.1975,
+          "horseBrier": 0.07389
+        }
+      },
+      {
+        "date": "2026-02-28",
+        "trainUntil": "2026-02-21",
+        "trainStarts": 9106,
+        "trainV75Starts": 7441,
+        "metrics": {
+          "races": 8,
+          "top1Count": 2,
+          "top3Count": 3,
+          "top1Rate": 0.25,
+          "top3Rate": 0.375,
+          "raceLogLoss": 2.1755,
+          "horseBrier": 0.07175
+        }
+      },
+      {
+        "date": "2026-03-07",
+        "trainUntil": "2026-02-28",
+        "trainStarts": 9200,
+        "trainV75Starts": 7441,
+        "metrics": {
+          "races": 7,
+          "top1Count": 2,
+          "top3Count": 5,
+          "top1Rate": 0.2857,
+          "top3Rate": 0.7143,
+          "raceLogLoss": 1.9183,
+          "horseBrier": 0.06964
+        }
+      },
+      {
+        "date": "2026-03-14",
+        "trainUntil": "2026-03-07",
+        "trainStarts": 9277,
+        "trainV75Starts": 7441,
+        "metrics": {
+          "races": 6,
+          "top1Count": 1,
+          "top3Count": 4,
+          "top1Rate": 0.1667,
+          "top3Rate": 0.6667,
+          "raceLogLoss": 1.9322,
+          "horseBrier": 0.07822
+        }
+      },
+      {
+        "date": "2026-03-21",
+        "trainUntil": "2026-03-14",
+        "trainStarts": 9341,
+        "trainV75Starts": 7441,
+        "metrics": {
+          "races": 8,
+          "top1Count": 2,
+          "top3Count": 7,
+          "top1Rate": 0.25,
+          "top3Rate": 0.875,
+          "raceLogLoss": 2.0133,
+          "horseBrier": 0.07036
+        }
+      },
+      {
+        "date": "2026-03-28",
+        "trainUntil": "2026-03-21",
+        "trainStarts": 9436,
+        "trainV75Starts": 7441,
+        "metrics": {
+          "races": 8,
+          "top1Count": 1,
+          "top3Count": 3,
+          "top1Rate": 0.125,
+          "top3Rate": 0.375,
+          "raceLogLoss": 2.5796,
+          "horseBrier": 0.08174
+        }
+      },
+      {
+        "date": "2026-04-04",
+        "trainUntil": "2026-03-28",
+        "trainStarts": 9530,
+        "trainV75Starts": 7441,
+        "metrics": {
+          "races": 4,
+          "top1Count": 1,
+          "top3Count": 3,
+          "top1Rate": 0.25,
+          "top3Rate": 0.75,
+          "raceLogLoss": 1.6973,
+          "horseBrier": 0.10819
+        }
+      },
+      {
+        "date": "2026-04-11",
+        "trainUntil": "2026-04-04",
+        "trainStarts": 9562,
+        "trainV75Starts": 7441,
+        "metrics": {
+          "races": 8,
+          "top1Count": 1,
+          "top3Count": 4,
+          "top1Rate": 0.125,
+          "top3Rate": 0.5,
+          "raceLogLoss": 2.1611,
+          "horseBrier": 0.07664
+        }
+      },
+      {
+        "date": "2026-04-18",
+        "trainUntil": "2026-04-11",
+        "trainStarts": 9654,
+        "trainV75Starts": 7441,
+        "metrics": {
+          "races": 8,
+          "top1Count": 1,
+          "top3Count": 1,
+          "top1Rate": 0.125,
+          "top3Rate": 0.125,
+          "raceLogLoss": 2.9165,
+          "horseBrier": 0.08091
+        }
+      },
+      {
+        "date": "2026-04-25",
+        "trainUntil": "2026-04-18",
+        "trainStarts": 9752,
+        "trainV75Starts": 7441,
+        "metrics": {
+          "races": 8,
+          "top1Count": 3,
+          "top3Count": 4,
+          "top1Rate": 0.375,
+          "top3Rate": 0.5,
+          "raceLogLoss": 2.3335,
+          "horseBrier": 0.0759
+        }
+      },
+      {
+        "date": "2026-05-02",
+        "trainUntil": "2026-04-25",
+        "trainStarts": 9850,
+        "trainV75Starts": 7441,
+        "metrics": {
+          "races": 8,
+          "top1Count": 4,
+          "top3Count": 5,
+          "top1Rate": 0.5,
+          "top3Rate": 0.625,
+          "raceLogLoss": 1.9439,
+          "horseBrier": 0.0707
+        }
+      },
+      {
+        "date": "2026-05-09",
+        "trainUntil": "2026-05-02",
+        "trainStarts": 9940,
+        "trainV75Starts": 7441,
+        "metrics": {
+          "races": 8,
+          "top1Count": 1,
+          "top3Count": 7,
+          "top1Rate": 0.125,
+          "top3Rate": 0.875,
+          "raceLogLoss": 1.9798,
+          "horseBrier": 0.07105
+        }
+      },
+      {
+        "date": "2026-05-16",
+        "trainUntil": "2026-05-09",
+        "trainStarts": 10036,
+        "trainV75Starts": 7441,
+        "metrics": {
+          "races": 8,
+          "top1Count": 2,
+          "top3Count": 3,
+          "top1Rate": 0.25,
+          "top3Rate": 0.375,
+          "raceLogLoss": 2.3078,
+          "horseBrier": 0.0788
+        }
+      },
+      {
+        "date": "2026-05-23",
+        "trainUntil": "2026-05-16",
+        "trainStarts": 10126,
+        "trainV75Starts": 7441,
+        "metrics": {
+          "races": 8,
+          "top1Count": 3,
+          "top3Count": 3,
+          "top1Rate": 0.375,
+          "top3Rate": 0.375,
+          "raceLogLoss": 2.3389,
+          "horseBrier": 0.07498
+        }
+      },
+      {
+        "date": "2026-05-30",
+        "trainUntil": "2026-05-23",
+        "trainStarts": 10225,
+        "trainV75Starts": 7441,
+        "metrics": {
+          "races": 8,
+          "top1Count": 0,
+          "top3Count": 4,
+          "top1Rate": 0.0,
+          "top3Rate": 0.5,
+          "raceLogLoss": 2.4625,
+          "horseBrier": 0.08196
+        }
+      },
+      {
+        "date": "2026-06-06",
+        "trainUntil": "2026-05-30",
+        "trainStarts": 10320,
+        "trainV75Starts": 7441,
+        "metrics": {
+          "races": 8,
+          "top1Count": 4,
+          "top3Count": 7,
+          "top1Rate": 0.5,
+          "top3Rate": 0.875,
+          "raceLogLoss": 1.8643,
+          "horseBrier": 0.07048
+        }
+      },
+      {
+        "date": "2026-06-13",
+        "trainUntil": "2026-06-06",
+        "trainStarts": 10411,
+        "trainV75Starts": 7441,
+        "metrics": {
+          "races": 8,
+          "top1Count": 1,
+          "top3Count": 1,
+          "top1Rate": 0.125,
+          "top3Rate": 0.125,
+          "raceLogLoss": 2.4771,
+          "horseBrier": 0.07783
+        }
+      },
+      {
+        "date": "2026-06-27",
+        "trainUntil": "2026-06-13",
+        "trainStarts": 10510,
+        "trainV75Starts": 7441,
+        "metrics": {
+          "races": 8,
+          "top1Count": 2,
+          "top3Count": 5,
+          "top1Rate": 0.25,
+          "top3Rate": 0.625,
+          "raceLogLoss": 2.1465,
+          "horseBrier": 0.07433
+        }
+      },
+      {
+        "date": "2026-07-04",
+        "trainUntil": "2026-06-27",
+        "trainStarts": 10602,
+        "trainV75Starts": 7441,
+        "metrics": {
+          "races": 8,
+          "top1Count": 3,
+          "top3Count": 6,
+          "top1Rate": 0.375,
+          "top3Rate": 0.75,
+          "raceLogLoss": 1.9535,
+          "horseBrier": 0.07306
+        }
+      },
+      {
+        "date": "2026-07-11",
+        "trainUntil": "2026-07-04",
+        "trainStarts": 10691,
+        "trainV75Starts": 7441,
+        "metrics": {
+          "races": 8,
+          "top1Count": 1,
+          "top3Count": 1,
+          "top1Rate": 0.125,
+          "top3Rate": 0.125,
+          "raceLogLoss": 2.2773,
+          "horseBrier": 0.07464
+        }
+      },
+      {
+        "date": "2026-07-18",
+        "trainUntil": "2026-07-11",
+        "trainStarts": 10791,
+        "trainV75Starts": 7441,
+        "metrics": {
+          "races": 8,
+          "top1Count": 1,
+          "top3Count": 5,
+          "top1Rate": 0.125,
+          "top3Rate": 0.625,
+          "raceLogLoss": 2.1912,
+          "horseBrier": 0.07785
+        }
+      },
+      {
+        "date": "2026-07-25",
+        "trainUntil": "2026-07-18",
+        "trainStarts": 10885,
+        "trainV75Starts": 7441,
+        "metrics": {
+          "races": 8,
+          "top1Count": 1,
+          "top3Count": 5,
+          "top1Rate": 0.125,
+          "top3Rate": 0.625,
+          "raceLogLoss": 1.9574,
+          "horseBrier": 0.07057
+        }
+      },
+      {
+        "date": "2026-08-01",
+        "trainUntil": "2026-07-25",
+        "trainStarts": 10980,
+        "trainV75Starts": 7441,
+        "metrics": {
+          "races": 8,
+          "top1Count": 1,
+          "top3Count": 4,
+          "top1Rate": 0.125,
+          "top3Rate": 0.5,
+          "raceLogLoss": 2.144,
+          "horseBrier": 0.07109
+        }
+      },
+      {
+        "date": "2026-08-08",
+        "trainUntil": "2026-08-01",
+        "trainStarts": 11077,
+        "trainV75Starts": 7441,
+        "metrics": {
+          "races": 8,
+          "top1Count": 3,
+          "top3Count": 5,
+          "top1Rate": 0.375,
+          "top3Rate": 0.625,
+          "raceLogLoss": 2.0348,
+          "horseBrier": 0.06912
+        }
+      },
+      {
+        "date": "2026-08-15",
+        "trainUntil": "2026-08-08",
+        "trainStarts": 11171,
+        "trainV75Starts": 7441,
+        "metrics": {
+          "races": 8,
+          "top1Count": 1,
+          "top3Count": 2,
+          "top1Rate": 0.125,
+          "top3Rate": 0.25,
+          "raceLogLoss": 2.5314,
+          "horseBrier": 0.08823
+        }
+      },
+      {
+        "date": "2026-08-22",
+        "trainUntil": "2026-08-15",
+        "trainStarts": 11258,
+        "trainV75Starts": 7441,
+        "metrics": {
+          "races": 8,
+          "top1Count": 1,
+          "top3Count": 4,
+          "top1Rate": 0.125,
+          "top3Rate": 0.5,
+          "raceLogLoss": 2.1706,
+          "horseBrier": 0.08485
+        }
+      },
+      {
+        "date": "2026-08-29",
+        "trainUntil": "2026-08-22",
+        "trainStarts": 11343,
+        "trainV75Starts": 7441,
+        "metrics": {
+          "races": 8,
+          "top1Count": 1,
+          "top3Count": 5,
+          "top1Rate": 0.125,
+          "top3Rate": 0.625,
+          "raceLogLoss": 2.1733,
+          "horseBrier": 0.07357
+        }
+      },
+      {
+        "date": "2026-09-05",
+        "trainUntil": "2026-08-29",
+        "trainStarts": 11440,
+        "trainV75Starts": 7441,
+        "metrics": {
+          "races": 8,
+          "top1Count": 1,
+          "top3Count": 1,
+          "top1Rate": 0.125,
+          "top3Rate": 0.125,
+          "raceLogLoss": 2.5819,
+          "horseBrier": 0.08369
+        }
+      },
+      {
+        "date": "2026-09-12",
+        "trainUntil": "2026-09-05",
+        "trainStarts": 11532,
+        "trainV75Starts": 7441,
+        "metrics": {
+          "races": 8,
+          "top1Count": 0,
+          "top3Count": 3,
+          "top1Rate": 0.0,
+          "top3Rate": 0.375,
+          "raceLogLoss": 2.4404,
+          "horseBrier": 0.08112
+        }
+      },
+      {
+        "date": "2026-09-19",
+        "trainUntil": "2026-09-12",
+        "trainStarts": 11630,
+        "trainV75Starts": 7441,
+        "metrics": {
+          "races": 8,
+          "top1Count": 1,
+          "top3Count": 5,
+          "top1Rate": 0.125,
+          "top3Rate": 0.625,
+          "raceLogLoss": 2.0668,
+          "horseBrier": 0.07068
+        }
+      },
+      {
+        "date": "2026-09-26",
+        "trainUntil": "2026-09-19",
+        "trainStarts": 11726,
+        "trainV75Starts": 7441,
+        "metrics": {
+          "races": 7,
+          "top1Count": 1,
+          "top3Count": 2,
+          "top1Rate": 0.1429,
+          "top3Rate": 0.2857,
+          "raceLogLoss": 2.3907,
+          "horseBrier": 0.07175
+        }
+      },
+      {
+        "date": "2026-10-03",
+        "trainUntil": "2026-09-26",
+        "trainStarts": 11812,
+        "trainV75Starts": 7441,
+        "metrics": {
+          "races": 8,
+          "top1Count": 0,
+          "top3Count": 4,
+          "top1Rate": 0.0,
+          "top3Rate": 0.5,
+          "raceLogLoss": 2.3908,
+          "horseBrier": 0.07277
+        }
+      },
+      {
+        "date": "2026-10-10",
+        "trainUntil": "2026-10-03",
+        "trainStarts": 11912,
+        "trainV75Starts": 7441,
+        "metrics": {
+          "races": 8,
+          "top1Count": 3,
+          "top3Count": 4,
+          "top1Rate": 0.375,
+          "top3Rate": 0.5,
+          "raceLogLoss": 2.0954,
+          "horseBrier": 0.06776
+        }
+      },
+      {
+        "date": "2026-10-17",
+        "trainUntil": "2026-10-10",
+        "trainStarts": 12009,
+        "trainV75Starts": 7441,
+        "metrics": {
+          "races": 8,
+          "top1Count": 2,
+          "top3Count": 3,
+          "top1Rate": 0.25,
+          "top3Rate": 0.375,
+          "raceLogLoss": 2.3594,
+          "horseBrier": 0.08053
+        }
+      },
+      {
+        "date": "2026-10-24",
+        "trainUntil": "2026-10-17",
+        "trainStarts": 12101,
+        "trainV75Starts": 7441,
+        "metrics": {
+          "races": 6,
+          "top1Count": 1,
+          "top3Count": 6,
+          "top1Rate": 0.1667,
+          "top3Rate": 1.0,
+          "raceLogLoss": 1.8144,
+          "horseBrier": 0.06243
+        }
+      },
+      {
+        "date": "2026-10-31",
+        "trainUntil": "2026-10-24",
+        "trainStarts": 12177,
+        "trainV75Starts": 7441,
+        "metrics": {
+          "races": 7,
+          "top1Count": 5,
+          "top3Count": 6,
+          "top1Rate": 0.7143,
+          "top3Rate": 0.8571,
+          "raceLogLoss": 1.3958,
+          "horseBrier": 0.06475
+        }
+      }
+    ],
+    "metrics": {
+      "races": 413,
+      "top1Count": 92,
+      "top3Count": 222,
+      "top1Rate": 0.2228,
+      "top3Rate": 0.5375,
+      "raceLogLoss": 2.1571,
+      "horseBrier": 0.07447
+    },
+    "pairedModel": {
+      "races": 405,
+      "top1Count": 90,
+      "top3Count": 217,
+      "top1Rate": 0.2222,
+      "top3Rate": 0.5358,
+      "raceLogLoss": 2.1578,
+      "horseBrier": 0.07438
+    },
+    "pairedXGBoost": {
+      "races": 405,
+      "top1Count": 102,
+      "top3Count": 216,
+      "top1Rate": 0.2519,
+      "top3Rate": 0.5333,
+      "raceLogLoss": 2.1612,
+      "horseBrier": 0.07454
+    },
+    "xgboostParameters": {
+      "n_estimators": 120,
+      "max_depth": 3,
+      "learning_rate": 0.055,
+      "subsample": 0.85,
+      "colsample_bytree": 0.85,
+      "reg_lambda": 5,
+      "objective": "binary:logistic",
+      "eval_metric": "logloss",
+      "tree_method": "hist",
+      "random_state": 214,
+      "n_jobs": 2
+    },
+    "retrospectiveFinalPool": {
+      "races": 405,
+      "top1Count": 155,
+      "top3Count": 290,
+      "top1Rate": 0.3827,
+      "top3Rate": 0.716,
+      "raceLogLoss": 1.8365,
+      "horseBrier": 0.06782
+    },
+    "marketCaveat": "Final pool, not an independently archived prestart observation.",
+    "byTrack": {
+      "Axevalla": {
+        "races": 16,
+        "top1Count": 3,
+        "top3Count": 8,
+        "top1Rate": 0.1875,
+        "top3Rate": 0.5,
+        "raceLogLoss": 2.1834,
+        "horseBrier": 0.0748
+      },
+      "Bergsåker": {
+        "races": 32,
+        "top1Count": 9,
+        "top3Count": 19,
+        "top1Rate": 0.2812,
+        "top3Rate": 0.5938,
+        "raceLogLoss": 2.1204,
+        "horseBrier": 0.07418
+      },
+      "Bjerke": {
+        "races": 13,
+        "top1Count": 6,
+        "top3Count": 10,
+        "top1Rate": 0.4615,
+        "top3Rate": 0.7692,
+        "raceLogLoss": 1.6434,
+        "horseBrier": 0.07097
+      },
+      "Boden": {
+        "races": 16,
+        "top1Count": 1,
+        "top3Count": 5,
+        "top1Rate": 0.0625,
+        "top3Rate": 0.3125,
+        "raceLogLoss": 2.4339,
+        "horseBrier": 0.0753
+      },
+      "Bollnäs": {
+        "races": 16,
+        "top1Count": 2,
+        "top3Count": 6,
+        "top1Rate": 0.125,
+        "top3Rate": 0.375,
+        "raceLogLoss": 2.437,
+        "horseBrier": 0.07574
+      },
+      "Eskilstuna": {
+        "races": 16,
+        "top1Count": 4,
+        "top3Count": 12,
+        "top1Rate": 0.25,
+        "top3Rate": 0.75,
+        "raceLogLoss": 1.9227,
+        "horseBrier": 0.06829
+      },
+      "Färjestad": {
+        "races": 16,
+        "top1Count": 3,
+        "top3Count": 8,
+        "top1Rate": 0.1875,
+        "top3Rate": 0.5,
+        "raceLogLoss": 2.1891,
+        "horseBrier": 0.07408
+      },
+      "Gävle": {
+        "races": 24,
+        "top1Count": 6,
+        "top3Count": 9,
+        "top1Rate": 0.25,
+        "top3Rate": 0.375,
+        "raceLogLoss": 2.313,
+        "horseBrier": 0.07658
+      },
+      "Hagmyren": {
+        "races": 8,
+        "top1Count": 0,
+        "top3Count": 3,
+        "top1Rate": 0.0,
+        "top3Rate": 0.375,
+        "raceLogLoss": 2.4404,
+        "horseBrier": 0.08112
+      },
+      "Halmstad": {
+        "races": 23,
+        "top1Count": 6,
+        "top3Count": 14,
+        "top1Rate": 0.2609,
+        "top3Rate": 0.6087,
+        "raceLogLoss": 2.1117,
+        "horseBrier": 0.07252
+      },
+      "Jägersro": {
+        "races": 46,
+        "top1Count": 13,
+        "top3Count": 28,
+        "top1Rate": 0.2826,
+        "top3Rate": 0.6087,
+        "raceLogLoss": 1.9947,
+        "horseBrier": 0.07086
+      },
+      "Kalmar": {
+        "races": 8,
+        "top1Count": 0,
+        "top3Count": 5,
+        "top1Rate": 0.0,
+        "top3Rate": 0.625,
+        "raceLogLoss": 2.222,
+        "horseBrier": 0.07571
+      },
+      "Klosterskogen": {
+        "races": 4,
+        "top1Count": 1,
+        "top3Count": 3,
+        "top1Rate": 0.25,
+        "top3Rate": 0.75,
+        "raceLogLoss": 1.6973,
+        "horseBrier": 0.10819
+      },
+      "Mantorp": {
+        "races": 8,
+        "top1Count": 4,
+        "top3Count": 7,
+        "top1Rate": 0.5,
+        "top3Rate": 0.875,
+        "raceLogLoss": 1.8643,
+        "horseBrier": 0.07048
+      },
+      "Romme": {
+        "races": 24,
+        "top1Count": 3,
+        "top3Count": 12,
+        "top1Rate": 0.125,
+        "top3Rate": 0.5,
+        "raceLogLoss": 2.1664,
+        "horseBrier": 0.07999
+      },
+      "Rättvik": {
+        "races": 8,
+        "top1Count": 1,
+        "top3Count": 4,
+        "top1Rate": 0.125,
+        "top3Rate": 0.5,
+        "raceLogLoss": 2.144,
+        "horseBrier": 0.07109
+      },
+      "Solvalla": {
+        "races": 40,
+        "top1Count": 7,
+        "top3Count": 19,
+        "top1Rate": 0.175,
+        "top3Rate": 0.475,
+        "raceLogLoss": 2.3047,
+        "horseBrier": 0.07528
+      },
+      "Tingsryd": {
+        "races": 8,
+        "top1Count": 2,
+        "top3Count": 3,
+        "top1Rate": 0.25,
+        "top3Rate": 0.375,
+        "raceLogLoss": 2.3078,
+        "horseBrier": 0.0788
+      },
+      "Umåker": {
+        "races": 8,
+        "top1Count": 4,
+        "top3Count": 5,
+        "top1Rate": 0.5,
+        "top3Rate": 0.625,
+        "raceLogLoss": 1.9439,
+        "horseBrier": 0.0707
+      },
+      "Åby": {
+        "races": 47,
+        "top1Count": 9,
+        "top3Count": 28,
+        "top1Rate": 0.1915,
+        "top3Rate": 0.5957,
+        "raceLogLoss": 2.134,
+        "horseBrier": 0.07449
+      },
+      "Årjäng": {
+        "races": 8,
+        "top1Count": 1,
+        "top3Count": 1,
+        "top1Rate": 0.125,
+        "top3Rate": 0.125,
+        "raceLogLoss": 2.2773,
+        "horseBrier": 0.07464
+      },
+      "Örebro": {
+        "races": 8,
+        "top1Count": 3,
+        "top3Count": 4,
+        "top1Rate": 0.375,
+        "top3Rate": 0.5,
+        "raceLogLoss": 2.3335,
+        "horseBrier": 0.0759
+      },
+      "Östersund": {
+        "races": 16,
+        "top1Count": 4,
+        "top3Count": 9,
+        "top1Rate": 0.25,
+        "top3Rate": 0.5625,
+        "raceLogLoss": 2.2281,
+        "horseBrier": 0.07195
+      }
+    },
+    "racePredictions": [
+      {
+        "raceId": "2025-10-25_7_10",
+        "date": "2025-10-25",
+        "gameType": "V85",
+        "top3": [
+          8,
+          11,
+          6
+        ],
+        "winner": 11
+      },
+      {
+        "raceId": "2025-10-25_7_3",
+        "date": "2025-10-25",
+        "gameType": "V85",
+        "top3": [
+          2,
+          1,
+          6
+        ],
+        "winner": 1
+      },
+      {
+        "raceId": "2025-10-25_7_4",
+        "date": "2025-10-25",
+        "gameType": "V85",
+        "top3": [
+          9,
+          8,
+          7
+        ],
+        "winner": 10
+      },
+      {
+        "raceId": "2025-10-25_7_5",
+        "date": "2025-10-25",
+        "gameType": "V85",
+        "top3": [
+          10,
+          12,
+          8
+        ],
+        "winner": 10
+      },
+      {
+        "raceId": "2025-10-25_7_6",
+        "date": "2025-10-25",
+        "gameType": "V85",
+        "top3": [
+          1,
+          11,
+          12
+        ],
+        "winner": 2
+      },
+      {
+        "raceId": "2025-10-25_7_7",
+        "date": "2025-10-25",
+        "gameType": "V85",
+        "top3": [
+          5,
+          9,
+          11
+        ],
+        "winner": 5
+      },
+      {
+        "raceId": "2025-10-25_7_8",
+        "date": "2025-10-25",
+        "gameType": "V85",
+        "top3": [
+          12,
+          4,
+          5
+        ],
+        "winner": 10
+      },
+      {
+        "raceId": "2025-10-25_7_9",
+        "date": "2025-10-25",
+        "gameType": "V85",
+        "top3": [
+          1,
+          5,
+          9
+        ],
+        "winner": 1
+      },
+      {
+        "raceId": "2025-11-01_23_10",
+        "date": "2025-11-01",
+        "gameType": "V85",
+        "top3": [
+          5,
+          1,
+          3
+        ],
+        "winner": 4
+      },
+      {
+        "raceId": "2025-11-01_23_3",
+        "date": "2025-11-01",
+        "gameType": "V85",
+        "top3": [
+          8,
+          10,
+          1
+        ],
+        "winner": 10
+      },
+      {
+        "raceId": "2025-11-01_23_4",
+        "date": "2025-11-01",
+        "gameType": "V85",
+        "top3": [
+          1,
+          6,
+          9
+        ],
+        "winner": 5
+      },
+      {
+        "raceId": "2025-11-01_23_5",
+        "date": "2025-11-01",
+        "gameType": "V85",
+        "top3": [
+          4,
+          5,
+          1
+        ],
+        "winner": 1
+      },
+      {
+        "raceId": "2025-11-01_23_6",
+        "date": "2025-11-01",
+        "gameType": "V85",
+        "top3": [
+          10,
+          2,
+          4
+        ],
+        "winner": 4
+      },
+      {
+        "raceId": "2025-11-01_23_7",
+        "date": "2025-11-01",
+        "gameType": "V85",
+        "top3": [
+          15,
+          8,
+          3
+        ],
+        "winner": 12
+      },
+      {
+        "raceId": "2025-11-01_23_8",
+        "date": "2025-11-01",
+        "gameType": "V85",
+        "top3": [
+          10,
+          2,
+          8
+        ],
+        "winner": 6
+      },
+      {
+        "raceId": "2025-11-01_23_9",
+        "date": "2025-11-01",
+        "gameType": "V85",
+        "top3": [
+          2,
+          3,
+          5
+        ],
+        "winner": 11
+      },
+      {
+        "raceId": "2025-11-08_9_10",
+        "date": "2025-11-08",
+        "gameType": "V85",
+        "top3": [
+          6,
+          5,
+          1
+        ],
+        "winner": 10
+      },
+      {
+        "raceId": "2025-11-08_9_3",
+        "date": "2025-11-08",
+        "gameType": "V85",
+        "top3": [
+          15,
+          14,
+          7
+        ],
+        "winner": 15
+      },
+      {
+        "raceId": "2025-11-08_9_4",
+        "date": "2025-11-08",
+        "gameType": "V85",
+        "top3": [
+          1,
+          4,
+          9
+        ],
+        "winner": 5
+      },
+      {
+        "raceId": "2025-11-08_9_5",
+        "date": "2025-11-08",
+        "gameType": "V85",
+        "top3": [
+          11,
+          7,
+          6
+        ],
+        "winner": 11
+      },
+      {
+        "raceId": "2025-11-08_9_6",
+        "date": "2025-11-08",
+        "gameType": "V85",
+        "top3": [
+          3,
+          4,
+          8
+        ],
+        "winner": 4
+      },
+      {
+        "raceId": "2025-11-08_9_7",
+        "date": "2025-11-08",
+        "gameType": "V85",
+        "top3": [
+          1,
+          14,
+          7
+        ],
+        "winner": 1
+      },
+      {
+        "raceId": "2025-11-08_9_8",
+        "date": "2025-11-08",
+        "gameType": "V85",
+        "top3": [
+          2,
+          5,
+          7
+        ],
+        "winner": 3
+      },
+      {
+        "raceId": "2025-11-08_9_9",
+        "date": "2025-11-08",
+        "gameType": "V85",
+        "top3": [
+          3,
+          9,
+          10
+        ],
+        "winner": 6
+      },
+      {
+        "raceId": "2025-11-15_14_10",
+        "date": "2025-11-15",
+        "gameType": "V85",
+        "top3": [
+          3,
+          6,
+          2
+        ],
+        "winner": 3
+      },
+      {
+        "raceId": "2025-11-15_14_3",
+        "date": "2025-11-15",
+        "gameType": "V85",
+        "top3": [
+          4,
+          1,
+          2
+        ],
+        "winner": 6
+      },
+      {
+        "raceId": "2025-11-15_14_4",
+        "date": "2025-11-15",
+        "gameType": "V85",
+        "top3": [
+          5,
+          3,
+          1
+        ],
+        "winner": 3
+      },
+      {
+        "raceId": "2025-11-15_14_5",
+        "date": "2025-11-15",
+        "gameType": "V85",
+        "top3": [
+          14,
+          10,
+          4
+        ],
+        "winner": 3
+      },
+      {
+        "raceId": "2025-11-15_14_6",
+        "date": "2025-11-15",
+        "gameType": "V85",
+        "top3": [
+          3,
+          4,
+          1
+        ],
+        "winner": 4
+      },
+      {
+        "raceId": "2025-11-15_14_7",
+        "date": "2025-11-15",
+        "gameType": "V85",
+        "top3": [
+          3,
+          2,
+          1
+        ],
+        "winner": 3
+      },
+      {
+        "raceId": "2025-11-15_14_8",
+        "date": "2025-11-15",
+        "gameType": "V85",
+        "top3": [
+          8,
+          7,
+          11
+        ],
+        "winner": 11
+      },
+      {
+        "raceId": "2025-11-15_14_9",
+        "date": "2025-11-15",
+        "gameType": "V85",
+        "top3": [
+          2,
+          1,
+          3
+        ],
+        "winner": 1
+      },
+      {
+        "raceId": "2025-11-22_7_10",
+        "date": "2025-11-22",
+        "gameType": "V85",
+        "top3": [
+          5,
+          7,
+          10
+        ],
+        "winner": 8
+      },
+      {
+        "raceId": "2025-11-22_7_3",
+        "date": "2025-11-22",
+        "gameType": "V85",
+        "top3": [
+          14,
+          12,
+          8
+        ],
+        "winner": 6
+      },
+      {
+        "raceId": "2025-11-22_7_4",
+        "date": "2025-11-22",
+        "gameType": "V85",
+        "top3": [
+          3,
+          8,
+          4
+        ],
+        "winner": 8
+      },
+      {
+        "raceId": "2025-11-22_7_5",
+        "date": "2025-11-22",
+        "gameType": "V85",
+        "top3": [
+          1,
+          4,
+          10
+        ],
+        "winner": 1
+      },
+      {
+        "raceId": "2025-11-22_7_6",
+        "date": "2025-11-22",
+        "gameType": "V85",
+        "top3": [
+          4,
+          8,
+          3
+        ],
+        "winner": 8
+      },
+      {
+        "raceId": "2025-11-22_7_7",
+        "date": "2025-11-22",
+        "gameType": "V85",
+        "top3": [
+          4,
+          1,
+          2
+        ],
+        "winner": 1
+      },
+      {
+        "raceId": "2025-11-22_7_8",
+        "date": "2025-11-22",
+        "gameType": "V85",
+        "top3": [
+          4,
+          1,
+          6
+        ],
+        "winner": 4
+      },
+      {
+        "raceId": "2025-11-22_7_9",
+        "date": "2025-11-22",
+        "gameType": "V85",
+        "top3": [
+          8,
+          4,
+          3
+        ],
+        "winner": 5
+      },
+      {
+        "raceId": "2025-11-29_5_10",
+        "date": "2025-11-29",
+        "gameType": "V85",
+        "top3": [
+          6,
+          1,
+          5
+        ],
+        "winner": 11
+      },
+      {
+        "raceId": "2025-11-29_5_3",
+        "date": "2025-11-29",
+        "gameType": "V85",
+        "top3": [
+          2,
+          9,
+          4
+        ],
+        "winner": 2
+      },
+      {
+        "raceId": "2025-11-29_5_4",
+        "date": "2025-11-29",
+        "gameType": "V85",
+        "top3": [
+          9,
+          2,
+          1
+        ],
+        "winner": 7
+      },
+      {
+        "raceId": "2025-11-29_5_5",
+        "date": "2025-11-29",
+        "gameType": "V85",
+        "top3": [
+          4,
+          12,
+          11
+        ],
+        "winner": 11
+      },
+      {
+        "raceId": "2025-11-29_5_6",
+        "date": "2025-11-29",
+        "gameType": "V85",
+        "top3": [
+          9,
+          4,
+          6
+        ],
+        "winner": 4
+      },
+      {
+        "raceId": "2025-11-29_5_7",
+        "date": "2025-11-29",
+        "gameType": "V85",
+        "top3": [
+          10,
+          7,
+          2
+        ],
+        "winner": 7
+      },
+      {
+        "raceId": "2025-11-29_5_8",
+        "date": "2025-11-29",
+        "gameType": "V85",
+        "top3": [
+          14,
+          3,
+          15
+        ],
+        "winner": 1
+      },
+      {
+        "raceId": "2025-11-29_5_9",
+        "date": "2025-11-29",
+        "gameType": "V85",
+        "top3": [
+          8,
+          4,
+          2
+        ],
+        "winner": 6
+      },
+      {
+        "raceId": "2025-12-06_6_10",
+        "date": "2025-12-06",
+        "gameType": "V85",
+        "top3": [
+          15,
+          5,
+          1
+        ],
+        "winner": 6
+      },
+      {
+        "raceId": "2025-12-06_6_3",
+        "date": "2025-12-06",
+        "gameType": "V85",
+        "top3": [
+          11,
+          12,
+          7
+        ],
+        "winner": 6
+      },
+      {
+        "raceId": "2025-12-06_6_4",
+        "date": "2025-12-06",
+        "gameType": "V85",
+        "top3": [
+          2,
+          6,
+          4
+        ],
+        "winner": 4
+      },
+      {
+        "raceId": "2025-12-06_6_5",
+        "date": "2025-12-06",
+        "gameType": "V85",
+        "top3": [
+          14,
+          7,
+          1
+        ],
+        "winner": 5
+      },
+      {
+        "raceId": "2025-12-06_6_6",
+        "date": "2025-12-06",
+        "gameType": "V85",
+        "top3": [
+          6,
+          3,
+          5
+        ],
+        "winner": 3
+      },
+      {
+        "raceId": "2025-12-06_6_7",
+        "date": "2025-12-06",
+        "gameType": "V85",
+        "top3": [
+          4,
+          5,
+          8
+        ],
+        "winner": 4
+      },
+      {
+        "raceId": "2025-12-06_6_8",
+        "date": "2025-12-06",
+        "gameType": "V85",
+        "top3": [
+          2,
+          5,
+          3
+        ],
+        "winner": 1
+      },
+      {
+        "raceId": "2025-12-06_6_9",
+        "date": "2025-12-06",
+        "gameType": "V85",
+        "top3": [
+          12,
+          1,
+          3
+        ],
+        "winner": 12
+      },
+      {
+        "raceId": "2025-12-13_33_10",
+        "date": "2025-12-13",
+        "gameType": "V85",
+        "top3": [
+          8,
+          6,
+          11
+        ],
+        "winner": 2
+      },
+      {
+        "raceId": "2025-12-13_33_3",
+        "date": "2025-12-13",
+        "gameType": "V85",
+        "top3": [
+          9,
+          2,
+          1
+        ],
+        "winner": 1
+      },
+      {
+        "raceId": "2025-12-13_33_4",
+        "date": "2025-12-13",
+        "gameType": "V85",
+        "top3": [
+          1,
+          6,
+          3
+        ],
+        "winner": 11
+      },
+      {
+        "raceId": "2025-12-13_33_5",
+        "date": "2025-12-13",
+        "gameType": "V85",
+        "top3": [
+          4,
+          7,
+          1
+        ],
+        "winner": 1
+      },
+      {
+        "raceId": "2025-12-13_33_6",
+        "date": "2025-12-13",
+        "gameType": "V85",
+        "top3": [
+          15,
+          9,
+          4
+        ],
+        "winner": 4
+      },
+      {
+        "raceId": "2025-12-13_33_7",
+        "date": "2025-12-13",
+        "gameType": "V85",
+        "top3": [
+          9,
+          8,
+          6
+        ],
+        "winner": 14
+      },
+      {
+        "raceId": "2025-12-13_33_8",
+        "date": "2025-12-13",
+        "gameType": "V85",
+        "top3": [
+          3,
+          6,
+          2
+        ],
+        "winner": 5
+      },
+      {
+        "raceId": "2025-12-13_33_9",
+        "date": "2025-12-13",
+        "gameType": "V85",
+        "top3": [
+          6,
+          7,
+          4
+        ],
+        "winner": 6
+      },
+      {
+        "raceId": "2025-12-20_18_10",
+        "date": "2025-12-20",
+        "gameType": "V85",
+        "top3": [
+          2,
+          1,
+          7
+        ],
+        "winner": 7
+      },
+      {
+        "raceId": "2025-12-20_18_3",
+        "date": "2025-12-20",
+        "gameType": "V85",
+        "top3": [
+          14,
+          12,
+          11
+        ],
+        "winner": 5
+      },
+      {
+        "raceId": "2025-12-20_18_4",
+        "date": "2025-12-20",
+        "gameType": "V85",
+        "top3": [
+          4,
+          2,
+          1
+        ],
+        "winner": 5
+      },
+      {
+        "raceId": "2025-12-20_18_5",
+        "date": "2025-12-20",
+        "gameType": "V85",
+        "top3": [
+          6,
+          3,
+          4
+        ],
+        "winner": 5
+      },
+      {
+        "raceId": "2025-12-20_18_6",
+        "date": "2025-12-20",
+        "gameType": "V85",
+        "top3": [
+          2,
+          6,
+          1
+        ],
+        "winner": 2
+      },
+      {
+        "raceId": "2025-12-20_18_7",
+        "date": "2025-12-20",
+        "gameType": "V85",
+        "top3": [
+          10,
+          5,
+          3
+        ],
+        "winner": 12
+      },
+      {
+        "raceId": "2025-12-20_18_8",
+        "date": "2025-12-20",
+        "gameType": "V85",
+        "top3": [
+          9,
+          7,
+          12
+        ],
+        "winner": 7
+      },
+      {
+        "raceId": "2025-12-20_18_9",
+        "date": "2025-12-20",
+        "gameType": "V85",
+        "top3": [
+          4,
+          11,
+          13
+        ],
+        "winner": 1
+      },
+      {
+        "raceId": "2025-12-27_16_10",
+        "date": "2025-12-27",
+        "gameType": "V85",
+        "top3": [
+          10,
+          3,
+          4
+        ],
+        "winner": 3
+      },
+      {
+        "raceId": "2025-12-27_16_3",
+        "date": "2025-12-27",
+        "gameType": "V85",
+        "top3": [
+          3,
+          2,
+          4
+        ],
+        "winner": 2
+      },
+      {
+        "raceId": "2025-12-27_16_4",
+        "date": "2025-12-27",
+        "gameType": "V85",
+        "top3": [
+          4,
+          1,
+          5
+        ],
+        "winner": 11
+      },
+      {
+        "raceId": "2025-12-27_16_5",
+        "date": "2025-12-27",
+        "gameType": "V85",
+        "top3": [
+          9,
+          1,
+          2
+        ],
+        "winner": 9
+      },
+      {
+        "raceId": "2025-12-27_16_6",
+        "date": "2025-12-27",
+        "gameType": "V85",
+        "top3": [
+          4,
+          3,
+          7
+        ],
+        "winner": 1
+      },
+      {
+        "raceId": "2025-12-27_16_7",
+        "date": "2025-12-27",
+        "gameType": "V85",
+        "top3": [
+          9,
+          2,
+          8
+        ],
+        "winner": 4
+      },
+      {
+        "raceId": "2025-12-27_16_8",
+        "date": "2025-12-27",
+        "gameType": "V85",
+        "top3": [
+          6,
+          3,
+          11
+        ],
+        "winner": 1
+      },
+      {
+        "raceId": "2025-12-27_16_9",
+        "date": "2025-12-27",
+        "gameType": "V85",
+        "top3": [
+          5,
+          1,
+          11
+        ],
+        "winner": 2
+      },
+      {
+        "raceId": "2026-01-03_7_10",
+        "date": "2026-01-03",
+        "gameType": "V85",
+        "top3": [
+          1,
+          2,
+          8
+        ],
+        "winner": 1
+      },
+      {
+        "raceId": "2026-01-03_7_3",
+        "date": "2026-01-03",
+        "gameType": "V85",
+        "top3": [
+          5,
+          1,
+          15
+        ],
+        "winner": 1
+      },
+      {
+        "raceId": "2026-01-03_7_4",
+        "date": "2026-01-03",
+        "gameType": "V85",
+        "top3": [
+          5,
+          2,
+          4
+        ],
+        "winner": 5
+      },
+      {
+        "raceId": "2026-01-03_7_5",
+        "date": "2026-01-03",
+        "gameType": "V85",
+        "top3": [
+          1,
+          2,
+          6
+        ],
+        "winner": 1
+      },
+      {
+        "raceId": "2026-01-03_7_6",
+        "date": "2026-01-03",
+        "gameType": "V85",
+        "top3": [
+          1,
+          2,
+          8
+        ],
+        "winner": 1
+      },
+      {
+        "raceId": "2026-01-03_7_7",
+        "date": "2026-01-03",
+        "gameType": "V85",
+        "top3": [
+          9,
+          1,
+          11
+        ],
+        "winner": 1
+      },
+      {
+        "raceId": "2026-01-03_7_8",
+        "date": "2026-01-03",
+        "gameType": "V85",
+        "top3": [
+          3,
+          2,
+          8
+        ],
+        "winner": 3
+      },
+      {
+        "raceId": "2026-01-03_7_9",
+        "date": "2026-01-03",
+        "gameType": "V85",
+        "top3": [
+          2,
+          5,
+          3
+        ],
+        "winner": 12
+      },
+      {
+        "raceId": "2026-01-10_23_10",
+        "date": "2026-01-10",
+        "gameType": "V85",
+        "top3": [
+          9,
+          3,
+          2
+        ],
+        "winner": 2
+      },
+      {
+        "raceId": "2026-01-10_23_3",
+        "date": "2026-01-10",
+        "gameType": "V85",
+        "top3": [
+          8,
+          10,
+          11
+        ],
+        "winner": 2
+      },
+      {
+        "raceId": "2026-01-10_23_4",
+        "date": "2026-01-10",
+        "gameType": "V85",
+        "top3": [
+          1,
+          3,
+          11
+        ],
+        "winner": 3
+      },
+      {
+        "raceId": "2026-01-10_23_5",
+        "date": "2026-01-10",
+        "gameType": "V85",
+        "top3": [
+          2,
+          1,
+          4
+        ],
+        "winner": 2
+      },
+      {
+        "raceId": "2026-01-10_23_6",
+        "date": "2026-01-10",
+        "gameType": "V85",
+        "top3": [
+          8,
+          7,
+          4
+        ],
+        "winner": 7
+      },
+      {
+        "raceId": "2026-01-10_23_7",
+        "date": "2026-01-10",
+        "gameType": "V85",
+        "top3": [
+          5,
+          2,
+          9
+        ],
+        "winner": 1
+      },
+      {
+        "raceId": "2026-01-10_23_8",
+        "date": "2026-01-10",
+        "gameType": "V85",
+        "top3": [
+          5,
+          9,
+          4
+        ],
+        "winner": 5
+      },
+      {
+        "raceId": "2026-01-10_23_9",
+        "date": "2026-01-10",
+        "gameType": "V85",
+        "top3": [
+          4,
+          9,
+          7
+        ],
+        "winner": 10
+      },
+      {
+        "raceId": "2026-01-17_14_10",
+        "date": "2026-01-17",
+        "gameType": "V85",
+        "top3": [
+          5,
+          7,
+          4
+        ],
+        "winner": 5
+      },
+      {
+        "raceId": "2026-01-17_14_3",
+        "date": "2026-01-17",
+        "gameType": "V85",
+        "top3": [
+          12,
+          11,
+          13
+        ],
+        "winner": 1
+      },
+      {
+        "raceId": "2026-01-17_14_4",
+        "date": "2026-01-17",
+        "gameType": "V85",
+        "top3": [
+          9,
+          5,
+          4
+        ],
+        "winner": 5
+      },
+      {
+        "raceId": "2026-01-17_14_5",
+        "date": "2026-01-17",
+        "gameType": "V85",
+        "top3": [
+          3,
+          6,
+          1
+        ],
+        "winner": 3
+      },
+      {
+        "raceId": "2026-01-17_14_6",
+        "date": "2026-01-17",
+        "gameType": "V85",
+        "top3": [
+          15,
+          2,
+          4
+        ],
+        "winner": 2
+      },
+      {
+        "raceId": "2026-01-17_14_7",
+        "date": "2026-01-17",
+        "gameType": "V85",
+        "top3": [
+          10,
+          5,
+          6
+        ],
+        "winner": 5
+      },
+      {
+        "raceId": "2026-01-17_14_8",
+        "date": "2026-01-17",
+        "gameType": "V85",
+        "top3": [
+          6,
+          4,
+          3
+        ],
+        "winner": 4
+      },
+      {
+        "raceId": "2026-01-17_14_9",
+        "date": "2026-01-17",
+        "gameType": "V85",
+        "top3": [
+          12,
+          6,
+          1
+        ],
+        "winner": 9
+      },
+      {
+        "raceId": "2026-01-24_19_10",
+        "date": "2026-01-24",
+        "gameType": "V85",
+        "top3": [
+          4,
+          5,
+          10
+        ],
+        "winner": 5
+      },
+      {
+        "raceId": "2026-01-24_19_3",
+        "date": "2026-01-24",
+        "gameType": "V85",
+        "top3": [
+          12,
+          3,
+          1
+        ],
+        "winner": 7
+      },
+      {
+        "raceId": "2026-01-24_19_4",
+        "date": "2026-01-24",
+        "gameType": "V85",
+        "top3": [
+          1,
+          2,
+          5
+        ],
+        "winner": 5
+      },
+      {
+        "raceId": "2026-01-24_19_5",
+        "date": "2026-01-24",
+        "gameType": "V85",
+        "top3": [
+          2,
+          5,
+          1
+        ],
+        "winner": 5
+      },
+      {
+        "raceId": "2026-01-24_19_6",
+        "date": "2026-01-24",
+        "gameType": "V85",
+        "top3": [
+          14,
+          6,
+          1
+        ],
+        "winner": 6
+      },
+      {
+        "raceId": "2026-01-24_19_7",
+        "date": "2026-01-24",
+        "gameType": "V85",
+        "top3": [
+          7,
+          11,
+          1
+        ],
+        "winner": 6
+      },
+      {
+        "raceId": "2026-01-24_19_8",
+        "date": "2026-01-24",
+        "gameType": "V85",
+        "top3": [
+          5,
+          4,
+          2
+        ],
+        "winner": 3
+      },
+      {
+        "raceId": "2026-01-24_19_9",
+        "date": "2026-01-24",
+        "gameType": "V85",
+        "top3": [
+          11,
+          5,
+          4
+        ],
+        "winner": 5
+      },
+      {
+        "raceId": "2026-01-31_15_10",
+        "date": "2026-01-31",
+        "gameType": "V85",
+        "top3": [
+          8,
+          4,
+          2
+        ],
+        "winner": 5
+      },
+      {
+        "raceId": "2026-01-31_15_3",
+        "date": "2026-01-31",
+        "gameType": "V85",
+        "top3": [
+          12,
+          8,
+          14
+        ],
+        "winner": 1
+      },
+      {
+        "raceId": "2026-01-31_15_4",
+        "date": "2026-01-31",
+        "gameType": "V85",
+        "top3": [
+          10,
+          6,
+          8
+        ],
+        "winner": 5
+      },
+      {
+        "raceId": "2026-01-31_15_5",
+        "date": "2026-01-31",
+        "gameType": "V85",
+        "top3": [
+          10,
+          12,
+          8
+        ],
+        "winner": 15
+      },
+      {
+        "raceId": "2026-01-31_15_6",
+        "date": "2026-01-31",
+        "gameType": "V85",
+        "top3": [
+          9,
+          5,
+          2
+        ],
+        "winner": 9
+      },
+      {
+        "raceId": "2026-01-31_15_7",
+        "date": "2026-01-31",
+        "gameType": "V85",
+        "top3": [
+          1,
+          4,
+          5
+        ],
+        "winner": 9
+      },
+      {
+        "raceId": "2026-01-31_15_8",
+        "date": "2026-01-31",
+        "gameType": "V85",
+        "top3": [
+          12,
+          3,
+          4
+        ],
+        "winner": 4
+      },
+      {
+        "raceId": "2026-01-31_15_9",
+        "date": "2026-01-31",
+        "gameType": "V85",
+        "top3": [
+          8,
+          2,
+          4
+        ],
+        "winner": 8
+      },
+      {
+        "raceId": "2026-02-07_5_10",
+        "date": "2026-02-07",
+        "gameType": "V85",
+        "top3": [
+          8,
+          4,
+          6
+        ],
+        "winner": 4
+      },
+      {
+        "raceId": "2026-02-07_5_11",
+        "date": "2026-02-07",
+        "gameType": "V85",
+        "top3": [
+          5,
+          3,
+          6
+        ],
+        "winner": 4
+      },
+      {
+        "raceId": "2026-02-07_5_12",
+        "date": "2026-02-07",
+        "gameType": "V85",
+        "top3": [
+          15,
+          10,
+          13
+        ],
+        "winner": 6
+      },
+      {
+        "raceId": "2026-02-07_5_5",
+        "date": "2026-02-07",
+        "gameType": "V85",
+        "top3": [
+          4,
+          9,
+          2
+        ],
+        "winner": 5
+      },
+      {
+        "raceId": "2026-02-07_5_6",
+        "date": "2026-02-07",
+        "gameType": "V85",
+        "top3": [
+          5,
+          3,
+          6
+        ],
+        "winner": 5
+      },
+      {
+        "raceId": "2026-02-07_5_7",
+        "date": "2026-02-07",
+        "gameType": "V85",
+        "top3": [
+          5,
+          4,
+          2
+        ],
+        "winner": 5
+      },
+      {
+        "raceId": "2026-02-07_5_8",
+        "date": "2026-02-07",
+        "gameType": "V85",
+        "top3": [
+          1,
+          2,
+          8
+        ],
+        "winner": 2
+      },
+      {
+        "raceId": "2026-02-07_5_9",
+        "date": "2026-02-07",
+        "gameType": "V85",
+        "top3": [
+          1,
+          9,
+          3
+        ],
+        "winner": 7
+      },
+      {
+        "raceId": "2026-02-14_6_10",
+        "date": "2026-02-14",
+        "gameType": "V85",
+        "top3": [
+          2,
+          9,
+          3
+        ],
+        "winner": 9
+      },
+      {
+        "raceId": "2026-02-14_6_11",
+        "date": "2026-02-14",
+        "gameType": "V85",
+        "top3": [
+          1,
+          3,
+          5
+        ],
+        "winner": 3
+      },
+      {
+        "raceId": "2026-02-14_6_12",
+        "date": "2026-02-14",
+        "gameType": "V85",
+        "top3": [
+          3,
+          6,
+          7
+        ],
+        "winner": 1
+      },
+      {
+        "raceId": "2026-02-14_6_5",
+        "date": "2026-02-14",
+        "gameType": "V85",
+        "top3": [
+          10,
+          3,
+          11
+        ],
+        "winner": 3
+      },
+      {
+        "raceId": "2026-02-14_6_6",
+        "date": "2026-02-14",
+        "gameType": "V85",
+        "top3": [
+          1,
+          5,
+          2
+        ],
+        "winner": 2
+      },
+      {
+        "raceId": "2026-02-14_6_7",
+        "date": "2026-02-14",
+        "gameType": "V85",
+        "top3": [
+          3,
+          4,
+          5
+        ],
+        "winner": 3
+      },
+      {
+        "raceId": "2026-02-14_6_8",
+        "date": "2026-02-14",
+        "gameType": "V85",
+        "top3": [
+          1,
+          9,
+          4
+        ],
+        "winner": 1
+      },
+      {
+        "raceId": "2026-02-14_6_9",
+        "date": "2026-02-14",
+        "gameType": "V85",
+        "top3": [
+          3,
+          4,
+          5
+        ],
+        "winner": 11
+      },
+      {
+        "raceId": "2026-02-21_9_10",
+        "date": "2026-02-21",
+        "gameType": "V85",
+        "top3": [
+          2,
+          8,
+          3
+        ],
+        "winner": 9
+      },
+      {
+        "raceId": "2026-02-21_9_11",
+        "date": "2026-02-21",
+        "gameType": "V85",
+        "top3": [
+          2,
+          1,
+          12
+        ],
+        "winner": 8
+      },
+      {
+        "raceId": "2026-02-21_9_12",
+        "date": "2026-02-21",
+        "gameType": "V85",
+        "top3": [
+          5,
+          1,
+          11
+        ],
+        "winner": 5
+      },
+      {
+        "raceId": "2026-02-21_9_5",
+        "date": "2026-02-21",
+        "gameType": "V85",
+        "top3": [
+          3,
+          5,
+          8
+        ],
+        "winner": 5
+      },
+      {
+        "raceId": "2026-02-21_9_6",
+        "date": "2026-02-21",
+        "gameType": "V85",
+        "top3": [
+          1,
+          12,
+          3
+        ],
+        "winner": 1
+      },
+      {
+        "raceId": "2026-02-21_9_7",
+        "date": "2026-02-21",
+        "gameType": "V85",
+        "top3": [
+          4,
+          5,
+          10
+        ],
+        "winner": 1
+      },
+      {
+        "raceId": "2026-02-21_9_8",
+        "date": "2026-02-21",
+        "gameType": "V85",
+        "top3": [
+          8,
+          1,
+          5
+        ],
+        "winner": 8
+      },
+      {
+        "raceId": "2026-02-21_9_9",
+        "date": "2026-02-21",
+        "gameType": "V85",
+        "top3": [
+          5,
+          3,
+          4
+        ],
+        "winner": 3
+      },
+      {
+        "raceId": "2026-02-28_8_10",
+        "date": "2026-02-28",
+        "gameType": "V85",
+        "top3": [
+          10,
+          2,
+          6
+        ],
+        "winner": 8
+      },
+      {
+        "raceId": "2026-02-28_8_11",
+        "date": "2026-02-28",
+        "gameType": "V85",
+        "top3": [
+          12,
+          1,
+          7
+        ],
+        "winner": 8
+      },
+      {
+        "raceId": "2026-02-28_8_12",
+        "date": "2026-02-28",
+        "gameType": "V85",
+        "top3": [
+          1,
+          2,
+          6
+        ],
+        "winner": 2
+      },
+      {
+        "raceId": "2026-02-28_8_5",
+        "date": "2026-02-28",
+        "gameType": "V85",
+        "top3": [
+          11,
+          5,
+          7
+        ],
+        "winner": 11
+      },
+      {
+        "raceId": "2026-02-28_8_6",
+        "date": "2026-02-28",
+        "gameType": "V85",
+        "top3": [
+          1,
+          3,
+          2
+        ],
+        "winner": 12
+      },
+      {
+        "raceId": "2026-02-28_8_7",
+        "date": "2026-02-28",
+        "gameType": "V85",
+        "top3": [
+          4,
+          2,
+          5
+        ],
+        "winner": 4
+      },
+      {
+        "raceId": "2026-02-28_8_8",
+        "date": "2026-02-28",
+        "gameType": "V85",
+        "top3": [
+          3,
+          6,
+          10
+        ],
+        "winner": 12
+      },
+      {
+        "raceId": "2026-02-28_8_9",
+        "date": "2026-02-28",
+        "gameType": "V85",
+        "top3": [
+          4,
+          5,
+          3
+        ],
+        "winner": 1
+      },
+      {
+        "raceId": "2026-03-07_18_10",
+        "date": "2026-03-07",
+        "gameType": "V85",
+        "top3": [
+          2,
+          4,
+          5
+        ],
+        "winner": 4
+      },
+      {
+        "raceId": "2026-03-07_18_11",
+        "date": "2026-03-07",
+        "gameType": "V85",
+        "top3": [
+          1,
+          3,
+          11
+        ],
+        "winner": 7
+      },
+      {
+        "raceId": "2026-03-07_18_12",
+        "date": "2026-03-07",
+        "gameType": "V85",
+        "top3": [
+          4,
+          1,
+          10
+        ],
+        "winner": 4
+      },
+      {
+        "raceId": "2026-03-07_18_5",
+        "date": "2026-03-07",
+        "gameType": "V85",
+        "top3": [
+          5,
+          3,
+          4
+        ],
+        "winner": 5
+      },
+      {
+        "raceId": "2026-03-07_18_6",
+        "date": "2026-03-07",
+        "gameType": "V85",
+        "top3": [
+          1,
+          7,
+          3
+        ],
+        "winner": 7
+      },
+      {
+        "raceId": "2026-03-07_18_8",
+        "date": "2026-03-07",
+        "gameType": "V85",
+        "top3": [
+          12,
+          9,
+          11
+        ],
+        "winner": 2
+      },
+      {
+        "raceId": "2026-03-07_18_9",
+        "date": "2026-03-07",
+        "gameType": "V85",
+        "top3": [
+          6,
+          3,
+          1
+        ],
+        "winner": 3
+      },
+      {
+        "raceId": "2026-03-14_78_10",
+        "date": "2026-03-14",
+        "gameType": "V85",
+        "top3": [
+          3,
+          1,
+          2
+        ],
+        "winner": 1
+      },
+      {
+        "raceId": "2026-03-14_78_11",
+        "date": "2026-03-14",
+        "gameType": "V85",
+        "top3": [
+          7,
+          6,
+          8
+        ],
+        "winner": 2
+      },
+      {
+        "raceId": "2026-03-14_78_6",
+        "date": "2026-03-14",
+        "gameType": "V85",
+        "top3": [
+          4,
+          5,
+          2
+        ],
+        "winner": 5
+      },
+      {
+        "raceId": "2026-03-14_78_7",
+        "date": "2026-03-14",
+        "gameType": "V85",
+        "top3": [
+          6,
+          12,
+          5
+        ],
+        "winner": 6
+      },
+      {
+        "raceId": "2026-03-14_78_8",
+        "date": "2026-03-14",
+        "gameType": "V85",
+        "top3": [
+          5,
+          11,
+          2
+        ],
+        "winner": 8
+      },
+      {
+        "raceId": "2026-03-14_78_9",
+        "date": "2026-03-14",
+        "gameType": "V85",
+        "top3": [
+          3,
+          6,
+          2
+        ],
+        "winner": 6
+      },
+      {
+        "raceId": "2026-03-21_6_10",
+        "date": "2026-03-21",
+        "gameType": "V85",
+        "top3": [
+          1,
+          12,
+          2
+        ],
+        "winner": 2
+      },
+      {
+        "raceId": "2026-03-21_6_11",
+        "date": "2026-03-21",
+        "gameType": "V85",
+        "top3": [
+          3,
+          2,
+          8
+        ],
+        "winner": 2
+      },
+      {
+        "raceId": "2026-03-21_6_12",
+        "date": "2026-03-21",
+        "gameType": "V85",
+        "top3": [
+          1,
+          6,
+          5
+        ],
+        "winner": 12
+      },
+      {
+        "raceId": "2026-03-21_6_5",
+        "date": "2026-03-21",
+        "gameType": "V85",
+        "top3": [
+          1,
+          2,
+          6
+        ],
+        "winner": 6
+      },
+      {
+        "raceId": "2026-03-21_6_6",
+        "date": "2026-03-21",
+        "gameType": "V85",
+        "top3": [
+          8,
+          5,
+          1
+        ],
+        "winner": 5
+      },
+      {
+        "raceId": "2026-03-21_6_7",
+        "date": "2026-03-21",
+        "gameType": "V85",
+        "top3": [
+          10,
+          5,
+          3
+        ],
+        "winner": 10
+      },
+      {
+        "raceId": "2026-03-21_6_8",
+        "date": "2026-03-21",
+        "gameType": "V85",
+        "top3": [
+          2,
+          5,
+          6
+        ],
+        "winner": 6
+      },
+      {
+        "raceId": "2026-03-21_6_9",
+        "date": "2026-03-21",
+        "gameType": "V85",
+        "top3": [
+          5,
+          1,
+          4
+        ],
+        "winner": 5
+      },
+      {
+        "raceId": "2026-03-28_5_10",
+        "date": "2026-03-28",
+        "gameType": "V85",
+        "top3": [
+          6,
+          3,
+          10
+        ],
+        "winner": 8
+      },
+      {
+        "raceId": "2026-03-28_5_11",
+        "date": "2026-03-28",
+        "gameType": "V85",
+        "top3": [
+          2,
+          6,
+          1
+        ],
+        "winner": 11
+      },
+      {
+        "raceId": "2026-03-28_5_12",
+        "date": "2026-03-28",
+        "gameType": "V85",
+        "top3": [
+          6,
+          1,
+          4
+        ],
+        "winner": 3
+      },
+      {
+        "raceId": "2026-03-28_5_5",
+        "date": "2026-03-28",
+        "gameType": "V85",
+        "top3": [
+          1,
+          2,
+          5
+        ],
+        "winner": 7
+      },
+      {
+        "raceId": "2026-03-28_5_6",
+        "date": "2026-03-28",
+        "gameType": "V85",
+        "top3": [
+          1,
+          6,
+          3
+        ],
+        "winner": 3
+      },
+      {
+        "raceId": "2026-03-28_5_7",
+        "date": "2026-03-28",
+        "gameType": "V85",
+        "top3": [
+          5,
+          7,
+          2
+        ],
+        "winner": 5
+      },
+      {
+        "raceId": "2026-03-28_5_8",
+        "date": "2026-03-28",
+        "gameType": "V85",
+        "top3": [
+          15,
+          9,
+          8
+        ],
+        "winner": 9
+      },
+      {
+        "raceId": "2026-03-28_5_9",
+        "date": "2026-03-28",
+        "gameType": "V85",
+        "top3": [
+          4,
+          2,
+          3
+        ],
+        "winner": 8
+      },
+      {
+        "raceId": "2026-04-04_85_10",
+        "date": "2026-04-04",
+        "gameType": "V85",
+        "top3": [
+          4,
+          3,
+          2
+        ],
+        "winner": 4
+      },
+      {
+        "raceId": "2026-04-04_85_11",
+        "date": "2026-04-04",
+        "gameType": "V85",
+        "top3": [
+          3,
+          4,
+          9
+        ],
+        "winner": 4
+      },
+      {
+        "raceId": "2026-04-04_85_12",
+        "date": "2026-04-04",
+        "gameType": "V85",
+        "top3": [
+          4,
+          2,
+          1
+        ],
+        "winner": 9
+      },
+      {
+        "raceId": "2026-04-04_85_7",
+        "date": "2026-04-04",
+        "gameType": "V85",
+        "top3": [
+          1,
+          4,
+          3
+        ],
+        "winner": 4
+      },
+      {
+        "raceId": "2026-04-11_7_10",
+        "date": "2026-04-11",
+        "gameType": "V85",
+        "top3": [
+          4,
+          7,
+          2
+        ],
+        "winner": 4
+      },
+      {
+        "raceId": "2026-04-11_7_11",
+        "date": "2026-04-11",
+        "gameType": "V85",
+        "top3": [
+          7,
+          11,
+          9
+        ],
+        "winner": 4
+      },
+      {
+        "raceId": "2026-04-11_7_12",
+        "date": "2026-04-11",
+        "gameType": "V85",
+        "top3": [
+          15,
+          9,
+          4
+        ],
+        "winner": 11
+      },
+      {
+        "raceId": "2026-04-11_7_5",
+        "date": "2026-04-11",
+        "gameType": "V85",
+        "top3": [
+          2,
+          5,
+          3
+        ],
+        "winner": 3
+      },
+      {
+        "raceId": "2026-04-11_7_6",
+        "date": "2026-04-11",
+        "gameType": "V85",
+        "top3": [
+          9,
+          8,
+          3
+        ],
+        "winner": 7
+      },
+      {
+        "raceId": "2026-04-11_7_7",
+        "date": "2026-04-11",
+        "gameType": "V85",
+        "top3": [
+          14,
+          9,
+          1
+        ],
+        "winner": 6
+      },
+      {
+        "raceId": "2026-04-11_7_8",
+        "date": "2026-04-11",
+        "gameType": "V85",
+        "top3": [
+          4,
+          3,
+          7
+        ],
+        "winner": 3
+      },
+      {
+        "raceId": "2026-04-11_7_9",
+        "date": "2026-04-11",
+        "gameType": "V85",
+        "top3": [
+          6,
+          10,
+          2
+        ],
+        "winner": 10
+      },
+      {
+        "raceId": "2026-04-18_12_10",
+        "date": "2026-04-18",
+        "gameType": "V85",
+        "top3": [
+          4,
+          2,
+          1
+        ],
+        "winner": 6
+      },
+      {
+        "raceId": "2026-04-18_12_11",
+        "date": "2026-04-18",
+        "gameType": "V85",
+        "top3": [
+          1,
+          6,
+          12
+        ],
+        "winner": 9
+      },
+      {
+        "raceId": "2026-04-18_12_12",
+        "date": "2026-04-18",
+        "gameType": "V85",
+        "top3": [
+          4,
+          6,
+          1
+        ],
+        "winner": 3
+      },
+      {
+        "raceId": "2026-04-18_12_5",
+        "date": "2026-04-18",
+        "gameType": "V85",
+        "top3": [
+          8,
+          4,
+          11
+        ],
+        "winner": 6
+      },
+      {
+        "raceId": "2026-04-18_12_6",
+        "date": "2026-04-18",
+        "gameType": "V85",
+        "top3": [
+          2,
+          6,
+          1
+        ],
+        "winner": 10
+      },
+      {
+        "raceId": "2026-04-18_12_7",
+        "date": "2026-04-18",
+        "gameType": "V85",
+        "top3": [
+          5,
+          12,
+          1
+        ],
+        "winner": 5
+      },
+      {
+        "raceId": "2026-04-18_12_8",
+        "date": "2026-04-18",
+        "gameType": "V85",
+        "top3": [
+          11,
+          8,
+          13
+        ],
+        "winner": 1
+      },
+      {
+        "raceId": "2026-04-18_12_9",
+        "date": "2026-04-18",
+        "gameType": "V85",
+        "top3": [
+          4,
+          1,
+          8
+        ],
+        "winner": 5
+      },
+      {
+        "raceId": "2026-04-25_32_10",
+        "date": "2026-04-25",
+        "gameType": "V85",
+        "top3": [
+          2,
+          1,
+          4
+        ],
+        "winner": 2
+      },
+      {
+        "raceId": "2026-04-25_32_11",
+        "date": "2026-04-25",
+        "gameType": "V85",
+        "top3": [
+          8,
+          3,
+          1
+        ],
+        "winner": 6
+      },
+      {
+        "raceId": "2026-04-25_32_12",
+        "date": "2026-04-25",
+        "gameType": "V85",
+        "top3": [
+          3,
+          14,
+          15
+        ],
+        "winner": 3
+      },
+      {
+        "raceId": "2026-04-25_32_5",
+        "date": "2026-04-25",
+        "gameType": "V85",
+        "top3": [
+          14,
+          9,
+          11
+        ],
+        "winner": 5
+      },
+      {
+        "raceId": "2026-04-25_32_6",
+        "date": "2026-04-25",
+        "gameType": "V85",
+        "top3": [
+          4,
+          2,
+          9
+        ],
+        "winner": 5
+      },
+      {
+        "raceId": "2026-04-25_32_7",
+        "date": "2026-04-25",
+        "gameType": "V85",
+        "top3": [
+          3,
+          11,
+          4
+        ],
+        "winner": 3
+      },
+      {
+        "raceId": "2026-04-25_32_8",
+        "date": "2026-04-25",
+        "gameType": "V85",
+        "top3": [
+          6,
+          1,
+          7
+        ],
+        "winner": 7
+      },
+      {
+        "raceId": "2026-04-25_32_9",
+        "date": "2026-04-25",
+        "gameType": "V85",
+        "top3": [
+          8,
+          2,
+          1
+        ],
+        "winner": 12
+      },
+      {
+        "raceId": "2026-05-02_27_10",
+        "date": "2026-05-02",
+        "gameType": "V85",
+        "top3": [
+          8,
+          2,
+          5
+        ],
+        "winner": 8
+      },
+      {
+        "raceId": "2026-05-02_27_11",
+        "date": "2026-05-02",
+        "gameType": "V85",
+        "top3": [
+          8,
+          2,
+          4
+        ],
+        "winner": 1
+      },
+      {
+        "raceId": "2026-05-02_27_12",
+        "date": "2026-05-02",
+        "gameType": "V85",
+        "top3": [
+          7,
+          3,
+          4
+        ],
+        "winner": 7
+      },
+      {
+        "raceId": "2026-05-02_27_5",
+        "date": "2026-05-02",
+        "gameType": "V85",
+        "top3": [
+          7,
+          9,
+          2
+        ],
+        "winner": 1
+      },
+      {
+        "raceId": "2026-05-02_27_6",
+        "date": "2026-05-02",
+        "gameType": "V85",
+        "top3": [
+          6,
+          4,
+          3
+        ],
+        "winner": 8
+      },
+      {
+        "raceId": "2026-05-02_27_7",
+        "date": "2026-05-02",
+        "gameType": "V85",
+        "top3": [
+          1,
+          5,
+          2
+        ],
+        "winner": 1
+      },
+      {
+        "raceId": "2026-05-02_27_8",
+        "date": "2026-05-02",
+        "gameType": "V85",
+        "top3": [
+          9,
+          7,
+          12
+        ],
+        "winner": 9
+      },
+      {
+        "raceId": "2026-05-02_27_9",
+        "date": "2026-05-02",
+        "gameType": "V85",
+        "top3": [
+          1,
+          4,
+          6
+        ],
+        "winner": 6
+      },
+      {
+        "raceId": "2026-05-09_6_10",
+        "date": "2026-05-09",
+        "gameType": "V85",
+        "top3": [
+          5,
+          3,
+          1
+        ],
+        "winner": 3
+      },
+      {
+        "raceId": "2026-05-09_6_11",
+        "date": "2026-05-09",
+        "gameType": "V85",
+        "top3": [
+          5,
+          7,
+          1
+        ],
+        "winner": 7
+      },
+      {
+        "raceId": "2026-05-09_6_12",
+        "date": "2026-05-09",
+        "gameType": "V85",
+        "top3": [
+          5,
+          9,
+          3
+        ],
+        "winner": 6
+      },
+      {
+        "raceId": "2026-05-09_6_5",
+        "date": "2026-05-09",
+        "gameType": "V85",
+        "top3": [
+          1,
+          2,
+          9
+        ],
+        "winner": 2
+      },
+      {
+        "raceId": "2026-05-09_6_6",
+        "date": "2026-05-09",
+        "gameType": "V85",
+        "top3": [
+          4,
+          5,
+          3
+        ],
+        "winner": 4
+      },
+      {
+        "raceId": "2026-05-09_6_7",
+        "date": "2026-05-09",
+        "gameType": "V85",
+        "top3": [
+          5,
+          12,
+          3
+        ],
+        "winner": 12
+      },
+      {
+        "raceId": "2026-05-09_6_8",
+        "date": "2026-05-09",
+        "gameType": "V85",
+        "top3": [
+          6,
+          8,
+          5
+        ],
+        "winner": 8
+      },
+      {
+        "raceId": "2026-05-09_6_9",
+        "date": "2026-05-09",
+        "gameType": "V85",
+        "top3": [
+          4,
+          6,
+          1
+        ],
+        "winner": 6
+      },
+      {
+        "raceId": "2026-05-16_46_10",
+        "date": "2026-05-16",
+        "gameType": "V85",
+        "top3": [
+          2,
+          4,
+          5
+        ],
+        "winner": 4
+      },
+      {
+        "raceId": "2026-05-16_46_11",
+        "date": "2026-05-16",
+        "gameType": "V85",
+        "top3": [
+          2,
+          5,
+          4
+        ],
+        "winner": 3
+      },
+      {
+        "raceId": "2026-05-16_46_12",
+        "date": "2026-05-16",
+        "gameType": "V85",
+        "top3": [
+          3,
+          1,
+          2
+        ],
+        "winner": 3
+      },
+      {
+        "raceId": "2026-05-16_46_5",
+        "date": "2026-05-16",
+        "gameType": "V85",
+        "top3": [
+          2,
+          1,
+          4
+        ],
+        "winner": 2
+      },
+      {
+        "raceId": "2026-05-16_46_6",
+        "date": "2026-05-16",
+        "gameType": "V85",
+        "top3": [
+          6,
+          9,
+          8
+        ],
+        "winner": 3
+      },
+      {
+        "raceId": "2026-05-16_46_7",
+        "date": "2026-05-16",
+        "gameType": "V85",
+        "top3": [
+          1,
+          11,
+          5
+        ],
+        "winner": 6
+      },
+      {
+        "raceId": "2026-05-16_46_8",
+        "date": "2026-05-16",
+        "gameType": "V85",
+        "top3": [
+          8,
+          6,
+          4
+        ],
+        "winner": 2
+      },
+      {
+        "raceId": "2026-05-16_46_9",
+        "date": "2026-05-16",
+        "gameType": "V85",
+        "top3": [
+          7,
+          1,
+          2
+        ],
+        "winner": 8
+      },
+      {
+        "raceId": "2026-05-23_16_10",
+        "date": "2026-05-23",
+        "gameType": "V85",
+        "top3": [
+          3,
+          8,
+          9
+        ],
+        "winner": 11
+      },
+      {
+        "raceId": "2026-05-23_16_11",
+        "date": "2026-05-23",
+        "gameType": "V85",
+        "top3": [
+          11,
+          5,
+          1
+        ],
+        "winner": 9
+      },
+      {
+        "raceId": "2026-05-23_16_12",
+        "date": "2026-05-23",
+        "gameType": "V85",
+        "top3": [
+          7,
+          4,
+          8
+        ],
+        "winner": 7
+      },
+      {
+        "raceId": "2026-05-23_16_5",
+        "date": "2026-05-23",
+        "gameType": "V85",
+        "top3": [
+          11,
+          5,
+          3
+        ],
+        "winner": 8
+      },
+      {
+        "raceId": "2026-05-23_16_6",
+        "date": "2026-05-23",
+        "gameType": "V85",
+        "top3": [
+          15,
+          8,
+          14
+        ],
+        "winner": 13
+      },
+      {
+        "raceId": "2026-05-23_16_7",
+        "date": "2026-05-23",
+        "gameType": "V85",
+        "top3": [
+          6,
+          7,
+          11
+        ],
+        "winner": 6
+      },
+      {
+        "raceId": "2026-05-23_16_8",
+        "date": "2026-05-23",
+        "gameType": "V85",
+        "top3": [
+          13,
+          3,
+          5
+        ],
+        "winner": 13
+      },
+      {
+        "raceId": "2026-05-23_16_9",
+        "date": "2026-05-23",
+        "gameType": "V85",
+        "top3": [
+          5,
+          1,
+          3
+        ],
+        "winner": 10
+      },
+      {
+        "raceId": "2026-05-30_5_10",
+        "date": "2026-05-30",
+        "gameType": "V85",
+        "top3": [
+          3,
+          7,
+          1
+        ],
+        "winner": 4
+      },
+      {
+        "raceId": "2026-05-30_5_11",
+        "date": "2026-05-30",
+        "gameType": "V85",
+        "top3": [
+          1,
+          10,
+          4
+        ],
+        "winner": 10
+      },
+      {
+        "raceId": "2026-05-30_5_12",
+        "date": "2026-05-30",
+        "gameType": "V85",
+        "top3": [
+          10,
+          4,
+          12
+        ],
+        "winner": 4
+      },
+      {
+        "raceId": "2026-05-30_5_13",
+        "date": "2026-05-30",
+        "gameType": "V85",
+        "top3": [
+          7,
+          3,
+          9
+        ],
+        "winner": 8
+      },
+      {
+        "raceId": "2026-05-30_5_5",
+        "date": "2026-05-30",
+        "gameType": "V85",
+        "top3": [
+          8,
+          4,
+          5
+        ],
+        "winner": 6
+      },
+      {
+        "raceId": "2026-05-30_5_6",
+        "date": "2026-05-30",
+        "gameType": "V85",
+        "top3": [
+          1,
+          2,
+          3
+        ],
+        "winner": 3
+      },
+      {
+        "raceId": "2026-05-30_5_8",
+        "date": "2026-05-30",
+        "gameType": "V85",
+        "top3": [
+          1,
+          2,
+          12
+        ],
+        "winner": 4
+      },
+      {
+        "raceId": "2026-05-30_5_9",
+        "date": "2026-05-30",
+        "gameType": "V85",
+        "top3": [
+          8,
+          5,
+          15
+        ],
+        "winner": 15
+      },
+      {
+        "raceId": "2026-06-06_22_10",
+        "date": "2026-06-06",
+        "gameType": "V85",
+        "top3": [
+          6,
+          1,
+          4
+        ],
+        "winner": 6
+      },
+      {
+        "raceId": "2026-06-06_22_11",
+        "date": "2026-06-06",
+        "gameType": "V85",
+        "top3": [
+          7,
+          3,
+          4
+        ],
+        "winner": 7
+      },
+      {
+        "raceId": "2026-06-06_22_12",
+        "date": "2026-06-06",
+        "gameType": "V85",
+        "top3": [
+          5,
+          8,
+          1
+        ],
+        "winner": 10
+      },
+      {
+        "raceId": "2026-06-06_22_5",
+        "date": "2026-06-06",
+        "gameType": "V85",
+        "top3": [
+          6,
+          3,
+          7
+        ],
+        "winner": 3
+      },
+      {
+        "raceId": "2026-06-06_22_6",
+        "date": "2026-06-06",
+        "gameType": "V85",
+        "top3": [
+          13,
+          1,
+          6
+        ],
+        "winner": 6
+      },
+      {
+        "raceId": "2026-06-06_22_7",
+        "date": "2026-06-06",
+        "gameType": "V85",
+        "top3": [
+          4,
+          10,
+          1
+        ],
+        "winner": 4
+      },
+      {
+        "raceId": "2026-06-06_22_8",
+        "date": "2026-06-06",
+        "gameType": "V85",
+        "top3": [
+          6,
+          1,
+          3
+        ],
+        "winner": 6
+      },
+      {
+        "raceId": "2026-06-06_22_9",
+        "date": "2026-06-06",
+        "gameType": "V85",
+        "top3": [
+          3,
+          4,
+          8
+        ],
+        "winner": 4
+      },
+      {
+        "raceId": "2026-06-13_11_10",
+        "date": "2026-06-13",
+        "gameType": "V85",
+        "top3": [
+          1,
+          2,
+          5
+        ],
+        "winner": 9
+      },
+      {
+        "raceId": "2026-06-13_11_11",
+        "date": "2026-06-13",
+        "gameType": "V85",
+        "top3": [
+          9,
+          6,
+          1
+        ],
+        "winner": 7
+      },
+      {
+        "raceId": "2026-06-13_11_12",
+        "date": "2026-06-13",
+        "gameType": "V85",
+        "top3": [
+          5,
+          7,
+          3
+        ],
+        "winner": 4
+      },
+      {
+        "raceId": "2026-06-13_11_5",
+        "date": "2026-06-13",
+        "gameType": "V85",
+        "top3": [
+          1,
+          9,
+          5
+        ],
+        "winner": 1
+      },
+      {
+        "raceId": "2026-06-13_11_6",
+        "date": "2026-06-13",
+        "gameType": "V85",
+        "top3": [
+          5,
+          2,
+          1
+        ],
+        "winner": 4
+      },
+      {
+        "raceId": "2026-06-13_11_7",
+        "date": "2026-06-13",
+        "gameType": "V85",
+        "top3": [
+          1,
+          13,
+          3
+        ],
+        "winner": 15
+      },
+      {
+        "raceId": "2026-06-13_11_8",
+        "date": "2026-06-13",
+        "gameType": "V85",
+        "top3": [
+          10,
+          11,
+          7
+        ],
+        "winner": 6
+      },
+      {
+        "raceId": "2026-06-13_11_9",
+        "date": "2026-06-13",
+        "gameType": "V85",
+        "top3": [
+          1,
+          7,
+          3
+        ],
+        "winner": 11
+      },
+      {
+        "raceId": "2026-06-27_9_10",
+        "date": "2026-06-27",
+        "gameType": "V85",
+        "top3": [
+          1,
+          2,
+          3
+        ],
+        "winner": 1
+      },
+      {
+        "raceId": "2026-06-27_9_11",
+        "date": "2026-06-27",
+        "gameType": "V85",
+        "top3": [
+          2,
+          5,
+          3
+        ],
+        "winner": 10
+      },
+      {
+        "raceId": "2026-06-27_9_12",
+        "date": "2026-06-27",
+        "gameType": "V85",
+        "top3": [
+          5,
+          4,
+          1
+        ],
+        "winner": 4
+      },
+      {
+        "raceId": "2026-06-27_9_5",
+        "date": "2026-06-27",
+        "gameType": "V85",
+        "top3": [
+          2,
+          11,
+          4
+        ],
+        "winner": 7
+      },
+      {
+        "raceId": "2026-06-27_9_6",
+        "date": "2026-06-27",
+        "gameType": "V85",
+        "top3": [
+          4,
+          7,
+          5
+        ],
+        "winner": 6
+      },
+      {
+        "raceId": "2026-06-27_9_7",
+        "date": "2026-06-27",
+        "gameType": "V85",
+        "top3": [
+          5,
+          1,
+          4
+        ],
+        "winner": 1
+      },
+      {
+        "raceId": "2026-06-27_9_8",
+        "date": "2026-06-27",
+        "gameType": "V85",
+        "top3": [
+          11,
+          5,
+          13
+        ],
+        "winner": 11
+      },
+      {
+        "raceId": "2026-06-27_9_9",
+        "date": "2026-06-27",
+        "gameType": "V85",
+        "top3": [
+          1,
+          5,
+          4
+        ],
+        "winner": 5
+      },
+      {
+        "raceId": "2026-07-04_18_10",
+        "date": "2026-07-04",
+        "gameType": "V85",
+        "top3": [
+          1,
+          7,
+          3
+        ],
+        "winner": 1
+      },
+      {
+        "raceId": "2026-07-04_18_11",
+        "date": "2026-07-04",
+        "gameType": "V85",
+        "top3": [
+          5,
+          1,
+          6
+        ],
+        "winner": 6
+      },
+      {
+        "raceId": "2026-07-04_18_12",
+        "date": "2026-07-04",
+        "gameType": "V85",
+        "top3": [
+          7,
+          1,
+          6
+        ],
+        "winner": 1
+      },
+      {
+        "raceId": "2026-07-04_18_5",
+        "date": "2026-07-04",
+        "gameType": "V85",
+        "top3": [
+          4,
+          10,
+          9
+        ],
+        "winner": 9
+      },
+      {
+        "raceId": "2026-07-04_18_6",
+        "date": "2026-07-04",
+        "gameType": "V85",
+        "top3": [
+          11,
+          7,
+          5
+        ],
+        "winner": 11
+      },
+      {
+        "raceId": "2026-07-04_18_7",
+        "date": "2026-07-04",
+        "gameType": "V85",
+        "top3": [
+          4,
+          10,
+          1
+        ],
+        "winner": 2
+      },
+      {
+        "raceId": "2026-07-04_18_8",
+        "date": "2026-07-04",
+        "gameType": "V85",
+        "top3": [
+          1,
+          5,
+          4
+        ],
+        "winner": 1
+      },
+      {
+        "raceId": "2026-07-04_18_9",
+        "date": "2026-07-04",
+        "gameType": "V85",
+        "top3": [
+          8,
+          2,
+          1
+        ],
+        "winner": 7
+      },
+      {
+        "raceId": "2026-07-11_31_10",
+        "date": "2026-07-11",
+        "gameType": "V85",
+        "top3": [
+          5,
+          9,
+          2
+        ],
+        "winner": 4
+      },
+      {
+        "raceId": "2026-07-11_31_11",
+        "date": "2026-07-11",
+        "gameType": "V85",
+        "top3": [
+          7,
+          11,
+          4
+        ],
+        "winner": 10
+      },
+      {
+        "raceId": "2026-07-11_31_12",
+        "date": "2026-07-11",
+        "gameType": "V85",
+        "top3": [
+          3,
+          1,
+          11
+        ],
+        "winner": 12
+      },
+      {
+        "raceId": "2026-07-11_31_5",
+        "date": "2026-07-11",
+        "gameType": "V85",
+        "top3": [
+          7,
+          11,
+          13
+        ],
+        "winner": 7
+      },
+      {
+        "raceId": "2026-07-11_31_6",
+        "date": "2026-07-11",
+        "gameType": "V85",
+        "top3": [
+          7,
+          4,
+          8
+        ],
+        "winner": 10
+      },
+      {
+        "raceId": "2026-07-11_31_7",
+        "date": "2026-07-11",
+        "gameType": "V85",
+        "top3": [
+          9,
+          7,
+          5
+        ],
+        "winner": 2
+      },
+      {
+        "raceId": "2026-07-11_31_8",
+        "date": "2026-07-11",
+        "gameType": "V85",
+        "top3": [
+          9,
+          14,
+          2
+        ],
+        "winner": 7
+      },
+      {
+        "raceId": "2026-07-11_31_9",
+        "date": "2026-07-11",
+        "gameType": "V85",
+        "top3": [
+          10,
+          1,
+          5
+        ],
+        "winner": 4
+      },
+      {
+        "raceId": "2026-07-18_8_10",
+        "date": "2026-07-18",
+        "gameType": "V85",
+        "top3": [
+          5,
+          3,
+          11
+        ],
+        "winner": 11
+      },
+      {
+        "raceId": "2026-07-18_8_11",
+        "date": "2026-07-18",
+        "gameType": "V85",
+        "top3": [
+          4,
+          9,
+          1
+        ],
+        "winner": 9
+      },
+      {
+        "raceId": "2026-07-18_8_12",
+        "date": "2026-07-18",
+        "gameType": "V85",
+        "top3": [
+          12,
+          4,
+          6
+        ],
+        "winner": 6
+      },
+      {
+        "raceId": "2026-07-18_8_5",
+        "date": "2026-07-18",
+        "gameType": "V85",
+        "top3": [
+          3,
+          9,
+          12
+        ],
+        "winner": 4
+      },
+      {
+        "raceId": "2026-07-18_8_6",
+        "date": "2026-07-18",
+        "gameType": "V85",
+        "top3": [
+          2,
+          5,
+          1
+        ],
+        "winner": 9
+      },
+      {
+        "raceId": "2026-07-18_8_7",
+        "date": "2026-07-18",
+        "gameType": "V85",
+        "top3": [
+          5,
+          1,
+          3
+        ],
+        "winner": 5
+      },
+      {
+        "raceId": "2026-07-18_8_8",
+        "date": "2026-07-18",
+        "gameType": "V85",
+        "top3": [
+          14,
+          15,
+          13
+        ],
+        "winner": 6
+      },
+      {
+        "raceId": "2026-07-18_8_9",
+        "date": "2026-07-18",
+        "gameType": "V85",
+        "top3": [
+          10,
+          13,
+          11
+        ],
+        "winner": 13
+      },
+      {
+        "raceId": "2026-07-25_12_10",
+        "date": "2026-07-25",
+        "gameType": "V85",
+        "top3": [
+          5,
+          8,
+          4
+        ],
+        "winner": 8
+      },
+      {
+        "raceId": "2026-07-25_12_11",
+        "date": "2026-07-25",
+        "gameType": "V85",
+        "top3": [
+          1,
+          8,
+          12
+        ],
+        "winner": 6
+      },
+      {
+        "raceId": "2026-07-25_12_12",
+        "date": "2026-07-25",
+        "gameType": "V85",
+        "top3": [
+          1,
+          3,
+          6
+        ],
+        "winner": 3
+      },
+      {
+        "raceId": "2026-07-25_12_5",
+        "date": "2026-07-25",
+        "gameType": "V85",
+        "top3": [
+          3,
+          6,
+          5
+        ],
+        "winner": 3
+      },
+      {
+        "raceId": "2026-07-25_12_6",
+        "date": "2026-07-25",
+        "gameType": "V85",
+        "top3": [
+          2,
+          1,
+          6
+        ],
+        "winner": 9
+      },
+      {
+        "raceId": "2026-07-25_12_7",
+        "date": "2026-07-25",
+        "gameType": "V85",
+        "top3": [
+          9,
+          15,
+          12
+        ],
+        "winner": 15
+      },
+      {
+        "raceId": "2026-07-25_12_8",
+        "date": "2026-07-25",
+        "gameType": "V85",
+        "top3": [
+          4,
+          1,
+          6
+        ],
+        "winner": 6
+      },
+      {
+        "raceId": "2026-07-25_12_9",
+        "date": "2026-07-25",
+        "gameType": "V85",
+        "top3": [
+          6,
+          5,
+          3
+        ],
+        "winner": 11
+      },
+      {
+        "raceId": "2026-08-01_24_10",
+        "date": "2026-08-01",
+        "gameType": "V85",
+        "top3": [
+          2,
+          4,
+          5
+        ],
+        "winner": 1
+      },
+      {
+        "raceId": "2026-08-01_24_11",
+        "date": "2026-08-01",
+        "gameType": "V85",
+        "top3": [
+          3,
+          7,
+          5
+        ],
+        "winner": 7
+      },
+      {
+        "raceId": "2026-08-01_24_12",
+        "date": "2026-08-01",
+        "gameType": "V85",
+        "top3": [
+          6,
+          3,
+          2
+        ],
+        "winner": 2
+      },
+      {
+        "raceId": "2026-08-01_24_5",
+        "date": "2026-08-01",
+        "gameType": "V85",
+        "top3": [
+          3,
+          1,
+          2
+        ],
+        "winner": 8
+      },
+      {
+        "raceId": "2026-08-01_24_6",
+        "date": "2026-08-01",
+        "gameType": "V85",
+        "top3": [
+          2,
+          5,
+          1
+        ],
+        "winner": 4
+      },
+      {
+        "raceId": "2026-08-01_24_7",
+        "date": "2026-08-01",
+        "gameType": "V85",
+        "top3": [
+          5,
+          6,
+          1
+        ],
+        "winner": 5
+      },
+      {
+        "raceId": "2026-08-01_24_8",
+        "date": "2026-08-01",
+        "gameType": "V85",
+        "top3": [
+          13,
+          11,
+          12
+        ],
+        "winner": 5
+      },
+      {
+        "raceId": "2026-08-01_24_9",
+        "date": "2026-08-01",
+        "gameType": "V85",
+        "top3": [
+          4,
+          1,
+          11
+        ],
+        "winner": 1
+      },
+      {
+        "raceId": "2026-08-08_33_10",
+        "date": "2026-08-08",
+        "gameType": "V85",
+        "top3": [
+          7,
+          4,
+          6
+        ],
+        "winner": 9
+      },
+      {
+        "raceId": "2026-08-08_33_11",
+        "date": "2026-08-08",
+        "gameType": "V85",
+        "top3": [
+          6,
+          9,
+          10
+        ],
+        "winner": 6
+      },
+      {
+        "raceId": "2026-08-08_33_12",
+        "date": "2026-08-08",
+        "gameType": "V85",
+        "top3": [
+          4,
+          1,
+          3
+        ],
+        "winner": 3
+      },
+      {
+        "raceId": "2026-08-08_33_5",
+        "date": "2026-08-08",
+        "gameType": "V85",
+        "top3": [
+          2,
+          10,
+          12
+        ],
+        "winner": 2
+      },
+      {
+        "raceId": "2026-08-08_33_6",
+        "date": "2026-08-08",
+        "gameType": "V85",
+        "top3": [
+          9,
+          2,
+          4
+        ],
+        "winner": 2
+      },
+      {
+        "raceId": "2026-08-08_33_7",
+        "date": "2026-08-08",
+        "gameType": "V85",
+        "top3": [
+          8,
+          7,
+          3
+        ],
+        "winner": 10
+      },
+      {
+        "raceId": "2026-08-08_33_8",
+        "date": "2026-08-08",
+        "gameType": "V85",
+        "top3": [
+          8,
+          12,
+          3
+        ],
+        "winner": 6
+      },
+      {
+        "raceId": "2026-08-08_33_9",
+        "date": "2026-08-08",
+        "gameType": "V85",
+        "top3": [
+          1,
+          2,
+          4
+        ],
+        "winner": 1
+      },
+      {
+        "raceId": "2026-08-15_6_10",
+        "date": "2026-08-15",
+        "gameType": "V85",
+        "top3": [
+          2,
+          1,
+          7
+        ],
+        "winner": 5
+      },
+      {
+        "raceId": "2026-08-15_6_11",
+        "date": "2026-08-15",
+        "gameType": "V85",
+        "top3": [
+          4,
+          1,
+          5
+        ],
+        "winner": 4
+      },
+      {
+        "raceId": "2026-08-15_6_12",
+        "date": "2026-08-15",
+        "gameType": "V85",
+        "top3": [
+          1,
+          5,
+          3
+        ],
+        "winner": 7
+      },
+      {
+        "raceId": "2026-08-15_6_5",
+        "date": "2026-08-15",
+        "gameType": "V85",
+        "top3": [
+          9,
+          5,
+          13
+        ],
+        "winner": 3
+      },
+      {
+        "raceId": "2026-08-15_6_6",
+        "date": "2026-08-15",
+        "gameType": "V85",
+        "top3": [
+          6,
+          4,
+          7
+        ],
+        "winner": 4
+      },
+      {
+        "raceId": "2026-08-15_6_7",
+        "date": "2026-08-15",
+        "gameType": "V85",
+        "top3": [
+          2,
+          6,
+          9
+        ],
+        "winner": 12
+      },
+      {
+        "raceId": "2026-08-15_6_8",
+        "date": "2026-08-15",
+        "gameType": "V85",
+        "top3": [
+          5,
+          3,
+          1
+        ],
+        "winner": 11
+      },
+      {
+        "raceId": "2026-08-15_6_9",
+        "date": "2026-08-15",
+        "gameType": "V85",
+        "top3": [
+          12,
+          3,
+          2
+        ],
+        "winner": 6
+      },
+      {
+        "raceId": "2026-08-22_23_10",
+        "date": "2026-08-22",
+        "gameType": "V85",
+        "top3": [
+          5,
+          8,
+          3
+        ],
+        "winner": 1
+      },
+      {
+        "raceId": "2026-08-22_23_11",
+        "date": "2026-08-22",
+        "gameType": "V85",
+        "top3": [
+          3,
+          2,
+          5
+        ],
+        "winner": 5
+      },
+      {
+        "raceId": "2026-08-22_23_12",
+        "date": "2026-08-22",
+        "gameType": "V85",
+        "top3": [
+          14,
+          2,
+          3
+        ],
+        "winner": 10
+      },
+      {
+        "raceId": "2026-08-22_23_5",
+        "date": "2026-08-22",
+        "gameType": "V85",
+        "top3": [
+          10,
+          6,
+          3
+        ],
+        "winner": 10
+      },
+      {
+        "raceId": "2026-08-22_23_6",
+        "date": "2026-08-22",
+        "gameType": "V85",
+        "top3": [
+          6,
+          3,
+          4
+        ],
+        "winner": 1
+      },
+      {
+        "raceId": "2026-08-22_23_7",
+        "date": "2026-08-22",
+        "gameType": "V85",
+        "top3": [
+          2,
+          1,
+          4
+        ],
+        "winner": 1
+      },
+      {
+        "raceId": "2026-08-22_23_8",
+        "date": "2026-08-22",
+        "gameType": "V85",
+        "top3": [
+          4,
+          3,
+          8
+        ],
+        "winner": 3
+      },
+      {
+        "raceId": "2026-08-22_23_9",
+        "date": "2026-08-22",
+        "gameType": "V85",
+        "top3": [
+          4,
+          3,
+          5
+        ],
+        "winner": 1
+      },
+      {
+        "raceId": "2026-08-29_9_10",
+        "date": "2026-08-29",
+        "gameType": "V85",
+        "top3": [
+          2,
+          1,
+          3
+        ],
+        "winner": 7
+      },
+      {
+        "raceId": "2026-08-29_9_11",
+        "date": "2026-08-29",
+        "gameType": "V85",
+        "top3": [
+          1,
+          2,
+          4
+        ],
+        "winner": 8
+      },
+      {
+        "raceId": "2026-08-29_9_12",
+        "date": "2026-08-29",
+        "gameType": "V85",
+        "top3": [
+          4,
+          6,
+          8
+        ],
+        "winner": 6
+      },
+      {
+        "raceId": "2026-08-29_9_5",
+        "date": "2026-08-29",
+        "gameType": "V85",
+        "top3": [
+          11,
+          13,
+          14
+        ],
+        "winner": 14
+      },
+      {
+        "raceId": "2026-08-29_9_6",
+        "date": "2026-08-29",
+        "gameType": "V85",
+        "top3": [
+          4,
+          12,
+          10
+        ],
+        "winner": 3
+      },
+      {
+        "raceId": "2026-08-29_9_7",
+        "date": "2026-08-29",
+        "gameType": "V85",
+        "top3": [
+          13,
+          8,
+          14
+        ],
+        "winner": 14
+      },
+      {
+        "raceId": "2026-08-29_9_8",
+        "date": "2026-08-29",
+        "gameType": "V85",
+        "top3": [
+          2,
+          1,
+          7
+        ],
+        "winner": 2
+      },
+      {
+        "raceId": "2026-08-29_9_9",
+        "date": "2026-08-29",
+        "gameType": "V85",
+        "top3": [
+          9,
+          4,
+          7
+        ],
+        "winner": 4
+      },
+      {
+        "raceId": "2026-09-05_7_10",
+        "date": "2026-09-05",
+        "gameType": "V85",
+        "top3": [
+          3,
+          9,
+          1
+        ],
+        "winner": 7
+      },
+      {
+        "raceId": "2026-09-05_7_11",
+        "date": "2026-09-05",
+        "gameType": "V85",
+        "top3": [
+          2,
+          9,
+          5
+        ],
+        "winner": 7
+      },
+      {
+        "raceId": "2026-09-05_7_12",
+        "date": "2026-09-05",
+        "gameType": "V85",
+        "top3": [
+          4,
+          1,
+          7
+        ],
+        "winner": 2
+      },
+      {
+        "raceId": "2026-09-05_7_5",
+        "date": "2026-09-05",
+        "gameType": "V85",
+        "top3": [
+          5,
+          11,
+          6
+        ],
+        "winner": 10
+      },
+      {
+        "raceId": "2026-09-05_7_6",
+        "date": "2026-09-05",
+        "gameType": "V85",
+        "top3": [
+          1,
+          11,
+          8
+        ],
+        "winner": 9
+      },
+      {
+        "raceId": "2026-09-05_7_7",
+        "date": "2026-09-05",
+        "gameType": "V85",
+        "top3": [
+          2,
+          4,
+          6
+        ],
+        "winner": 5
+      },
+      {
+        "raceId": "2026-09-05_7_8",
+        "date": "2026-09-05",
+        "gameType": "V85",
+        "top3": [
+          6,
+          7,
+          4
+        ],
+        "winner": 6
+      },
+      {
+        "raceId": "2026-09-05_7_9",
+        "date": "2026-09-05",
+        "gameType": "V85",
+        "top3": [
+          7,
+          5,
+          11
+        ],
+        "winner": 6
+      },
+      {
+        "raceId": "2026-09-12_17_10",
+        "date": "2026-09-12",
+        "gameType": "V85",
+        "top3": [
+          13,
+          7,
+          6
+        ],
+        "winner": 6
+      },
+      {
+        "raceId": "2026-09-12_17_11",
+        "date": "2026-09-12",
+        "gameType": "V85",
+        "top3": [
+          5,
+          8,
+          1
+        ],
+        "winner": 3
+      },
+      {
+        "raceId": "2026-09-12_17_12",
+        "date": "2026-09-12",
+        "gameType": "V85",
+        "top3": [
+          7,
+          8,
+          12
+        ],
+        "winner": 8
+      },
+      {
+        "raceId": "2026-09-12_17_5",
+        "date": "2026-09-12",
+        "gameType": "V85",
+        "top3": [
+          2,
+          5,
+          9
+        ],
+        "winner": 1
+      },
+      {
+        "raceId": "2026-09-12_17_6",
+        "date": "2026-09-12",
+        "gameType": "V85",
+        "top3": [
+          8,
+          11,
+          15
+        ],
+        "winner": 5
+      },
+      {
+        "raceId": "2026-09-12_17_7",
+        "date": "2026-09-12",
+        "gameType": "V85",
+        "top3": [
+          1,
+          6,
+          7
+        ],
+        "winner": 5
+      },
+      {
+        "raceId": "2026-09-12_17_8",
+        "date": "2026-09-12",
+        "gameType": "V85",
+        "top3": [
+          6,
+          1,
+          5
+        ],
+        "winner": 8
+      },
+      {
+        "raceId": "2026-09-12_17_9",
+        "date": "2026-09-12",
+        "gameType": "V85",
+        "top3": [
+          1,
+          2,
+          4
+        ],
+        "winner": 2
+      },
+      {
+        "raceId": "2026-09-19_15_10",
+        "date": "2026-09-19",
+        "gameType": "V85",
+        "top3": [
+          5,
+          4,
+          2
+        ],
+        "winner": 4
+      },
+      {
+        "raceId": "2026-09-19_15_11",
+        "date": "2026-09-19",
+        "gameType": "V85",
+        "top3": [
+          9,
+          1,
+          5
+        ],
+        "winner": 3
+      },
+      {
+        "raceId": "2026-09-19_15_12",
+        "date": "2026-09-19",
+        "gameType": "V85",
+        "top3": [
+          6,
+          2,
+          8
+        ],
+        "winner": 8
+      },
+      {
+        "raceId": "2026-09-19_15_5",
+        "date": "2026-09-19",
+        "gameType": "V85",
+        "top3": [
+          2,
+          3,
+          4
+        ],
+        "winner": 2
+      },
+      {
+        "raceId": "2026-09-19_15_6",
+        "date": "2026-09-19",
+        "gameType": "V85",
+        "top3": [
+          6,
+          7,
+          10
+        ],
+        "winner": 5
+      },
+      {
+        "raceId": "2026-09-19_15_7",
+        "date": "2026-09-19",
+        "gameType": "V85",
+        "top3": [
+          6,
+          7,
+          1
+        ],
+        "winner": 7
+      },
+      {
+        "raceId": "2026-09-19_15_8",
+        "date": "2026-09-19",
+        "gameType": "V85",
+        "top3": [
+          4,
+          2,
+          3
+        ],
+        "winner": 9
+      },
+      {
+        "raceId": "2026-09-19_15_9",
+        "date": "2026-09-19",
+        "gameType": "V85",
+        "top3": [
+          6,
+          1,
+          5
+        ],
+        "winner": 1
+      },
+      {
+        "raceId": "2026-09-26_6_10",
+        "date": "2026-09-26",
+        "gameType": "V85",
+        "top3": [
+          5,
+          1,
+          3
+        ],
+        "winner": 1
+      },
+      {
+        "raceId": "2026-09-26_6_11",
+        "date": "2026-09-26",
+        "gameType": "V85",
+        "top3": [
+          2,
+          12,
+          11
+        ],
+        "winner": 6
+      },
+      {
+        "raceId": "2026-09-26_6_12",
+        "date": "2026-09-26",
+        "gameType": "V85",
+        "top3": [
+          2,
+          12,
+          7
+        ],
+        "winner": 10
+      },
+      {
+        "raceId": "2026-09-26_6_5",
+        "date": "2026-09-26",
+        "gameType": "V85",
+        "top3": [
+          7,
+          11,
+          1
+        ],
+        "winner": 6
+      },
+      {
+        "raceId": "2026-09-26_6_7",
+        "date": "2026-09-26",
+        "gameType": "V85",
+        "top3": [
+          6,
+          4,
+          1
+        ],
+        "winner": 9
+      },
+      {
+        "raceId": "2026-09-26_6_8",
+        "date": "2026-09-26",
+        "gameType": "V85",
+        "top3": [
+          6,
+          8,
+          2
+        ],
+        "winner": 4
+      },
+      {
+        "raceId": "2026-09-26_6_9",
+        "date": "2026-09-26",
+        "gameType": "V85",
+        "top3": [
+          5,
+          4,
+          2
+        ],
+        "winner": 5
+      },
+      {
+        "raceId": "2026-10-03_11_10",
+        "date": "2026-10-03",
+        "gameType": "V85",
+        "top3": [
+          1,
+          9,
+          4
+        ],
+        "winner": 4
+      },
+      {
+        "raceId": "2026-10-03_11_11",
+        "date": "2026-10-03",
+        "gameType": "V85",
+        "top3": [
+          5,
+          3,
+          7
+        ],
+        "winner": 3
+      },
+      {
+        "raceId": "2026-10-03_11_12",
+        "date": "2026-10-03",
+        "gameType": "V85",
+        "top3": [
+          12,
+          11,
+          9
+        ],
+        "winner": 3
+      },
+      {
+        "raceId": "2026-10-03_11_5",
+        "date": "2026-10-03",
+        "gameType": "V85",
+        "top3": [
+          7,
+          12,
+          13
+        ],
+        "winner": 8
+      },
+      {
+        "raceId": "2026-10-03_11_6",
+        "date": "2026-10-03",
+        "gameType": "V85",
+        "top3": [
+          6,
+          3,
+          5
+        ],
+        "winner": 3
+      },
+      {
+        "raceId": "2026-10-03_11_7",
+        "date": "2026-10-03",
+        "gameType": "V85",
+        "top3": [
+          2,
+          8,
+          6
+        ],
+        "winner": 10
+      },
+      {
+        "raceId": "2026-10-03_11_8",
+        "date": "2026-10-03",
+        "gameType": "V85",
+        "top3": [
+          7,
+          11,
+          5
+        ],
+        "winner": 5
+      },
+      {
+        "raceId": "2026-10-03_11_9",
+        "date": "2026-10-03",
+        "gameType": "V85",
+        "top3": [
+          2,
+          6,
+          8
+        ],
+        "winner": 5
+      },
+      {
+        "raceId": "2026-10-10_5_10",
+        "date": "2026-10-10",
+        "gameType": "V85",
+        "top3": [
+          5,
+          4,
+          9
+        ],
+        "winner": 7
+      },
+      {
+        "raceId": "2026-10-10_5_11",
+        "date": "2026-10-10",
+        "gameType": "V85",
+        "top3": [
+          5,
+          1,
+          7
+        ],
+        "winner": 5
+      },
+      {
+        "raceId": "2026-10-10_5_12",
+        "date": "2026-10-10",
+        "gameType": "V85",
+        "top3": [
+          1,
+          5,
+          4
+        ],
+        "winner": 3
+      },
+      {
+        "raceId": "2026-10-10_5_13",
+        "date": "2026-10-10",
+        "gameType": "V85",
+        "top3": [
+          6,
+          2,
+          5
+        ],
+        "winner": 9
+      },
+      {
+        "raceId": "2026-10-10_5_6",
+        "date": "2026-10-10",
+        "gameType": "V85",
+        "top3": [
+          1,
+          5,
+          2
+        ],
+        "winner": 1
+      },
+      {
+        "raceId": "2026-10-10_5_7",
+        "date": "2026-10-10",
+        "gameType": "V85",
+        "top3": [
+          5,
+          7,
+          1
+        ],
+        "winner": 5
+      },
+      {
+        "raceId": "2026-10-10_5_8",
+        "date": "2026-10-10",
+        "gameType": "V85",
+        "top3": [
+          12,
+          6,
+          8
+        ],
+        "winner": 7
+      },
+      {
+        "raceId": "2026-10-10_5_9",
+        "date": "2026-10-10",
+        "gameType": "V85",
+        "top3": [
+          1,
+          15,
+          10
+        ],
+        "winner": 15
+      },
+      {
+        "raceId": "2026-10-17_16_10",
+        "date": "2026-10-17",
+        "gameType": "V85",
+        "top3": [
+          7,
+          9,
+          5
+        ],
+        "winner": 7
+      },
+      {
+        "raceId": "2026-10-17_16_11",
+        "date": "2026-10-17",
+        "gameType": "V85",
+        "top3": [
+          7,
+          3,
+          11
+        ],
+        "winner": 6
+      },
+      {
+        "raceId": "2026-10-17_16_12",
+        "date": "2026-10-17",
+        "gameType": "V85",
+        "top3": [
+          4,
+          7,
+          3
+        ],
+        "winner": 4
+      },
+      {
+        "raceId": "2026-10-17_16_5",
+        "date": "2026-10-17",
+        "gameType": "V85",
+        "top3": [
+          3,
+          2,
+          8
+        ],
+        "winner": 6
+      },
+      {
+        "raceId": "2026-10-17_16_6",
+        "date": "2026-10-17",
+        "gameType": "V85",
+        "top3": [
+          7,
+          15,
+          12
+        ],
+        "winner": 5
+      },
+      {
+        "raceId": "2026-10-17_16_7",
+        "date": "2026-10-17",
+        "gameType": "V85",
+        "top3": [
+          3,
+          2,
+          1
+        ],
+        "winner": 8
+      },
+      {
+        "raceId": "2026-10-17_16_8",
+        "date": "2026-10-17",
+        "gameType": "V85",
+        "top3": [
+          1,
+          7,
+          6
+        ],
+        "winner": 7
+      },
+      {
+        "raceId": "2026-10-17_16_9",
+        "date": "2026-10-17",
+        "gameType": "V85",
+        "top3": [
+          4,
+          2,
+          13
+        ],
+        "winner": 1
+      },
+      {
+        "raceId": "2026-10-24_7_10",
+        "date": "2026-10-24",
+        "gameType": "V85",
+        "top3": [
+          1,
+          7,
+          12
+        ],
+        "winner": 7
+      },
+      {
+        "raceId": "2026-10-24_7_12",
+        "date": "2026-10-24",
+        "gameType": "V85",
+        "top3": [
+          6,
+          4,
+          5
+        ],
+        "winner": 4
+      },
+      {
+        "raceId": "2026-10-24_7_5",
+        "date": "2026-10-24",
+        "gameType": "V85",
+        "top3": [
+          3,
+          1,
+          11
+        ],
+        "winner": 3
+      },
+      {
+        "raceId": "2026-10-24_7_6",
+        "date": "2026-10-24",
+        "gameType": "V85",
+        "top3": [
+          8,
+          12,
+          6
+        ],
+        "winner": 12
+      },
+      {
+        "raceId": "2026-10-24_7_8",
+        "date": "2026-10-24",
+        "gameType": "V85",
+        "top3": [
+          13,
+          12,
+          5
+        ],
+        "winner": 12
+      },
+      {
+        "raceId": "2026-10-24_7_9",
+        "date": "2026-10-24",
+        "gameType": "V85",
+        "top3": [
+          7,
+          12,
+          1
+        ],
+        "winner": 1
+      },
+      {
+        "raceId": "2026-10-31_78_10",
+        "date": "2026-10-31",
+        "gameType": "V85",
+        "top3": [
+          3,
+          1,
+          4
+        ],
+        "winner": 3
+      },
+      {
+        "raceId": "2026-10-31_78_11",
+        "date": "2026-10-31",
+        "gameType": "V85",
+        "top3": [
+          3,
+          8,
+          1
+        ],
+        "winner": 3
+      },
+      {
+        "raceId": "2026-10-31_78_5",
+        "date": "2026-10-31",
+        "gameType": "V85",
+        "top3": [
+          4,
+          3,
+          2
+        ],
+        "winner": 4
+      },
+      {
+        "raceId": "2026-10-31_78_6",
+        "date": "2026-10-31",
+        "gameType": "V85",
+        "top3": [
+          8,
+          4,
+          3
+        ],
+        "winner": 4
+      },
+      {
+        "raceId": "2026-10-31_78_7",
+        "date": "2026-10-31",
+        "gameType": "V85",
+        "top3": [
+          11,
+          2,
+          4
+        ],
+        "winner": 11
+      },
+      {
+        "raceId": "2026-10-31_78_8",
+        "date": "2026-10-31",
+        "gameType": "V85",
+        "top3": [
+          9,
+          3,
+          1
+        ],
+        "winner": 2
+      },
+      {
+        "raceId": "2026-10-31_78_9",
+        "date": "2026-10-31",
+        "gameType": "V85",
+        "top3": [
+          6,
+          1,
+          5
+        ],
+        "winner": 6
+      }
+    ],
+    "laterHoldout": {
+      "scope": "V85_ONLY",
+      "trainUntil": "2026-07-25",
+      "trainStarts": 10980,
+      "testFrom": "2026-08-01",
+      "testUntil": "2026-10-31",
+      "metrics": {
+        "races": 108,
+        "top1Count": 21,
+        "top3Count": 54,
+        "top1Rate": 0.1944,
+        "top3Rate": 0.5,
+        "raceLogLoss": 2.2112,
+        "horseBrier": 0.07502
+      },
+      "pairedModel": {
+        "races": 108,
+        "top1Count": 21,
+        "top3Count": 54,
+        "top1Rate": 0.1944,
+        "top3Rate": 0.5,
+        "raceLogLoss": 2.2112,
+        "horseBrier": 0.07502
+      },
+      "retrospectiveFinalPool": {
+        "races": 108,
+        "top1Count": 39,
+        "top3Count": 77,
+        "top1Rate": 0.3611,
+        "top3Rate": 0.713,
+        "raceLogLoss": 1.8909,
+        "horseBrier": 0.06826
+      },
+      "caveat": "Fixed parameters; no fitting on or tuning against this period in this run. Some dates were examined in earlier experiments, so this is not an untouched prospective test."
+    },
+    "sameRaceHistoryComparison": {
+      "sameRaces": 164,
+      "baseline": {
+        "races": 164,
+        "top1Count": 29,
+        "top3Count": 83
+      },
+      "expanded": {
+        "races": 164,
+        "top1Count": 41,
+        "top3Count": 91
+      },
+      "baselineSource": "research/baseline_196_races_2026.json"
+    }
+  },
+  "sources": [
+    {
+      "raceId": "2026-12-12_33_5",
+      "sourceUrl": "https://www.atg.se/services/racinginfo/v1/api/races/2026-12-12_33_5/extended",
+      "sha256": "2a2a88a97e530a8a6eaba227fb73037358ffbcc3df336bb83d95bb3768ba10dd"
+    },
+    {
+      "raceId": "2026-12-12_33_6",
+      "sourceUrl": "https://www.atg.se/services/racinginfo/v1/api/races/2026-12-12_33_6/extended",
+      "sha256": "1cd5e45f3047a836e2418012604341f19f9d83a95ce11ae9351b414fc11d9981"
+    },
+    {
+      "raceId": "2026-12-12_33_7",
+      "sourceUrl": "https://www.atg.se/services/racinginfo/v1/api/races/2026-12-12_33_7/extended",
+      "sha256": "d11e9463a66ad44f14d55371336eb3d0db6bd82fa60c531fd0cb61eb092de1a0"
+    },
+    {
+      "raceId": "2026-12-12_33_8",
+      "sourceUrl": "https://www.atg.se/services/racinginfo/v1/api/races/2026-12-12_33_8/extended",
+      "sha256": "ad4a191d7354a5f80d23e42bcd48989d047c72e4d3b4d8e6cdbe61a23a61bc1d"
+    },
+    {
+      "raceId": "2026-12-12_33_9",
+      "sourceUrl": "https://www.atg.se/services/racinginfo/v1/api/races/2026-12-12_33_9/extended",
+      "sha256": "e6730c9d3911fe4a3ea8ab4ea063df8866b0a79db75ead4aae30f4f55a420f31"
+    },
+    {
+      "raceId": "2026-12-12_33_10",
+      "sourceUrl": "https://www.atg.se/services/racinginfo/v1/api/races/2026-12-12_33_10/extended",
+      "sha256": "30153c9c19fa464ee45113e9d6236d313f844fa377754f99e9a690717eab5a3e"
+    },
+    {
+      "raceId": "2026-12-12_33_11",
+      "sourceUrl": "https://www.atg.se/services/racinginfo/v1/api/races/2026-12-12_33_11/extended",
+      "sha256": "a0e6eff5073efde445241602ae3eaa7d560c7519fc81bb742e3644475252f7cd"
+    }
+  ],
+  "limitations": "Experimentell ranking från utvalda kompletta historiska lopp. Modellpoäng är inte kalibrerad vinstchans. Odds, streck, aktuellt resultat, hästnamn, kusk, tränare och karriärstatistik ingår inte som modellvariabler. Galoppvariabeln är avstängd för jämförbarhet med grundförsöket. Testet är retrospektivt och visar inte lönsamhet.",
+  "races": [
+    {
+      "leg": 1,
+      "raceId": "2026-12-12_33_5",
+      "horses": [
+        {
+          "raceId": "2026-12-12_33_5",
+          "leg": 1,
+          "number": 8,
+          "name": "Set it off H.C.",
+          "prestartFeatures": {
+            "post": 8.0,
+            "distance": 2140.0,
+            "field": 12,
+            "auto": 0,
+            "starts5": 5,
+            "form_place_mean": 3.25,
+            "win5": 1,
+            "top3_5": 2,
+            "days_off": 28,
+            "gallop5": null,
+            "km_median": 73.8,
+            "past_purse_log": 16.341
+          },
+          "modelScore": 0.09949548,
+          "rank": 1
+        },
+        {
+          "raceId": "2026-12-12_33_5",
+          "leg": 1,
+          "number": 3,
+          "name": "Iulius Zet",
+          "prestartFeatures": {
+            "post": 3.0,
+            "distance": 2140.0,
+            "field": 12,
+            "auto": 0,
+            "starts5": 5,
+            "form_place_mean": 3.667,
+            "win5": 0,
+            "top3_5": 2,
+            "days_off": 35,
+            "gallop5": 1.0,
+            "km_median": null,
+            "past_purse_log": 16.341
+          },
+          "modelScore": 0.09920869,
+          "rank": 2
+        },
+        {
+          "raceId": "2026-12-12_33_5",
+          "leg": 1,
+          "number": 6,
+          "name": "Edes Coktail",
+          "prestartFeatures": {
+            "post": 6.0,
+            "distance": 2140.0,
+            "field": 12,
+            "auto": 0,
+            "starts5": 5,
+            "form_place_mean": 2.5,
+            "win5": 2,
+            "top3_5": 3,
+            "days_off": 10,
+            "gallop5": null,
+            "km_median": 75.0,
+            "past_purse_log": 15.202
+          },
+          "modelScore": 0.09910969,
+          "rank": 3
+        },
+        {
+          "raceId": "2026-12-12_33_5",
+          "leg": 1,
+          "number": 2,
+          "name": "Midnight Madness",
+          "prestartFeatures": {
+            "post": 2.0,
+            "distance": 2140.0,
+            "field": 12,
+            "auto": 0,
+            "starts5": 5,
+            "form_place_mean": 2.75,
+            "win5": 2,
+            "top3_5": 2,
+            "days_off": 22,
+            "gallop5": null,
+            "km_median": 75.0,
+            "past_purse_log": 15.607
+          },
+          "modelScore": 0.09612847,
+          "rank": 4
+        },
+        {
+          "raceId": "2026-12-12_33_5",
+          "leg": 1,
+          "number": 1,
+          "name": "Roosevelt",
+          "prestartFeatures": {
+            "post": 1.0,
+            "distance": 2140.0,
+            "field": 12,
+            "auto": 0,
+            "starts5": 5,
+            "form_place_mean": 1.667,
+            "win5": 1,
+            "top3_5": 3,
+            "days_off": 48,
+            "gallop5": null,
+            "km_median": 76.1,
+            "past_purse_log": 15.202
+          },
+          "modelScore": 0.07532628,
+          "rank": 5
+        },
+        {
+          "raceId": "2026-12-12_33_5",
+          "leg": 1,
+          "number": 10,
+          "name": "Elmoor Face",
+          "prestartFeatures": {
+            "post": 10.0,
+            "distance": 2140.0,
+            "field": 12,
+            "auto": 0,
+            "starts5": 5,
+            "form_place_mean": 1.6,
+            "win5": 3,
+            "top3_5": 5,
+            "days_off": 24,
+            "gallop5": null,
+            "km_median": 75.9,
+            "past_purse_log": 15.068
+          },
+          "modelScore": 0.06407033,
+          "rank": 6
+        },
+        {
+          "raceId": "2026-12-12_33_5",
+          "leg": 1,
+          "number": 5,
+          "name": "Elias K.J.",
+          "prestartFeatures": {
+            "post": 5.0,
+            "distance": 2140.0,
+            "field": 12,
+            "auto": 0,
+            "starts5": 5,
+            "form_place_mean": 2,
+            "win5": 2,
+            "top3_5": 3,
+            "days_off": 33,
+            "gallop5": null,
+            "km_median": 75.8,
+            "past_purse_log": 15.068
+          },
+          "modelScore": 0.0570839,
+          "rank": 7
+        },
+        {
+          "raceId": "2026-12-12_33_5",
+          "leg": 1,
+          "number": 12,
+          "name": "Almond Remix",
+          "prestartFeatures": {
+            "post": 12.0,
+            "distance": 2140.0,
+            "field": 12,
+            "auto": 0,
+            "starts5": 5,
+            "form_place_mean": 3,
+            "win5": 3,
+            "top3_5": 3,
+            "days_off": 24,
+            "gallop5": null,
+            "km_median": 75.4,
+            "past_purse_log": 15.068
+          },
+          "modelScore": 0.04572881,
+          "rank": 8
+        },
+        {
+          "raceId": "2026-12-12_33_5",
+          "leg": 1,
+          "number": 9,
+          "name": "Poetical Trot",
+          "prestartFeatures": {
+            "post": 9.0,
+            "distance": 2140.0,
+            "field": 12,
+            "auto": 0,
+            "starts5": 5,
+            "form_place_mean": 3.5,
+            "win5": 0,
+            "top3_5": 1,
+            "days_off": 23,
+            "gallop5": null,
+            "km_median": 74.7,
+            "past_purse_log": 15.425
+          },
+          "modelScore": 0.03634398,
+          "rank": 9
+        },
+        {
+          "raceId": "2026-12-12_33_5",
+          "leg": 1,
+          "number": 4,
+          "name": "Alfred Gratien",
+          "prestartFeatures": {
+            "post": 4.0,
+            "distance": 2140.0,
+            "field": 12,
+            "auto": 0,
+            "starts5": 5,
+            "form_place_mean": 3.75,
+            "win5": 1,
+            "top3_5": 2,
+            "days_off": 13,
+            "gallop5": 1.0,
+            "km_median": 75.5,
+            "past_purse_log": 15.068
+          },
+          "modelScore": 0.03286331,
+          "rank": 10
+        },
+        {
+          "raceId": "2026-12-12_33_5",
+          "leg": 1,
+          "number": 11,
+          "name": "Luscious Sisu",
+          "prestartFeatures": {
+            "post": 11.0,
+            "distance": 2140.0,
+            "field": 12,
+            "auto": 0,
+            "starts5": 5,
+            "form_place_mean": 3.4,
+            "win5": 2,
+            "top3_5": 2,
+            "days_off": 10,
+            "gallop5": null,
+            "km_median": 75.7,
+            "past_purse_log": 15.202
+          },
+          "modelScore": 0.02460388,
+          "rank": 11
+        },
+        {
+          "raceId": "2026-12-12_33_5",
+          "leg": 1,
+          "number": 7,
+          "name": "Järnladyn",
+          "prestartFeatures": {
+            "post": 7.0,
+            "distance": 2140.0,
+            "field": 12,
+            "auto": 0,
+            "starts5": 5,
+            "form_place_mean": 4,
+            "win5": 0,
+            "top3_5": 3,
+            "days_off": 13,
+            "gallop5": null,
+            "km_median": 75.85,
+            "past_purse_log": 15.202
+          },
+          "modelScore": 0.02123944,
+          "rank": 12
+        }
+      ],
+      "top3": [
+        {
+          "number": 8,
+          "name": "Set it off H.C.",
+          "rank": 1
+        },
+        {
+          "number": 3,
+          "name": "Iulius Zet",
+          "rank": 2
+        },
+        {
+          "number": 6,
+          "name": "Edes Coktail",
+          "rank": 3
+        }
+      ]
+    },
+    {
+      "leg": 2,
+      "raceId": "2026-12-12_33_6",
+      "horses": [
+        {
+          "raceId": "2026-12-12_33_6",
+          "leg": 2,
+          "number": 8,
+          "name": "Villiam Avenue",
+          "prestartFeatures": {
+            "post": 8.0,
+            "distance": 1640.0,
+            "field": 12,
+            "auto": 1,
+            "starts5": 5,
+            "form_place_mean": 2,
+            "win5": 3,
+            "top3_5": 4,
+            "days_off": 13,
+            "gallop5": null,
+            "km_median": null,
+            "past_purse_log": 16.118
+          },
+          "modelScore": 0.16633453,
+          "rank": 1
+        },
+        {
+          "raceId": "2026-12-12_33_6",
+          "leg": 2,
+          "number": 6,
+          "name": "Mastroianni",
+          "prestartFeatures": {
+            "post": 6.0,
+            "distance": 1640.0,
+            "field": 12,
+            "auto": 1,
+            "starts5": 5,
+            "form_place_mean": 2.25,
+            "win5": 1,
+            "top3_5": 3,
+            "days_off": 14,
+            "gallop5": null,
+            "km_median": null,
+            "past_purse_log": 16.418
+          },
+          "modelScore": 0.12595643,
+          "rank": 2
+        },
+        {
+          "raceId": "2026-12-12_33_6",
+          "leg": 2,
+          "number": 2,
+          "name": "Vidar Burge",
+          "prestartFeatures": {
+            "post": 2.0,
+            "distance": 1640.0,
+            "field": 12,
+            "auto": 1,
+            "starts5": 5,
+            "form_place_mean": 2.8,
+            "win5": 2,
+            "top3_5": 3,
+            "days_off": 17,
+            "gallop5": null,
+            "km_median": null,
+            "past_purse_log": 15.895
+          },
+          "modelScore": 0.11759679,
+          "rank": 3
+        },
+        {
+          "raceId": "2026-12-12_33_6",
+          "leg": 2,
+          "number": 4,
+          "name": "Laststarinheaven",
+          "prestartFeatures": {
+            "post": 4.0,
+            "distance": 1640.0,
+            "field": 12,
+            "auto": 1,
+            "starts5": 5,
+            "form_place_mean": 1.8,
+            "win5": 2,
+            "top3_5": 5,
+            "days_off": 17,
+            "gallop5": null,
+            "km_median": null,
+            "past_purse_log": 15.068
+          },
+          "modelScore": 0.11152082,
+          "rank": 4
+        },
+        {
+          "raceId": "2026-12-12_33_6",
+          "leg": 2,
+          "number": 5,
+          "name": "Satisfiction",
+          "prestartFeatures": {
+            "post": 5.0,
+            "distance": 1640.0,
+            "field": 12,
+            "auto": 1,
+            "starts5": 5,
+            "form_place_mean": 2.8,
+            "win5": 1,
+            "top3_5": 3,
+            "days_off": 17,
+            "gallop5": null,
+            "km_median": null,
+            "past_purse_log": 15.895
+          },
+          "modelScore": 0.10934118,
+          "rank": 5
+        },
+        {
+          "raceId": "2026-12-12_33_6",
+          "leg": 2,
+          "number": 1,
+          "name": "Ove Schermer",
+          "prestartFeatures": {
+            "post": 1.0,
+            "distance": 1640.0,
+            "field": 12,
+            "auto": 1,
+            "starts5": 5,
+            "form_place_mean": 3.2,
+            "win5": 1,
+            "top3_5": 3,
+            "days_off": 13,
+            "gallop5": null,
+            "km_median": 73.35,
+            "past_purse_log": 15.068
+          },
+          "modelScore": 0.10722487,
+          "rank": 6
+        },
+        {
+          "raceId": "2026-12-12_33_6",
+          "leg": 2,
+          "number": 3,
+          "name": "Boba Fett",
+          "prestartFeatures": {
+            "post": 3.0,
+            "distance": 1640.0,
+            "field": 12,
+            "auto": 1,
+            "starts5": 5,
+            "form_place_mean": 3.8,
+            "win5": 2,
+            "top3_5": 2,
+            "days_off": 10,
+            "gallop5": 1.0,
+            "km_median": null,
+            "past_purse_log": 15.068
+          },
+          "modelScore": 0.05733624,
+          "rank": 7
+        },
+        {
+          "raceId": "2026-12-12_33_6",
+          "leg": 2,
+          "number": 11,
+          "name": "Urgent Beat",
+          "prestartFeatures": {
+            "post": 11.0,
+            "distance": 1640.0,
+            "field": 12,
+            "auto": 1,
+            "starts5": 5,
+            "form_place_mean": 1.75,
+            "win5": 2,
+            "top3_5": 4,
+            "days_off": 17,
+            "gallop5": null,
+            "km_median": null,
+            "past_purse_log": 15.068
+          },
+          "modelScore": 0.04765888,
+          "rank": 8
+        },
+        {
+          "raceId": "2026-12-12_33_6",
+          "leg": 2,
+          "number": 12,
+          "name": "Moni Debbi",
+          "prestartFeatures": {
+            "post": 12.0,
+            "distance": 1640.0,
+            "field": 12,
+            "auto": 1,
+            "starts5": 5,
+            "form_place_mean": 1.6,
+            "win5": 2,
+            "top3_5": 5,
+            "days_off": 13,
+            "gallop5": null,
+            "km_median": 74.6,
+            "past_purse_log": 14.994
+          },
+          "modelScore": 0.03979454,
+          "rank": 9
+        },
+        {
+          "raceId": "2026-12-12_33_6",
+          "leg": 2,
+          "number": 7,
+          "name": "Global Girlpower",
+          "prestartFeatures": {
+            "post": 7.0,
+            "distance": 1640.0,
+            "field": 12,
+            "auto": 1,
+            "starts5": 5,
+            "form_place_mean": 4.25,
+            "win5": 1,
+            "top3_5": 2,
+            "days_off": 10,
+            "gallop5": 1.0,
+            "km_median": 73.45,
+            "past_purse_log": 16.118
+          },
+          "modelScore": 0.03889833,
+          "rank": 10
+        },
+        {
+          "raceId": "2026-12-12_33_6",
+          "leg": 2,
+          "number": 10,
+          "name": "Maserati Salt",
+          "prestartFeatures": {
+            "post": 10.0,
+            "distance": 1640.0,
+            "field": 12,
+            "auto": 1,
+            "starts5": 5,
+            "form_place_mean": 3.2,
+            "win5": 0,
+            "top3_5": 4,
+            "days_off": 28,
+            "gallop5": null,
+            "km_median": null,
+            "past_purse_log": 14.994
+          },
+          "modelScore": 0.02811337,
+          "rank": 11
+        },
+        {
+          "raceId": "2026-12-12_33_6",
+          "leg": 2,
+          "number": 9,
+          "name": "Supercharged",
+          "prestartFeatures": {
+            "post": 9.0,
+            "distance": 1640.0,
+            "field": 12,
+            "auto": 1,
+            "starts5": 5,
+            "form_place_mean": 4,
+            "win5": 2,
+            "top3_5": 2,
+            "days_off": 25,
+            "gallop5": 1.0,
+            "km_median": null,
+            "past_purse_log": 15.068
+          },
+          "modelScore": 0.02681717,
+          "rank": 12
+        }
+      ],
+      "top3": [
+        {
+          "number": 8,
+          "name": "Villiam Avenue",
+          "rank": 1
+        },
+        {
+          "number": 6,
+          "name": "Mastroianni",
+          "rank": 2
+        },
+        {
+          "number": 2,
+          "name": "Vidar Burge",
+          "rank": 3
+        }
+      ]
+    },
+    {
+      "leg": 3,
+      "raceId": "2026-12-12_33_7",
+      "horses": [
+        {
+          "raceId": "2026-12-12_33_7",
+          "leg": 3,
+          "number": 9,
+          "name": "Brenne Olivia",
+          "prestartFeatures": {
+            "post": 5.0,
+            "distance": 2160.0,
+            "field": 15,
+            "auto": 0,
+            "starts5": 5,
+            "form_place_mean": 1,
+            "win5": 5,
+            "top3_5": 5,
+            "days_off": 14,
+            "gallop5": null,
+            "km_median": 88.5,
+            "past_purse_log": 15.52
+          },
+          "modelScore": 0.15824645,
+          "rank": 1
+        },
+        {
+          "raceId": "2026-12-12_33_7",
+          "leg": 3,
+          "number": 14,
+          "name": "Tekno Tana",
+          "prestartFeatures": {
+            "post": 1.0,
+            "distance": 2200.0,
+            "field": 15,
+            "auto": 0,
+            "starts5": 5,
+            "form_place_mean": 3,
+            "win5": 3,
+            "top3_5": 3,
+            "days_off": 13,
+            "gallop5": null,
+            "km_median": 84.5,
+            "past_purse_log": 15.425
+          },
+          "modelScore": 0.14209744,
+          "rank": 2
+        },
+        {
+          "raceId": "2026-12-12_33_7",
+          "leg": 3,
+          "number": 1,
+          "name": "Vejmo Märta",
+          "prestartFeatures": {
+            "post": 1.0,
+            "distance": 2140.0,
+            "field": 15,
+            "auto": 0,
+            "starts5": 5,
+            "form_place_mean": 1.5,
+            "win5": 3,
+            "top3_5": 4,
+            "days_off": 15,
+            "gallop5": 1.0,
+            "km_median": 87.7,
+            "past_purse_log": 15.068
+          },
+          "modelScore": 0.12667563,
+          "rank": 3
+        },
+        {
+          "raceId": "2026-12-12_33_7",
+          "leg": 3,
+          "number": 5,
+          "name": "Hög Decibel",
+          "prestartFeatures": {
+            "post": 1.0,
+            "distance": 2160.0,
+            "field": 15,
+            "auto": 0,
+            "starts5": 5,
+            "form_place_mean": 2.8,
+            "win5": 0,
+            "top3_5": 4,
+            "days_off": 13,
+            "gallop5": 1.0,
+            "km_median": 85.6,
+            "past_purse_log": 15.425
+          },
+          "modelScore": 0.06680962,
+          "rank": 4
+        },
+        {
+          "raceId": "2026-12-12_33_7",
+          "leg": 3,
+          "number": 10,
+          "name": "Tiras Perla",
+          "prestartFeatures": {
+            "post": 1.0,
+            "distance": 2180.0,
+            "field": 15,
+            "auto": 0,
+            "starts5": 5,
+            "form_place_mean": 2,
+            "win5": 1,
+            "top3_5": 2,
+            "days_off": 30,
+            "gallop5": null,
+            "km_median": null,
+            "past_purse_log": 15.425
+          },
+          "modelScore": 0.06277356,
+          "rank": 5
+        },
+        {
+          "raceId": "2026-12-12_33_7",
+          "leg": 3,
+          "number": 11,
+          "name": "Guli Stina",
+          "prestartFeatures": {
+            "post": 2.0,
+            "distance": 2180.0,
+            "field": 15,
+            "auto": 0,
+            "starts5": 5,
+            "form_place_mean": 2.75,
+            "win5": 2,
+            "top3_5": 2,
+            "days_off": 13,
+            "gallop5": null,
+            "km_median": 86.15,
+            "past_purse_log": 15.425
+          },
+          "modelScore": 0.05896881,
+          "rank": 6
+        },
+        {
+          "raceId": "2026-12-12_33_7",
+          "leg": 3,
+          "number": 15,
+          "name": "Ethel",
+          "prestartFeatures": {
+            "post": 2.0,
+            "distance": 2200.0,
+            "field": 15,
+            "auto": 0,
+            "starts5": 5,
+            "form_place_mean": 3.75,
+            "win5": 0,
+            "top3_5": 2,
+            "days_off": 13,
+            "gallop5": null,
+            "km_median": 85.5,
+            "past_purse_log": 15.425
+          },
+          "modelScore": 0.05155712,
+          "rank": 7
+        },
+        {
+          "raceId": "2026-12-12_33_7",
+          "leg": 3,
+          "number": 12,
+          "name": "Åse Fryd",
+          "prestartFeatures": {
+            "post": 3.0,
+            "distance": 2180.0,
+            "field": 15,
+            "auto": 0,
+            "starts5": 5,
+            "form_place_mean": 4.25,
+            "win5": 0,
+            "top3_5": 2,
+            "days_off": 7,
+            "gallop5": null,
+            "km_median": 85.7,
+            "past_purse_log": null
+          },
+          "modelScore": 0.04962797,
+          "rank": 8
+        },
+        {
+          "raceId": "2026-12-12_33_7",
+          "leg": 3,
+          "number": 2,
+          "name": "Fjellkos Borka",
+          "prestartFeatures": {
+            "post": 2.0,
+            "distance": 2140.0,
+            "field": 15,
+            "auto": 0,
+            "starts5": 5,
+            "form_place_mean": 3.25,
+            "win5": 0,
+            "top3_5": 3,
+            "days_off": 14,
+            "gallop5": null,
+            "km_median": 87.95,
+            "past_purse_log": 15.648
+          },
+          "modelScore": 0.04394652,
+          "rank": 9
+        },
+        {
+          "raceId": "2026-12-12_33_7",
+          "leg": 3,
+          "number": 8,
+          "name": "Sjö Kosa",
+          "prestartFeatures": {
+            "post": 4.0,
+            "distance": 2160.0,
+            "field": 15,
+            "auto": 0,
+            "starts5": 5,
+            "form_place_mean": 3.4,
+            "win5": 1,
+            "top3_5": 3,
+            "days_off": 33,
+            "gallop5": 1.0,
+            "km_median": 87.5,
+            "past_purse_log": 15.425
+          },
+          "modelScore": 0.04213734,
+          "rank": 10
+        },
+        {
+          "raceId": "2026-12-12_33_7",
+          "leg": 3,
+          "number": 3,
+          "name": "Lille Rose G.L.",
+          "prestartFeatures": {
+            "post": 3.0,
+            "distance": 2140.0,
+            "field": 15,
+            "auto": 0,
+            "starts5": 5,
+            "form_place_mean": 4.75,
+            "win5": 0,
+            "top3_5": 1,
+            "days_off": 26,
+            "gallop5": null,
+            "km_median": 85.5,
+            "past_purse_log": 15.425
+          },
+          "modelScore": 0.037417,
+          "rank": 11
+        },
+        {
+          "raceId": "2026-12-12_33_7",
+          "leg": 3,
+          "number": 7,
+          "name": "LanglandsBallerina",
+          "prestartFeatures": {
+            "post": 3.0,
+            "distance": 2160.0,
+            "field": 15,
+            "auto": 0,
+            "starts5": 5,
+            "form_place_mean": 3,
+            "win5": 1,
+            "top3_5": 1,
+            "days_off": 7,
+            "gallop5": 1.0,
+            "km_median": 86.3,
+            "past_purse_log": 15.202
+          },
+          "modelScore": 0.02992793,
+          "rank": 12
+        },
+        {
+          "raceId": "2026-12-12_33_7",
+          "leg": 3,
+          "number": 13,
+          "name": "Jonases Ninja",
+          "prestartFeatures": {
+            "post": 4.0,
+            "distance": 2180.0,
+            "field": 15,
+            "auto": 0,
+            "starts5": 5,
+            "form_place_mean": 4.25,
+            "win5": 0,
+            "top3_5": 2,
+            "days_off": 13,
+            "gallop5": null,
+            "km_median": 88.1,
+            "past_purse_log": 15.425
+          },
+          "modelScore": 0.02646756,
+          "rank": 13
+        },
+        {
+          "raceId": "2026-12-12_33_7",
+          "leg": 3,
+          "number": 6,
+          "name": "Pave Faksa T.M.",
+          "prestartFeatures": {
+            "post": 2.0,
+            "distance": 2160.0,
+            "field": 15,
+            "auto": 0,
+            "starts5": 5,
+            "form_place_mean": 5.4,
+            "win5": 0,
+            "top3_5": 0,
+            "days_off": 13,
+            "gallop5": null,
+            "km_median": 86.4,
+            "past_purse_log": 15.425
+          },
+          "modelScore": 0.02202141,
+          "rank": 14
+        },
+        {
+          "raceId": "2026-12-12_33_7",
+          "leg": 3,
+          "number": 4,
+          "name": "Mynta V.S.",
+          "prestartFeatures": {
+            "post": 4.0,
+            "distance": 2140.0,
+            "field": 15,
+            "auto": 0,
+            "starts5": 5,
+            "form_place_mean": 6.333,
+            "win5": 0,
+            "top3_5": 0,
+            "days_off": 26,
+            "gallop5": 1.0,
+            "km_median": 89.4,
+            "past_purse_log": 15.425
+          },
+          "modelScore": 0.01529247,
+          "rank": 15
+        }
+      ],
+      "top3": [
+        {
+          "number": 9,
+          "name": "Brenne Olivia",
+          "rank": 1
+        },
+        {
+          "number": 14,
+          "name": "Tekno Tana",
+          "rank": 2
+        },
+        {
+          "number": 1,
+          "name": "Vejmo Märta",
+          "rank": 3
+        }
+      ]
+    },
+    {
+      "leg": 4,
+      "raceId": "2026-12-12_33_8",
+      "horses": [
+        {
+          "raceId": "2026-12-12_33_8",
+          "leg": 4,
+          "number": 15,
+          "name": "Adora Liss",
+          "prestartFeatures": {
+            "post": 5.0,
+            "distance": 2160.0,
+            "field": 15,
+            "auto": 0,
+            "starts5": 5,
+            "form_place_mean": 3.6,
+            "win5": 1,
+            "top3_5": 3,
+            "days_off": 35,
+            "gallop5": null,
+            "km_median": 72.7,
+            "past_purse_log": 16.341
+          },
+          "modelScore": 0.14700591,
+          "rank": 1
+        },
+        {
+          "raceId": "2026-12-12_33_8",
+          "leg": 4,
+          "number": 14,
+          "name": "Sparkling Power",
+          "prestartFeatures": {
+            "post": 4.0,
+            "distance": 2160.0,
+            "field": 15,
+            "auto": 0,
+            "starts5": 5,
+            "form_place_mean": 4,
+            "win5": 0,
+            "top3_5": 2,
+            "days_off": 21,
+            "gallop5": null,
+            "km_median": 73.0,
+            "past_purse_log": 16.341
+          },
+          "modelScore": 0.09466445,
+          "rank": 2
+        },
+        {
+          "raceId": "2026-12-12_33_8",
+          "leg": 4,
+          "number": 3,
+          "name": "Långstrumpan",
+          "prestartFeatures": {
+            "post": 3.0,
+            "distance": 2140.0,
+            "field": 15,
+            "auto": 0,
+            "starts5": 5,
+            "form_place_mean": 2.667,
+            "win5": 2,
+            "top3_5": 2,
+            "days_off": 29,
+            "gallop5": 1.0,
+            "km_median": 76.4,
+            "past_purse_log": 15.068
+          },
+          "modelScore": 0.08916592,
+          "rank": 3
+        },
+        {
+          "raceId": "2026-12-12_33_8",
+          "leg": 4,
+          "number": 13,
+          "name": "O.P.'s Katrin",
+          "prestartFeatures": {
+            "post": 3.0,
+            "distance": 2160.0,
+            "field": 15,
+            "auto": 0,
+            "starts5": 5,
+            "form_place_mean": 3,
+            "win5": 0,
+            "top3_5": 4,
+            "days_off": 17,
+            "gallop5": null,
+            "km_median": 74.45,
+            "past_purse_log": 15.202
+          },
+          "modelScore": 0.07032515,
+          "rank": 4
+        },
+        {
+          "raceId": "2026-12-12_33_8",
+          "leg": 4,
+          "number": 10,
+          "name": "Tracy Tribut",
+          "prestartFeatures": {
+            "post": 10.0,
+            "distance": 2140.0,
+            "field": 15,
+            "auto": 0,
+            "starts5": 5,
+            "form_place_mean": 1.5,
+            "win5": 2,
+            "top3_5": 4,
+            "days_off": 25,
+            "gallop5": null,
+            "km_median": 75.8,
+            "past_purse_log": 14.509
+          },
+          "modelScore": 0.06582038,
+          "rank": 5
+        },
+        {
+          "raceId": "2026-12-12_33_8",
+          "leg": 4,
+          "number": 11,
+          "name": "Ziva Bris",
+          "prestartFeatures": {
+            "post": 1.0,
+            "distance": 2160.0,
+            "field": 15,
+            "auto": 0,
+            "starts5": 5,
+            "form_place_mean": 4.667,
+            "win5": 1,
+            "top3_5": 1,
+            "days_off": 28,
+            "gallop5": null,
+            "km_median": 73.7,
+            "past_purse_log": 16.341
+          },
+          "modelScore": 0.0621684,
+          "rank": 6
+        },
+        {
+          "raceId": "2026-12-12_33_8",
+          "leg": 4,
+          "number": 1,
+          "name": "Teaberry",
+          "prestartFeatures": {
+            "post": 1.0,
+            "distance": 2140.0,
+            "field": 15,
+            "auto": 0,
+            "starts5": 5,
+            "form_place_mean": 4,
+            "win5": 1,
+            "top3_5": 1,
+            "days_off": 15,
+            "gallop5": null,
+            "km_median": 75.3,
+            "past_purse_log": 15.607
+          },
+          "modelScore": 0.05475083,
+          "rank": 7
+        },
+        {
+          "raceId": "2026-12-12_33_8",
+          "leg": 4,
+          "number": 12,
+          "name": "Virtual Reality",
+          "prestartFeatures": {
+            "post": 2.0,
+            "distance": 2160.0,
+            "field": 15,
+            "auto": 0,
+            "starts5": 5,
+            "form_place_mean": 4.25,
+            "win5": 0,
+            "top3_5": 2,
+            "days_off": 24,
+            "gallop5": null,
+            "km_median": 74.6,
+            "past_purse_log": 16.341
+          },
+          "modelScore": 0.05308885,
+          "rank": 8
+        },
+        {
+          "raceId": "2026-12-12_33_8",
+          "leg": 4,
+          "number": 4,
+          "name": "Maniac Mom Sisu",
+          "prestartFeatures": {
+            "post": 4.0,
+            "distance": 2140.0,
+            "field": 15,
+            "auto": 0,
+            "starts5": 5,
+            "form_place_mean": 4.6,
+            "win5": 0,
+            "top3_5": 2,
+            "days_off": 21,
+            "gallop5": null,
+            "km_median": 74.1,
+            "past_purse_log": 15.607
+          },
+          "modelScore": 0.05019192,
+          "rank": 9
+        },
+        {
+          "raceId": "2026-12-12_33_8",
+          "leg": 4,
+          "number": 7,
+          "name": "Go Girl Trot",
+          "prestartFeatures": {
+            "post": 7.0,
+            "distance": 2140.0,
+            "field": 15,
+            "auto": 0,
+            "starts5": 5,
+            "form_place_mean": 3.5,
+            "win5": 1,
+            "top3_5": 2,
+            "days_off": 27,
+            "gallop5": null,
+            "km_median": 75.8,
+            "past_purse_log": 15.202
+          },
+          "modelScore": 0.04366829,
+          "rank": 10
+        },
+        {
+          "raceId": "2026-12-12_33_8",
+          "leg": 4,
+          "number": 8,
+          "name": "Vamos",
+          "prestartFeatures": {
+            "post": 8.0,
+            "distance": 2140.0,
+            "field": 15,
+            "auto": 0,
+            "starts5": 5,
+            "form_place_mean": 3.2,
+            "win5": 0,
+            "top3_5": 3,
+            "days_off": 13,
+            "gallop5": null,
+            "km_median": 75.35,
+            "past_purse_log": 15.068
+          },
+          "modelScore": 0.03769769,
+          "rank": 11
+        },
+        {
+          "raceId": "2026-12-12_33_8",
+          "leg": 4,
+          "number": 6,
+          "name": "Endearing",
+          "prestartFeatures": {
+            "post": 6.0,
+            "distance": 2140.0,
+            "field": 15,
+            "auto": 0,
+            "starts5": 5,
+            "form_place_mean": 3.6,
+            "win5": 0,
+            "top3_5": 2,
+            "days_off": 13,
+            "gallop5": null,
+            "km_median": 75.0,
+            "past_purse_log": 15.202
+          },
+          "modelScore": 0.0355537,
+          "rank": 12
+        },
+        {
+          "raceId": "2026-12-12_33_8",
+          "leg": 4,
+          "number": 5,
+          "name": "First Cookie Dream",
+          "prestartFeatures": {
+            "post": 5.0,
+            "distance": 2140.0,
+            "field": 15,
+            "auto": 0,
+            "starts5": 5,
+            "form_place_mean": 4,
+            "win5": 0,
+            "top3_5": 2,
+            "days_off": 14,
+            "gallop5": null,
+            "km_median": 75.8,
+            "past_purse_log": 15.202
+          },
+          "modelScore": 0.03124526,
+          "rank": 13
+        },
+        {
+          "raceId": "2026-12-12_33_8",
+          "leg": 4,
+          "number": 2,
+          "name": "Lindendale's Iris",
+          "prestartFeatures": {
+            "post": 2.0,
+            "distance": 2140.0,
+            "field": 15,
+            "auto": 0,
+            "starts5": 5,
+            "form_place_mean": 3.5,
+            "win5": 1,
+            "top3_5": 1,
+            "days_off": 13,
+            "gallop5": null,
+            "km_median": 75.45,
+            "past_purse_log": 15.068
+          },
+          "modelScore": 0.0304042,
+          "rank": 14
+        },
+        {
+          "raceId": "2026-12-12_33_8",
+          "leg": 4,
+          "number": 9,
+          "name": "Stylish Jog",
+          "prestartFeatures": {
+            "post": 9.0,
+            "distance": 2140.0,
+            "field": 15,
+            "auto": 0,
+            "starts5": 5,
+            "form_place_mean": 5.2,
+            "win5": 1,
+            "top3_5": 1,
+            "days_off": 15,
+            "gallop5": null,
+            "km_median": 75.2,
+            "past_purse_log": 15.607
+          },
+          "modelScore": 0.02831568,
+          "rank": 15
+        }
+      ],
+      "top3": [
+        {
+          "number": 15,
+          "name": "Adora Liss",
+          "rank": 1
+        },
+        {
+          "number": 14,
+          "name": "Sparkling Power",
+          "rank": 2
+        },
+        {
+          "number": 3,
+          "name": "Långstrumpan",
+          "rank": 3
+        }
+      ]
+    },
+    {
+      "leg": 5,
+      "raceId": "2026-12-12_33_9",
+      "horses": [
+        {
+          "raceId": "2026-12-12_33_9",
+          "leg": 5,
+          "number": 4,
+          "name": "Tangelo Lane",
+          "prestartFeatures": {
+            "post": 4.0,
+            "distance": 2140.0,
+            "field": 12,
+            "auto": 1,
+            "starts5": 5,
+            "form_place_mean": 1.5,
+            "win5": 3,
+            "top3_5": 4,
+            "days_off": 14,
+            "gallop5": null,
+            "km_median": 75.4,
+            "past_purse_log": 15.425
+          },
+          "modelScore": 0.28126624,
+          "rank": 1
+        },
+        {
+          "raceId": "2026-12-12_33_9",
+          "leg": 5,
+          "number": 8,
+          "name": "Philip La Roque",
+          "prestartFeatures": {
+            "post": 8.0,
+            "distance": 2140.0,
+            "field": 12,
+            "auto": 1,
+            "starts5": 5,
+            "form_place_mean": 2,
+            "win5": 3,
+            "top3_5": 4,
+            "days_off": 20,
+            "gallop5": null,
+            "km_median": 75.2,
+            "past_purse_log": 15.202
+          },
+          "modelScore": 0.16053905,
+          "rank": 2
+        },
+        {
+          "raceId": "2026-12-12_33_9",
+          "leg": 5,
+          "number": 6,
+          "name": "Bransbys Saga",
+          "prestartFeatures": {
+            "post": 6.0,
+            "distance": 2140.0,
+            "field": 12,
+            "auto": 1,
+            "starts5": 5,
+            "form_place_mean": 3,
+            "win5": 1,
+            "top3_5": 2,
+            "days_off": 27,
+            "gallop5": null,
+            "km_median": 75.2,
+            "past_purse_log": 15.202
+          },
+          "modelScore": 0.10401266,
+          "rank": 3
+        },
+        {
+          "raceId": "2026-12-12_33_9",
+          "leg": 5,
+          "number": 1,
+          "name": "Nico Silver",
+          "prestartFeatures": {
+            "post": 1.0,
+            "distance": 2140.0,
+            "field": 12,
+            "auto": 1,
+            "starts5": 5,
+            "form_place_mean": 1.75,
+            "win5": 2,
+            "top3_5": 4,
+            "days_off": 17,
+            "gallop5": null,
+            "km_median": 77.55,
+            "past_purse_log": 15.202
+          },
+          "modelScore": 0.09747185,
+          "rank": 4
+        },
+        {
+          "raceId": "2026-12-12_33_9",
+          "leg": 5,
+          "number": 3,
+          "name": "True Eagle",
+          "prestartFeatures": {
+            "post": 3.0,
+            "distance": 2140.0,
+            "field": 12,
+            "auto": 1,
+            "starts5": 5,
+            "form_place_mean": 1,
+            "win5": 2,
+            "top3_5": 2,
+            "days_off": 9,
+            "gallop5": 1.0,
+            "km_median": 76.9,
+            "past_purse_log": 15.068
+          },
+          "modelScore": 0.0628224,
+          "rank": 5
+        },
+        {
+          "raceId": "2026-12-12_33_9",
+          "leg": 5,
+          "number": 7,
+          "name": "Clover Club",
+          "prestartFeatures": {
+            "post": 7.0,
+            "distance": 2140.0,
+            "field": 12,
+            "auto": 1,
+            "starts5": 5,
+            "form_place_mean": 1.6,
+            "win5": 2,
+            "top3_5": 5,
+            "days_off": 10,
+            "gallop5": 1.0,
+            "km_median": 76.55,
+            "past_purse_log": 15.068
+          },
+          "modelScore": 0.05574631,
+          "rank": 6
+        },
+        {
+          "raceId": "2026-12-12_33_9",
+          "leg": 5,
+          "number": 5,
+          "name": "Tiamo Dejavu",
+          "prestartFeatures": {
+            "post": 5.0,
+            "distance": 2140.0,
+            "field": 12,
+            "auto": 1,
+            "starts5": 5,
+            "form_place_mean": 4.4,
+            "win5": 0,
+            "top3_5": 2,
+            "days_off": 11,
+            "gallop5": null,
+            "km_median": 75.85,
+            "past_purse_log": 15.425
+          },
+          "modelScore": 0.04900963,
+          "rank": 7
+        },
+        {
+          "raceId": "2026-12-12_33_9",
+          "leg": 5,
+          "number": 10,
+          "name": "Staro Timo",
+          "prestartFeatures": {
+            "post": 10.0,
+            "distance": 2140.0,
+            "field": 12,
+            "auto": 1,
+            "starts5": 5,
+            "form_place_mean": 1.333,
+            "win5": 2,
+            "top3_5": 3,
+            "days_off": 23,
+            "gallop5": 1.0,
+            "km_median": 76.6,
+            "past_purse_log": 15.068
+          },
+          "modelScore": 0.03532006,
+          "rank": 8
+        },
+        {
+          "raceId": "2026-12-12_33_9",
+          "leg": 5,
+          "number": 9,
+          "name": "Maxim af Djupmyra",
+          "prestartFeatures": {
+            "post": 9.0,
+            "distance": 2140.0,
+            "field": 12,
+            "auto": 1,
+            "starts5": 5,
+            "form_place_mean": 3.6,
+            "win5": 2,
+            "top3_5": 2,
+            "days_off": 12,
+            "gallop5": null,
+            "km_median": 76.75,
+            "past_purse_log": 15.202
+          },
+          "modelScore": 0.0322697,
+          "rank": 9
+        },
+        {
+          "raceId": "2026-12-12_33_9",
+          "leg": 5,
+          "number": 2,
+          "name": "Shivers",
+          "prestartFeatures": {
+            "post": 2.0,
+            "distance": 2140.0,
+            "field": 12,
+            "auto": 1,
+            "starts5": 5,
+            "form_place_mean": 3.75,
+            "win5": 1,
+            "top3_5": 2,
+            "days_off": 23,
+            "gallop5": null,
+            "km_median": 76.6,
+            "past_purse_log": 15.068
+          },
+          "modelScore": 0.02908791,
+          "rank": 10
+        },
+        {
+          "raceId": "2026-12-12_33_9",
+          "leg": 5,
+          "number": 11,
+          "name": "Plenty Coups",
+          "prestartFeatures": {
+            "post": 11.0,
+            "distance": 2140.0,
+            "field": 12,
+            "auto": 1,
+            "starts5": 5,
+            "form_place_mean": 3.2,
+            "win5": 1,
+            "top3_5": 2,
+            "days_off": 9,
+            "gallop5": 1.0,
+            "km_median": 76.7,
+            "past_purse_log": 15.202
+          },
+          "modelScore": 0.02655946,
+          "rank": 11
+        },
+        {
+          "raceId": "2026-12-12_33_9",
+          "leg": 5,
+          "number": 12,
+          "name": "I'm a Bad Boy",
+          "prestartFeatures": {
+            "post": 12.0,
+            "distance": 2140.0,
+            "field": 12,
+            "auto": 1,
+            "starts5": 5,
+            "form_place_mean": 2,
+            "win5": 2,
+            "top3_5": 3,
+            "days_off": 10,
+            "gallop5": null,
+            "km_median": 77.2,
+            "past_purse_log": 15.068
+          },
+          "modelScore": 0.02281947,
+          "rank": 12
+        }
+      ],
+      "top3": [
+        {
+          "number": 4,
+          "name": "Tangelo Lane",
+          "rank": 1
+        },
+        {
+          "number": 8,
+          "name": "Philip La Roque",
+          "rank": 2
+        },
+        {
+          "number": 6,
+          "name": "Bransbys Saga",
+          "rank": 3
+        }
+      ]
+    },
+    {
+      "leg": 6,
+      "raceId": "2026-12-12_33_10",
+      "horses": [
+        {
+          "raceId": "2026-12-12_33_10",
+          "leg": 6,
+          "number": 2,
+          "name": "Lots of Fun Sisu",
+          "prestartFeatures": {
+            "post": 2.0,
+            "distance": 2140.0,
+            "field": 12,
+            "auto": 1,
+            "starts5": 5,
+            "form_place_mean": 1.2,
+            "win5": 4,
+            "top3_5": 5,
+            "days_off": 15,
+            "gallop5": null,
+            "km_median": 74.2,
+            "past_purse_log": 15.068
+          },
+          "modelScore": 0.20250262,
+          "rank": 1
+        },
+        {
+          "raceId": "2026-12-12_33_10",
+          "leg": 6,
+          "number": 5,
+          "name": "Mago Launcher",
+          "prestartFeatures": {
+            "post": 5.0,
+            "distance": 2140.0,
+            "field": 12,
+            "auto": 1,
+            "starts5": 5,
+            "form_place_mean": 3.5,
+            "win5": 0,
+            "top3_5": 3,
+            "days_off": 15,
+            "gallop5": null,
+            "km_median": 72.8,
+            "past_purse_log": 16.04
+          },
+          "modelScore": 0.16600318,
+          "rank": 2
+        },
+        {
+          "raceId": "2026-12-12_33_10",
+          "leg": 6,
+          "number": 10,
+          "name": "GooGoo Fairytale",
+          "prestartFeatures": {
+            "post": 10.0,
+            "distance": 2140.0,
+            "field": 12,
+            "auto": 1,
+            "starts5": 5,
+            "form_place_mean": 2,
+            "win5": 1,
+            "top3_5": 3,
+            "days_off": 13,
+            "gallop5": null,
+            "km_median": 72.55,
+            "past_purse_log": 16.341
+          },
+          "modelScore": 0.11992628,
+          "rank": 3
+        },
+        {
+          "raceId": "2026-12-12_33_10",
+          "leg": 6,
+          "number": 1,
+          "name": "Evergreen Bar",
+          "prestartFeatures": {
+            "post": 1.0,
+            "distance": 2140.0,
+            "field": 12,
+            "auto": 1,
+            "starts5": 5,
+            "form_place_mean": 2.5,
+            "win5": 2,
+            "top3_5": 3,
+            "days_off": 10,
+            "gallop5": null,
+            "km_median": 74.95,
+            "past_purse_log": 15.374
+          },
+          "modelScore": 0.10865479,
+          "rank": 4
+        },
+        {
+          "raceId": "2026-12-12_33_10",
+          "leg": 6,
+          "number": 6,
+          "name": "Sighni Burge",
+          "prestartFeatures": {
+            "post": 6.0,
+            "distance": 2140.0,
+            "field": 12,
+            "auto": 1,
+            "starts5": 5,
+            "form_place_mean": 3.6,
+            "win5": 1,
+            "top3_5": 3,
+            "days_off": 17,
+            "gallop5": null,
+            "km_median": 73.6,
+            "past_purse_log": 15.895
+          },
+          "modelScore": 0.08616404,
+          "rank": 5
+        },
+        {
+          "raceId": "2026-12-12_33_10",
+          "leg": 6,
+          "number": 7,
+          "name": "Pure Atlas",
+          "prestartFeatures": {
+            "post": 7.0,
+            "distance": 2140.0,
+            "field": 12,
+            "auto": 1,
+            "starts5": 5,
+            "form_place_mean": 3.333,
+            "win5": 2,
+            "top3_5": 2,
+            "days_off": 14,
+            "gallop5": null,
+            "km_median": 73.6,
+            "past_purse_log": 15.202
+          },
+          "modelScore": 0.05628375,
+          "rank": 6
+        },
+        {
+          "raceId": "2026-12-12_33_10",
+          "leg": 6,
+          "number": 4,
+          "name": "Evita Jacase",
+          "prestartFeatures": {
+            "post": 4.0,
+            "distance": 2140.0,
+            "field": 12,
+            "auto": 1,
+            "starts5": 5,
+            "form_place_mean": 2.5,
+            "win5": 1,
+            "top3_5": 3,
+            "days_off": 7,
+            "gallop5": null,
+            "km_median": 74.4,
+            "past_purse_log": 15.068
+          },
+          "modelScore": 0.0458902,
+          "rank": 7
+        },
+        {
+          "raceId": "2026-12-12_33_10",
+          "leg": 6,
+          "number": 9,
+          "name": "Bank Angel",
+          "prestartFeatures": {
+            "post": 9.0,
+            "distance": 2140.0,
+            "field": 12,
+            "auto": 1,
+            "starts5": 5,
+            "form_place_mean": 3,
+            "win5": 1,
+            "top3_5": 2,
+            "days_off": 27,
+            "gallop5": null,
+            "km_median": 73.5,
+            "past_purse_log": 15.202
+          },
+          "modelScore": 0.04172799,
+          "rank": 8
+        },
+        {
+          "raceId": "2026-12-12_33_10",
+          "leg": 6,
+          "number": 11,
+          "name": "Bettle Hanover",
+          "prestartFeatures": {
+            "post": 11.0,
+            "distance": 2140.0,
+            "field": 12,
+            "auto": 1,
+            "starts5": 5,
+            "form_place_mean": 1.75,
+            "win5": 1,
+            "top3_5": 4,
+            "days_off": 10,
+            "gallop5": null,
+            "km_median": 74.3,
+            "past_purse_log": 15.202
+          },
+          "modelScore": 0.03871154,
+          "rank": 9
+        },
+        {
+          "raceId": "2026-12-12_33_10",
+          "leg": 6,
+          "number": 12,
+          "name": "S.G.Mistral",
+          "prestartFeatures": {
+            "post": 12.0,
+            "distance": 2140.0,
+            "field": 12,
+            "auto": 1,
+            "starts5": 5,
+            "form_place_mean": 2,
+            "win5": 2,
+            "top3_5": 5,
+            "days_off": 24,
+            "gallop5": null,
+            "km_median": 74.2,
+            "past_purse_log": 14.994
+          },
+          "modelScore": 0.03699795,
+          "rank": 10
+        },
+        {
+          "raceId": "2026-12-12_33_10",
+          "leg": 6,
+          "number": 8,
+          "name": "Västerbo Tramp",
+          "prestartFeatures": {
+            "post": 8.0,
+            "distance": 2140.0,
+            "field": 12,
+            "auto": 1,
+            "starts5": 5,
+            "form_place_mean": 3,
+            "win5": 1,
+            "top3_5": 3,
+            "days_off": 19,
+            "gallop5": null,
+            "km_median": 73.85,
+            "past_purse_log": 15.202
+          },
+          "modelScore": 0.03192629,
+          "rank": 11
+        },
+        {
+          "raceId": "2026-12-12_33_10",
+          "leg": 6,
+          "number": 3,
+          "name": "Staro Roseway",
+          "prestartFeatures": {
+            "post": 3.0,
+            "distance": 2140.0,
+            "field": 12,
+            "auto": 1,
+            "starts5": 5,
+            "form_place_mean": 5.25,
+            "win5": 0,
+            "top3_5": 1,
+            "days_off": 35,
+            "gallop5": null,
+            "km_median": 74.6,
+            "past_purse_log": 15.607
+          },
+          "modelScore": 0.0266469,
+          "rank": 12
+        }
+      ],
+      "top3": [
+        {
+          "number": 2,
+          "name": "Lots of Fun Sisu",
+          "rank": 1
+        },
+        {
+          "number": 5,
+          "name": "Mago Launcher",
+          "rank": 2
+        },
+        {
+          "number": 10,
+          "name": "GooGoo Fairytale",
+          "rank": 3
+        }
+      ]
+    },
+    {
+      "leg": 7,
+      "raceId": "2026-12-12_33_11",
+      "horses": [
+        {
+          "raceId": "2026-12-12_33_11",
+          "leg": 7,
+          "number": 15,
+          "name": "Epsom As",
+          "prestartFeatures": {
+            "post": 1.0,
+            "distance": 2700.0,
+            "field": 15,
+            "auto": 0,
+            "starts5": 5,
+            "form_place_mean": 2.4,
+            "win5": 2,
+            "top3_5": 4,
+            "days_off": 10,
+            "gallop5": null,
+            "km_median": null,
+            "past_purse_log": 15.648
+          },
+          "modelScore": 0.17011228,
+          "rank": 1
+        },
+        {
+          "raceId": "2026-12-12_33_11",
+          "leg": 7,
+          "number": 1,
+          "name": "One Big Bang",
+          "prestartFeatures": {
+            "post": 1.0,
+            "distance": 2640.0,
+            "field": 15,
+            "auto": 0,
+            "starts5": 5,
+            "form_place_mean": 2.333,
+            "win5": 1,
+            "top3_5": 3,
+            "days_off": 12,
+            "gallop5": 1.0,
+            "km_median": null,
+            "past_purse_log": 14.914
+          },
+          "modelScore": 0.08250313,
+          "rank": 2
+        },
+        {
+          "raceId": "2026-12-12_33_11",
+          "leg": 7,
+          "number": 7,
+          "name": "The Little Plug",
+          "prestartFeatures": {
+            "post": 2.0,
+            "distance": 2660.0,
+            "field": 15,
+            "auto": 0,
+            "starts5": 5,
+            "form_place_mean": 1,
+            "win5": 2,
+            "top3_5": 2,
+            "days_off": 19,
+            "gallop5": 1.0,
+            "km_median": null,
+            "past_purse_log": 15.068
+          },
+          "modelScore": 0.07224728,
+          "rank": 3
+        },
+        {
+          "raceId": "2026-12-12_33_11",
+          "leg": 7,
+          "number": 5,
+          "name": "B.G.Hafsa",
+          "prestartFeatures": {
+            "post": 5.0,
+            "distance": 2640.0,
+            "field": 15,
+            "auto": 0,
+            "starts5": 5,
+            "form_place_mean": 4.75,
+            "win5": 0,
+            "top3_5": 2,
+            "days_off": 13,
+            "gallop5": 1.0,
+            "km_median": null,
+            "past_purse_log": 14.221
+          },
+          "modelScore": 0.06636416,
+          "rank": 4
+        },
+        {
+          "raceId": "2026-12-12_33_11",
+          "leg": 7,
+          "number": 6,
+          "name": "In Your Time",
+          "prestartFeatures": {
+            "post": 1.0,
+            "distance": 2660.0,
+            "field": 15,
+            "auto": 0,
+            "starts5": 5,
+            "form_place_mean": 3,
+            "win5": 0,
+            "top3_5": 3,
+            "days_off": 9,
+            "gallop5": null,
+            "km_median": 74.95,
+            "past_purse_log": 15.202
+          },
+          "modelScore": 0.06044987,
+          "rank": 5
+        },
+        {
+          "raceId": "2026-12-12_33_11",
+          "leg": 7,
+          "number": 2,
+          "name": "Grand Eagle",
+          "prestartFeatures": {
+            "post": 2.0,
+            "distance": 2640.0,
+            "field": 15,
+            "auto": 0,
+            "starts5": 5,
+            "form_place_mean": 3.4,
+            "win5": 1,
+            "top3_5": 3,
+            "days_off": 17,
+            "gallop5": null,
+            "km_median": null,
+            "past_purse_log": 15.068
+          },
+          "modelScore": 0.05837192,
+          "rank": 6
+        },
+        {
+          "raceId": "2026-12-12_33_11",
+          "leg": 7,
+          "number": 13,
+          "name": "Hercules Godiva",
+          "prestartFeatures": {
+            "post": 8.0,
+            "distance": 2660.0,
+            "field": 15,
+            "auto": 0,
+            "starts5": 5,
+            "form_place_mean": 3.667,
+            "win5": 1,
+            "top3_5": 1,
+            "days_off": 10,
+            "gallop5": null,
+            "km_median": 75.05,
+            "past_purse_log": 15.425
+          },
+          "modelScore": 0.05054433,
+          "rank": 7
+        },
+        {
+          "raceId": "2026-12-12_33_11",
+          "leg": 7,
+          "number": 12,
+          "name": "Rock Solid",
+          "prestartFeatures": {
+            "post": 7.0,
+            "distance": 2660.0,
+            "field": 15,
+            "auto": 0,
+            "starts5": 5,
+            "form_place_mean": 3.8,
+            "win5": 0,
+            "top3_5": 3,
+            "days_off": 22,
+            "gallop5": null,
+            "km_median": null,
+            "past_purse_log": 15.202
+          },
+          "modelScore": 0.04338007,
+          "rank": 8
+        },
+        {
+          "raceId": "2026-12-12_33_11",
+          "leg": 7,
+          "number": 14,
+          "name": "Viking Lane",
+          "prestartFeatures": {
+            "post": 1.0,
+            "distance": 2680.0,
+            "field": 15,
+            "auto": 0,
+            "starts5": 5,
+            "form_place_mean": 2.75,
+            "win5": 0,
+            "top3_5": 4,
+            "days_off": 13,
+            "gallop5": null,
+            "km_median": null,
+            "past_purse_log": 15.068
+          },
+          "modelScore": 0.04294773,
+          "rank": 9
+        },
+        {
+          "raceId": "2026-12-12_33_11",
+          "leg": 7,
+          "number": 4,
+          "name": "Lion Sisu",
+          "prestartFeatures": {
+            "post": 4.0,
+            "distance": 2640.0,
+            "field": 15,
+            "auto": 0,
+            "starts5": 5,
+            "form_place_mean": 3.5,
+            "win5": 0,
+            "top3_5": 1,
+            "days_off": 10,
+            "gallop5": 1.0,
+            "km_median": null,
+            "past_purse_log": 15.068
+          },
+          "modelScore": 0.03882594,
+          "rank": 10
+        },
+        {
+          "raceId": "2026-12-12_33_11",
+          "leg": 7,
+          "number": 10,
+          "name": "Global Education",
+          "prestartFeatures": {
+            "post": 5.0,
+            "distance": 2660.0,
+            "field": 15,
+            "auto": 0,
+            "starts5": 5,
+            "form_place_mean": 3.667,
+            "win5": 0,
+            "top3_5": 1,
+            "days_off": 11,
+            "gallop5": null,
+            "km_median": null,
+            "past_purse_log": 15.202
+          },
+          "modelScore": 0.03852326,
+          "rank": 11
+        },
+        {
+          "raceId": "2026-12-12_33_11",
+          "leg": 7,
+          "number": 11,
+          "name": "Perfect Harmony",
+          "prestartFeatures": {
+            "post": 6.0,
+            "distance": 2660.0,
+            "field": 15,
+            "auto": 0,
+            "starts5": 5,
+            "form_place_mean": 5.4,
+            "win5": 0,
+            "top3_5": 0,
+            "days_off": 13,
+            "gallop5": null,
+            "km_median": null,
+            "past_purse_log": 15.202
+          },
+          "modelScore": 0.03474811,
+          "rank": 12
+        },
+        {
+          "raceId": "2026-12-12_33_11",
+          "leg": 7,
+          "number": 8,
+          "name": "Kocu Boko",
+          "prestartFeatures": {
+            "post": 3.0,
+            "distance": 2660.0,
+            "field": 15,
+            "auto": 0,
+            "starts5": 5,
+            "form_place_mean": 5.667,
+            "win5": 0,
+            "top3_5": 0,
+            "days_off": 10,
+            "gallop5": null,
+            "km_median": null,
+            "past_purse_log": 15.202
+          },
+          "modelScore": 0.03051973,
+          "rank": 13
+        },
+        {
+          "raceId": "2026-12-12_33_11",
+          "leg": 7,
+          "number": 9,
+          "name": "Readly Winner",
+          "prestartFeatures": {
+            "post": 4.0,
+            "distance": 2660.0,
+            "field": 15,
+            "auto": 0,
+            "starts5": 5,
+            "form_place_mean": 3.5,
+            "win5": 1,
+            "top3_5": 2,
+            "days_off": 29,
+            "gallop5": null,
+            "km_median": null,
+            "past_purse_log": 15.068
+          },
+          "modelScore": 0.03030242,
+          "rank": 14
+        },
+        {
+          "raceId": "2026-12-12_33_11",
+          "leg": 7,
+          "number": 3,
+          "name": "Moss Wood",
+          "prestartFeatures": {
+            "post": 3.0,
+            "distance": 2640.0,
+            "field": 15,
+            "auto": 0,
+            "starts5": 5,
+            "form_place_mean": 6.667,
+            "win5": 0,
+            "top3_5": 0,
+            "days_off": 8,
+            "gallop5": null,
+            "km_median": 77.5,
+            "past_purse_log": 15.202
+          },
+          "modelScore": 0.02779931,
+          "rank": 15
+        }
+      ],
+      "top3": [
+        {
+          "number": 15,
+          "name": "Epsom As",
+          "rank": 1
+        },
+        {
+          "number": 1,
+          "name": "One Big Bang",
+          "rank": 2
+        },
+        {
+          "number": 7,
+          "name": "The Little Plug",
+          "rank": 3
+        }
+      ]
+    }
+  ]
+}
