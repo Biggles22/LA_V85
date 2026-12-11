@@ -3,8 +3,8 @@
   "kind": "CATBOOST_PRESTART_RANKING",
   "roundId": "2026-12-12-ostersund",
   "gameId": "V75_2026-12-12_33_5",
-  "snapshotId": "0a7fba3f30208d6044cbd505216cb8c5645078d4648068629b6c3be19940d2f5",
-  "generatedAt": "2026-12-10T19:03:37.602053+00:00",
+  "snapshotId": "fb244e936b135311847a055475f5c22fccb8483f9b32229730c64e0a76aa4e4e",
+  "generatedAt": "2026-12-11T19:04:36.936487+00:00",
   "model": "CatBoostClassifier",
   "parameters": {
     "iterations": 220,
@@ -5719,37 +5719,37 @@
     {
       "raceId": "2026-12-12_33_5",
       "sourceUrl": "https://www.atg.se/services/racinginfo/v1/api/races/2026-12-12_33_5/extended",
-      "sha256": "2a2a88a97e530a8a6eaba227fb73037358ffbcc3df336bb83d95bb3768ba10dd"
+      "sha256": "50ca10e28dd6cabef1954d8069c1068c07789795b0c4744cd962f964f85506f0"
     },
     {
       "raceId": "2026-12-12_33_6",
       "sourceUrl": "https://www.atg.se/services/racinginfo/v1/api/races/2026-12-12_33_6/extended",
-      "sha256": "1cd5e45f3047a836e2418012604341f19f9d83a95ce11ae9351b414fc11d9981"
+      "sha256": "f9690db0267244e63f69fb514e39018a743e9ffaa706178e82b2475d54051c86"
     },
     {
       "raceId": "2026-12-12_33_7",
       "sourceUrl": "https://www.atg.se/services/racinginfo/v1/api/races/2026-12-12_33_7/extended",
-      "sha256": "d11e9463a66ad44f14d55371336eb3d0db6bd82fa60c531fd0cb61eb092de1a0"
+      "sha256": "d7a89d698cf6c12758b8f5edf2e43e9ec6db88a795b8692b60998b19e0fb31a6"
     },
     {
       "raceId": "2026-12-12_33_8",
       "sourceUrl": "https://www.atg.se/services/racinginfo/v1/api/races/2026-12-12_33_8/extended",
-      "sha256": "ad4a191d7354a5f80d23e42bcd48989d047c72e4d3b4d8e6cdbe61a23a61bc1d"
+      "sha256": "ab354ba84075af51b88402a984edf7d43229d1f3283ee00ddef795cd3f9a6b87"
     },
     {
       "raceId": "2026-12-12_33_9",
       "sourceUrl": "https://www.atg.se/services/racinginfo/v1/api/races/2026-12-12_33_9/extended",
-      "sha256": "e6730c9d3911fe4a3ea8ab4ea063df8866b0a79db75ead4aae30f4f55a420f31"
+      "sha256": "bd330e7a3f2dd5975f583796dd522ac3e2a8803419749638ddc498aee4fad9b9"
     },
     {
       "raceId": "2026-12-12_33_10",
       "sourceUrl": "https://www.atg.se/services/racinginfo/v1/api/races/2026-12-12_33_10/extended",
-      "sha256": "30153c9c19fa464ee45113e9d6236d313f844fa377754f99e9a690717eab5a3e"
+      "sha256": "463feb71aead863aafccc4a93a980e2447b179888b178af37de2ffb9f9fe91f2"
     },
     {
       "raceId": "2026-12-12_33_11",
       "sourceUrl": "https://www.atg.se/services/racinginfo/v1/api/races/2026-12-12_33_11/extended",
-      "sha256": "a0e6eff5073efde445241602ae3eaa7d560c7519fc81bb742e3644475252f7cd"
+      "sha256": "86eefd95298029d4f8365e3915a0b295e4969e08d157166c0f6b0b3f8f9257e9"
     }
   ],
   "limitations": "Experimentell ranking från utvalda kompletta historiska lopp. Modellpoäng är inte kalibrerad vinstchans. Odds, streck, aktuellt resultat, hästnamn, kusk, tränare och karriärstatistik ingår inte som modellvariabler. Galoppvariabeln är avstängd för jämförbarhet med grundförsöket. Testet är retrospektivt och visar inte lönsamhet.",
@@ -5761,78 +5761,12 @@
         {
           "raceId": "2026-12-12_33_5",
           "leg": 1,
-          "number": 8,
-          "name": "Set it off H.C.",
-          "prestartFeatures": {
-            "post": 8.0,
-            "distance": 2140.0,
-            "field": 12,
-            "auto": 0,
-            "starts5": 5,
-            "form_place_mean": 3.25,
-            "win5": 1,
-            "top3_5": 2,
-            "days_off": 28,
-            "gallop5": null,
-            "km_median": 73.8,
-            "past_purse_log": 16.341
-          },
-          "modelScore": 0.09949548,
-          "rank": 1
-        },
-        {
-          "raceId": "2026-12-12_33_5",
-          "leg": 1,
-          "number": 3,
-          "name": "Iulius Zet",
-          "prestartFeatures": {
-            "post": 3.0,
-            "distance": 2140.0,
-            "field": 12,
-            "auto": 0,
-            "starts5": 5,
-            "form_place_mean": 3.667,
-            "win5": 0,
-            "top3_5": 2,
-            "days_off": 35,
-            "gallop5": 1.0,
-            "km_median": null,
-            "past_purse_log": 16.341
-          },
-          "modelScore": 0.09920869,
-          "rank": 2
-        },
-        {
-          "raceId": "2026-12-12_33_5",
-          "leg": 1,
-          "number": 6,
-          "name": "Edes Coktail",
-          "prestartFeatures": {
-            "post": 6.0,
-            "distance": 2140.0,
-            "field": 12,
-            "auto": 0,
-            "starts5": 5,
-            "form_place_mean": 2.5,
-            "win5": 2,
-            "top3_5": 3,
-            "days_off": 10,
-            "gallop5": null,
-            "km_median": 75.0,
-            "past_purse_log": 15.202
-          },
-          "modelScore": 0.09910969,
-          "rank": 3
-        },
-        {
-          "raceId": "2026-12-12_33_5",
-          "leg": 1,
           "number": 2,
           "name": "Midnight Madness",
           "prestartFeatures": {
             "post": 2.0,
             "distance": 2140.0,
-            "field": 12,
+            "field": 11,
             "auto": 0,
             "starts5": 5,
             "form_place_mean": 2.75,
@@ -5843,30 +5777,52 @@
             "km_median": 75.0,
             "past_purse_log": 15.607
           },
-          "modelScore": 0.09612847,
-          "rank": 4
+          "modelScore": 0.1021788,
+          "rank": 1
         },
         {
           "raceId": "2026-12-12_33_5",
           "leg": 1,
-          "number": 1,
-          "name": "Roosevelt",
+          "number": 8,
+          "name": "Set it off H.C.",
           "prestartFeatures": {
-            "post": 1.0,
+            "post": 8.0,
             "distance": 2140.0,
-            "field": 12,
+            "field": 11,
             "auto": 0,
             "starts5": 5,
-            "form_place_mean": 1.667,
+            "form_place_mean": 3.25,
             "win5": 1,
-            "top3_5": 3,
-            "days_off": 48,
+            "top3_5": 2,
+            "days_off": 28,
             "gallop5": null,
-            "km_median": 76.1,
-            "past_purse_log": 15.202
+            "km_median": 73.8,
+            "past_purse_log": 16.341
           },
-          "modelScore": 0.07532628,
-          "rank": 5
+          "modelScore": 0.09714435,
+          "rank": 2
+        },
+        {
+          "raceId": "2026-12-12_33_5",
+          "leg": 1,
+          "number": 3,
+          "name": "Iulius Zet",
+          "prestartFeatures": {
+            "post": 3.0,
+            "distance": 2140.0,
+            "field": 11,
+            "auto": 0,
+            "starts5": 5,
+            "form_place_mean": 3.667,
+            "win5": 0,
+            "top3_5": 2,
+            "days_off": 35,
+            "gallop5": 1.0,
+            "km_median": null,
+            "past_purse_log": 16.341
+          },
+          "modelScore": 0.09522288,
+          "rank": 3
         },
         {
           "raceId": "2026-12-12_33_5",
@@ -5876,7 +5832,7 @@
           "prestartFeatures": {
             "post": 10.0,
             "distance": 2140.0,
-            "field": 12,
+            "field": 11,
             "auto": 0,
             "starts5": 5,
             "form_place_mean": 1.6,
@@ -5887,30 +5843,30 @@
             "km_median": 75.9,
             "past_purse_log": 15.068
           },
-          "modelScore": 0.06407033,
-          "rank": 6
+          "modelScore": 0.07750639,
+          "rank": 4
         },
         {
           "raceId": "2026-12-12_33_5",
           "leg": 1,
-          "number": 5,
-          "name": "Elias K.J.",
+          "number": 1,
+          "name": "Roosevelt",
           "prestartFeatures": {
-            "post": 5.0,
+            "post": 1.0,
             "distance": 2140.0,
-            "field": 12,
+            "field": 11,
             "auto": 0,
             "starts5": 5,
-            "form_place_mean": 2,
-            "win5": 2,
+            "form_place_mean": 1.667,
+            "win5": 1,
             "top3_5": 3,
-            "days_off": 33,
+            "days_off": 48,
             "gallop5": null,
-            "km_median": 75.8,
-            "past_purse_log": 15.068
+            "km_median": 76.1,
+            "past_purse_log": 15.202
           },
-          "modelScore": 0.0570839,
-          "rank": 7
+          "modelScore": 0.0692955,
+          "rank": 5
         },
         {
           "raceId": "2026-12-12_33_5",
@@ -5920,7 +5876,7 @@
           "prestartFeatures": {
             "post": 12.0,
             "distance": 2140.0,
-            "field": 12,
+            "field": 11,
             "auto": 0,
             "starts5": 5,
             "form_place_mean": 3,
@@ -5931,8 +5887,30 @@
             "km_median": 75.4,
             "past_purse_log": 15.068
           },
-          "modelScore": 0.04572881,
-          "rank": 8
+          "modelScore": 0.05816835,
+          "rank": 6
+        },
+        {
+          "raceId": "2026-12-12_33_5",
+          "leg": 1,
+          "number": 5,
+          "name": "Elias K.J.",
+          "prestartFeatures": {
+            "post": 5.0,
+            "distance": 2140.0,
+            "field": 11,
+            "auto": 0,
+            "starts5": 5,
+            "form_place_mean": 2,
+            "win5": 2,
+            "top3_5": 3,
+            "days_off": 33,
+            "gallop5": null,
+            "km_median": 75.8,
+            "past_purse_log": 15.068
+          },
+          "modelScore": 0.05762539,
+          "rank": 7
         },
         {
           "raceId": "2026-12-12_33_5",
@@ -5942,7 +5920,7 @@
           "prestartFeatures": {
             "post": 9.0,
             "distance": 2140.0,
-            "field": 12,
+            "field": 11,
             "auto": 0,
             "starts5": 5,
             "form_place_mean": 3.5,
@@ -5953,8 +5931,8 @@
             "km_median": 74.7,
             "past_purse_log": 15.425
           },
-          "modelScore": 0.03634398,
-          "rank": 9
+          "modelScore": 0.03610741,
+          "rank": 8
         },
         {
           "raceId": "2026-12-12_33_5",
@@ -5964,7 +5942,7 @@
           "prestartFeatures": {
             "post": 4.0,
             "distance": 2140.0,
-            "field": 12,
+            "field": 11,
             "auto": 0,
             "starts5": 5,
             "form_place_mean": 3.75,
@@ -5975,8 +5953,8 @@
             "km_median": 75.5,
             "past_purse_log": 15.068
           },
-          "modelScore": 0.03286331,
-          "rank": 10
+          "modelScore": 0.03248929,
+          "rank": 9
         },
         {
           "raceId": "2026-12-12_33_5",
@@ -5986,7 +5964,7 @@
           "prestartFeatures": {
             "post": 11.0,
             "distance": 2140.0,
-            "field": 12,
+            "field": 11,
             "auto": 0,
             "starts5": 5,
             "form_place_mean": 3.4,
@@ -5997,8 +5975,8 @@
             "km_median": 75.7,
             "past_purse_log": 15.202
           },
-          "modelScore": 0.02460388,
-          "rank": 11
+          "modelScore": 0.02587165,
+          "rank": 10
         },
         {
           "raceId": "2026-12-12_33_5",
@@ -6008,7 +5986,7 @@
           "prestartFeatures": {
             "post": 7.0,
             "distance": 2140.0,
-            "field": 12,
+            "field": 11,
             "auto": 0,
             "starts5": 5,
             "form_place_mean": 4,
@@ -6019,24 +5997,24 @@
             "km_median": 75.85,
             "past_purse_log": 15.202
           },
-          "modelScore": 0.02123944,
-          "rank": 12
+          "modelScore": 0.02159143,
+          "rank": 11
         }
       ],
       "top3": [
         {
+          "number": 2,
+          "name": "Midnight Madness",
+          "rank": 1
+        },
+        {
           "number": 8,
           "name": "Set it off H.C.",
-          "rank": 1
+          "rank": 2
         },
         {
           "number": 3,
           "name": "Iulius Zet",
-          "rank": 2
-        },
-        {
-          "number": 6,
-          "name": "Edes Coktail",
           "rank": 3
         }
       ]
@@ -6693,7 +6671,7 @@
           "prestartFeatures": {
             "post": 5.0,
             "distance": 2160.0,
-            "field": 15,
+            "field": 14,
             "auto": 0,
             "starts5": 5,
             "form_place_mean": 3.6,
@@ -6704,30 +6682,8 @@
             "km_median": 72.7,
             "past_purse_log": 16.341
           },
-          "modelScore": 0.14700591,
+          "modelScore": 0.15304769,
           "rank": 1
-        },
-        {
-          "raceId": "2026-12-12_33_8",
-          "leg": 4,
-          "number": 14,
-          "name": "Sparkling Power",
-          "prestartFeatures": {
-            "post": 4.0,
-            "distance": 2160.0,
-            "field": 15,
-            "auto": 0,
-            "starts5": 5,
-            "form_place_mean": 4,
-            "win5": 0,
-            "top3_5": 2,
-            "days_off": 21,
-            "gallop5": null,
-            "km_median": 73.0,
-            "past_purse_log": 16.341
-          },
-          "modelScore": 0.09466445,
-          "rank": 2
         },
         {
           "raceId": "2026-12-12_33_8",
@@ -6737,7 +6693,7 @@
           "prestartFeatures": {
             "post": 3.0,
             "distance": 2140.0,
-            "field": 15,
+            "field": 14,
             "auto": 0,
             "starts5": 5,
             "form_place_mean": 2.667,
@@ -6748,7 +6704,29 @@
             "km_median": 76.4,
             "past_purse_log": 15.068
           },
-          "modelScore": 0.08916592,
+          "modelScore": 0.09425278,
+          "rank": 2
+        },
+        {
+          "raceId": "2026-12-12_33_8",
+          "leg": 4,
+          "number": 14,
+          "name": "Sparkling Power",
+          "prestartFeatures": {
+            "post": 4.0,
+            "distance": 2160.0,
+            "field": 14,
+            "auto": 0,
+            "starts5": 5,
+            "form_place_mean": 4,
+            "win5": 0,
+            "top3_5": 2,
+            "days_off": 21,
+            "gallop5": null,
+            "km_median": 73.0,
+            "past_purse_log": 16.341
+          },
+          "modelScore": 0.0887164,
           "rank": 3
         },
         {
@@ -6759,7 +6737,7 @@
           "prestartFeatures": {
             "post": 3.0,
             "distance": 2160.0,
-            "field": 15,
+            "field": 14,
             "auto": 0,
             "starts5": 5,
             "form_place_mean": 3,
@@ -6770,7 +6748,7 @@
             "km_median": 74.45,
             "past_purse_log": 15.202
           },
-          "modelScore": 0.07032515,
+          "modelScore": 0.07100749,
           "rank": 4
         },
         {
@@ -6781,7 +6759,7 @@
           "prestartFeatures": {
             "post": 10.0,
             "distance": 2140.0,
-            "field": 15,
+            "field": 14,
             "auto": 0,
             "starts5": 5,
             "form_place_mean": 1.5,
@@ -6792,7 +6770,7 @@
             "km_median": 75.8,
             "past_purse_log": 14.509
           },
-          "modelScore": 0.06582038,
+          "modelScore": 0.06841666,
           "rank": 5
         },
         {
@@ -6803,7 +6781,7 @@
           "prestartFeatures": {
             "post": 1.0,
             "distance": 2160.0,
-            "field": 15,
+            "field": 14,
             "auto": 0,
             "starts5": 5,
             "form_place_mean": 4.667,
@@ -6814,30 +6792,8 @@
             "km_median": 73.7,
             "past_purse_log": 16.341
           },
-          "modelScore": 0.0621684,
+          "modelScore": 0.06493956,
           "rank": 6
-        },
-        {
-          "raceId": "2026-12-12_33_8",
-          "leg": 4,
-          "number": 1,
-          "name": "Teaberry",
-          "prestartFeatures": {
-            "post": 1.0,
-            "distance": 2140.0,
-            "field": 15,
-            "auto": 0,
-            "starts5": 5,
-            "form_place_mean": 4,
-            "win5": 1,
-            "top3_5": 1,
-            "days_off": 15,
-            "gallop5": null,
-            "km_median": 75.3,
-            "past_purse_log": 15.607
-          },
-          "modelScore": 0.05475083,
-          "rank": 7
         },
         {
           "raceId": "2026-12-12_33_8",
@@ -6847,7 +6803,7 @@
           "prestartFeatures": {
             "post": 2.0,
             "distance": 2160.0,
-            "field": 15,
+            "field": 14,
             "auto": 0,
             "starts5": 5,
             "form_place_mean": 4.25,
@@ -6858,8 +6814,8 @@
             "km_median": 74.6,
             "past_purse_log": 16.341
           },
-          "modelScore": 0.05308885,
-          "rank": 8
+          "modelScore": 0.05268988,
+          "rank": 7
         },
         {
           "raceId": "2026-12-12_33_8",
@@ -6869,7 +6825,7 @@
           "prestartFeatures": {
             "post": 4.0,
             "distance": 2140.0,
-            "field": 15,
+            "field": 14,
             "auto": 0,
             "starts5": 5,
             "form_place_mean": 4.6,
@@ -6880,8 +6836,8 @@
             "km_median": 74.1,
             "past_purse_log": 15.607
           },
-          "modelScore": 0.05019192,
-          "rank": 9
+          "modelScore": 0.04851434,
+          "rank": 8
         },
         {
           "raceId": "2026-12-12_33_8",
@@ -6891,7 +6847,7 @@
           "prestartFeatures": {
             "post": 7.0,
             "distance": 2140.0,
-            "field": 15,
+            "field": 14,
             "auto": 0,
             "starts5": 5,
             "form_place_mean": 3.5,
@@ -6902,30 +6858,8 @@
             "km_median": 75.8,
             "past_purse_log": 15.202
           },
-          "modelScore": 0.04366829,
-          "rank": 10
-        },
-        {
-          "raceId": "2026-12-12_33_8",
-          "leg": 4,
-          "number": 8,
-          "name": "Vamos",
-          "prestartFeatures": {
-            "post": 8.0,
-            "distance": 2140.0,
-            "field": 15,
-            "auto": 0,
-            "starts5": 5,
-            "form_place_mean": 3.2,
-            "win5": 0,
-            "top3_5": 3,
-            "days_off": 13,
-            "gallop5": null,
-            "km_median": 75.35,
-            "past_purse_log": 15.068
-          },
-          "modelScore": 0.03769769,
-          "rank": 11
+          "modelScore": 0.04285563,
+          "rank": 9
         },
         {
           "raceId": "2026-12-12_33_8",
@@ -6935,7 +6869,7 @@
           "prestartFeatures": {
             "post": 6.0,
             "distance": 2140.0,
-            "field": 15,
+            "field": 14,
             "auto": 0,
             "starts5": 5,
             "form_place_mean": 3.6,
@@ -6946,8 +6880,8 @@
             "km_median": 75.0,
             "past_purse_log": 15.202
           },
-          "modelScore": 0.0355537,
-          "rank": 12
+          "modelScore": 0.03678527,
+          "rank": 10
         },
         {
           "raceId": "2026-12-12_33_8",
@@ -6957,7 +6891,7 @@
           "prestartFeatures": {
             "post": 5.0,
             "distance": 2140.0,
-            "field": 15,
+            "field": 14,
             "auto": 0,
             "starts5": 5,
             "form_place_mean": 4,
@@ -6968,8 +6902,8 @@
             "km_median": 75.8,
             "past_purse_log": 15.202
           },
-          "modelScore": 0.03124526,
-          "rank": 13
+          "modelScore": 0.03313942,
+          "rank": 11
         },
         {
           "raceId": "2026-12-12_33_8",
@@ -6979,7 +6913,7 @@
           "prestartFeatures": {
             "post": 2.0,
             "distance": 2140.0,
-            "field": 15,
+            "field": 14,
             "auto": 0,
             "starts5": 5,
             "form_place_mean": 3.5,
@@ -6990,8 +6924,30 @@
             "km_median": 75.45,
             "past_purse_log": 15.068
           },
-          "modelScore": 0.0304042,
-          "rank": 14
+          "modelScore": 0.03165079,
+          "rank": 12
+        },
+        {
+          "raceId": "2026-12-12_33_8",
+          "leg": 4,
+          "number": 8,
+          "name": "Vamos",
+          "prestartFeatures": {
+            "post": 8.0,
+            "distance": 2140.0,
+            "field": 14,
+            "auto": 0,
+            "starts5": 5,
+            "form_place_mean": 3.2,
+            "win5": 0,
+            "top3_5": 3,
+            "days_off": 13,
+            "gallop5": null,
+            "km_median": 75.35,
+            "past_purse_log": 15.068
+          },
+          "modelScore": 0.03069317,
+          "rank": 13
         },
         {
           "raceId": "2026-12-12_33_8",
@@ -7001,7 +6957,7 @@
           "prestartFeatures": {
             "post": 9.0,
             "distance": 2140.0,
-            "field": 15,
+            "field": 14,
             "auto": 0,
             "starts5": 5,
             "form_place_mean": 5.2,
@@ -7012,8 +6968,8 @@
             "km_median": 75.2,
             "past_purse_log": 15.607
           },
-          "modelScore": 0.02831568,
-          "rank": 15
+          "modelScore": 0.0251202,
+          "rank": 14
         }
       ],
       "top3": [
@@ -7023,13 +6979,13 @@
           "rank": 1
         },
         {
-          "number": 14,
-          "name": "Sparkling Power",
+          "number": 3,
+          "name": "Långstrumpan",
           "rank": 2
         },
         {
-          "number": 3,
-          "name": "Långstrumpan",
+          "number": 14,
+          "name": "Sparkling Power",
           "rank": 3
         }
       ]
@@ -7046,7 +7002,7 @@
           "prestartFeatures": {
             "post": 4.0,
             "distance": 2140.0,
-            "field": 12,
+            "field": 11,
             "auto": 1,
             "starts5": 5,
             "form_place_mean": 1.5,
@@ -7057,7 +7013,7 @@
             "km_median": 75.4,
             "past_purse_log": 15.425
           },
-          "modelScore": 0.28126624,
+          "modelScore": 0.29430916,
           "rank": 1
         },
         {
@@ -7068,7 +7024,7 @@
           "prestartFeatures": {
             "post": 8.0,
             "distance": 2140.0,
-            "field": 12,
+            "field": 11,
             "auto": 1,
             "starts5": 5,
             "form_place_mean": 2,
@@ -7079,30 +7035,8 @@
             "km_median": 75.2,
             "past_purse_log": 15.202
           },
-          "modelScore": 0.16053905,
+          "modelScore": 0.16714406,
           "rank": 2
-        },
-        {
-          "raceId": "2026-12-12_33_9",
-          "leg": 5,
-          "number": 6,
-          "name": "Bransbys Saga",
-          "prestartFeatures": {
-            "post": 6.0,
-            "distance": 2140.0,
-            "field": 12,
-            "auto": 1,
-            "starts5": 5,
-            "form_place_mean": 3,
-            "win5": 1,
-            "top3_5": 2,
-            "days_off": 27,
-            "gallop5": null,
-            "km_median": 75.2,
-            "past_purse_log": 15.202
-          },
-          "modelScore": 0.10401266,
-          "rank": 3
         },
         {
           "raceId": "2026-12-12_33_9",
@@ -7112,7 +7046,7 @@
           "prestartFeatures": {
             "post": 1.0,
             "distance": 2140.0,
-            "field": 12,
+            "field": 11,
             "auto": 1,
             "starts5": 5,
             "form_place_mean": 1.75,
@@ -7123,7 +7057,29 @@
             "km_median": 77.55,
             "past_purse_log": 15.202
           },
-          "modelScore": 0.09747185,
+          "modelScore": 0.09711045,
+          "rank": 3
+        },
+        {
+          "raceId": "2026-12-12_33_9",
+          "leg": 5,
+          "number": 6,
+          "name": "Bransbys Saga",
+          "prestartFeatures": {
+            "post": 6.0,
+            "distance": 2140.0,
+            "field": 11,
+            "auto": 1,
+            "starts5": 5,
+            "form_place_mean": 3,
+            "win5": 1,
+            "top3_5": 2,
+            "days_off": 27,
+            "gallop5": null,
+            "km_median": 75.2,
+            "past_purse_log": 15.202
+          },
+          "modelScore": 0.08790021,
           "rank": 4
         },
         {
@@ -7134,7 +7090,7 @@
           "prestartFeatures": {
             "post": 3.0,
             "distance": 2140.0,
-            "field": 12,
+            "field": 11,
             "auto": 1,
             "starts5": 5,
             "form_place_mean": 1,
@@ -7145,30 +7101,8 @@
             "km_median": 76.9,
             "past_purse_log": 15.068
           },
-          "modelScore": 0.0628224,
+          "modelScore": 0.06225384,
           "rank": 5
-        },
-        {
-          "raceId": "2026-12-12_33_9",
-          "leg": 5,
-          "number": 7,
-          "name": "Clover Club",
-          "prestartFeatures": {
-            "post": 7.0,
-            "distance": 2140.0,
-            "field": 12,
-            "auto": 1,
-            "starts5": 5,
-            "form_place_mean": 1.6,
-            "win5": 2,
-            "top3_5": 5,
-            "days_off": 10,
-            "gallop5": 1.0,
-            "km_median": 76.55,
-            "past_purse_log": 15.068
-          },
-          "modelScore": 0.05574631,
-          "rank": 6
         },
         {
           "raceId": "2026-12-12_33_9",
@@ -7178,7 +7112,7 @@
           "prestartFeatures": {
             "post": 5.0,
             "distance": 2140.0,
-            "field": 12,
+            "field": 11,
             "auto": 1,
             "starts5": 5,
             "form_place_mean": 4.4,
@@ -7189,7 +7123,29 @@
             "km_median": 75.85,
             "past_purse_log": 15.425
           },
-          "modelScore": 0.04900963,
+          "modelScore": 0.05110549,
+          "rank": 6
+        },
+        {
+          "raceId": "2026-12-12_33_9",
+          "leg": 5,
+          "number": 7,
+          "name": "Clover Club",
+          "prestartFeatures": {
+            "post": 7.0,
+            "distance": 2140.0,
+            "field": 11,
+            "auto": 1,
+            "starts5": 5,
+            "form_place_mean": 1.6,
+            "win5": 2,
+            "top3_5": 5,
+            "days_off": 10,
+            "gallop5": 1.0,
+            "km_median": 76.55,
+            "past_purse_log": 15.068
+          },
+          "modelScore": 0.04821671,
           "rank": 7
         },
         {
@@ -7200,7 +7156,7 @@
           "prestartFeatures": {
             "post": 10.0,
             "distance": 2140.0,
-            "field": 12,
+            "field": 11,
             "auto": 1,
             "starts5": 5,
             "form_place_mean": 1.333,
@@ -7211,7 +7167,7 @@
             "km_median": 76.6,
             "past_purse_log": 15.068
           },
-          "modelScore": 0.03532006,
+          "modelScore": 0.03197435,
           "rank": 8
         },
         {
@@ -7222,7 +7178,7 @@
           "prestartFeatures": {
             "post": 9.0,
             "distance": 2140.0,
-            "field": 12,
+            "field": 11,
             "auto": 1,
             "starts5": 5,
             "form_place_mean": 3.6,
@@ -7233,7 +7189,7 @@
             "km_median": 76.75,
             "past_purse_log": 15.202
           },
-          "modelScore": 0.0322697,
+          "modelScore": 0.02994244,
           "rank": 9
         },
         {
@@ -7244,7 +7200,7 @@
           "prestartFeatures": {
             "post": 2.0,
             "distance": 2140.0,
-            "field": 12,
+            "field": 11,
             "auto": 1,
             "starts5": 5,
             "form_place_mean": 3.75,
@@ -7255,7 +7211,7 @@
             "km_median": 76.6,
             "past_purse_log": 15.068
           },
-          "modelScore": 0.02908791,
+          "modelScore": 0.0273939,
           "rank": 10
         },
         {
@@ -7266,7 +7222,7 @@
           "prestartFeatures": {
             "post": 11.0,
             "distance": 2140.0,
-            "field": 12,
+            "field": 11,
             "auto": 1,
             "starts5": 5,
             "form_place_mean": 3.2,
@@ -7277,30 +7233,8 @@
             "km_median": 76.7,
             "past_purse_log": 15.202
           },
-          "modelScore": 0.02655946,
+          "modelScore": 0.02560895,
           "rank": 11
-        },
-        {
-          "raceId": "2026-12-12_33_9",
-          "leg": 5,
-          "number": 12,
-          "name": "I'm a Bad Boy",
-          "prestartFeatures": {
-            "post": 12.0,
-            "distance": 2140.0,
-            "field": 12,
-            "auto": 1,
-            "starts5": 5,
-            "form_place_mean": 2,
-            "win5": 2,
-            "top3_5": 3,
-            "days_off": 10,
-            "gallop5": null,
-            "km_median": 77.2,
-            "past_purse_log": 15.068
-          },
-          "modelScore": 0.02281947,
-          "rank": 12
         }
       ],
       "top3": [
@@ -7315,8 +7249,8 @@
           "rank": 2
         },
         {
-          "number": 6,
-          "name": "Bransbys Saga",
+          "number": 1,
+          "name": "Nico Silver",
           "rank": 3
         }
       ]
@@ -7333,7 +7267,7 @@
           "prestartFeatures": {
             "post": 2.0,
             "distance": 2140.0,
-            "field": 12,
+            "field": 11,
             "auto": 1,
             "starts5": 5,
             "form_place_mean": 1.2,
@@ -7344,7 +7278,7 @@
             "km_median": 74.2,
             "past_purse_log": 15.068
           },
-          "modelScore": 0.20250262,
+          "modelScore": 0.22201521,
           "rank": 1
         },
         {
@@ -7355,7 +7289,7 @@
           "prestartFeatures": {
             "post": 5.0,
             "distance": 2140.0,
-            "field": 12,
+            "field": 11,
             "auto": 1,
             "starts5": 5,
             "form_place_mean": 3.5,
@@ -7366,7 +7300,7 @@
             "km_median": 72.8,
             "past_purse_log": 16.04
           },
-          "modelScore": 0.16600318,
+          "modelScore": 0.14856304,
           "rank": 2
         },
         {
@@ -7377,7 +7311,7 @@
           "prestartFeatures": {
             "post": 10.0,
             "distance": 2140.0,
-            "field": 12,
+            "field": 11,
             "auto": 1,
             "starts5": 5,
             "form_place_mean": 2,
@@ -7388,7 +7322,7 @@
             "km_median": 72.55,
             "past_purse_log": 16.341
           },
-          "modelScore": 0.11992628,
+          "modelScore": 0.12994172,
           "rank": 3
         },
         {
@@ -7399,7 +7333,7 @@
           "prestartFeatures": {
             "post": 1.0,
             "distance": 2140.0,
-            "field": 12,
+            "field": 11,
             "auto": 1,
             "starts5": 5,
             "form_place_mean": 2.5,
@@ -7410,7 +7344,7 @@
             "km_median": 74.95,
             "past_purse_log": 15.374
           },
-          "modelScore": 0.10865479,
+          "modelScore": 0.11500904,
           "rank": 4
         },
         {
@@ -7421,7 +7355,7 @@
           "prestartFeatures": {
             "post": 6.0,
             "distance": 2140.0,
-            "field": 12,
+            "field": 11,
             "auto": 1,
             "starts5": 5,
             "form_place_mean": 3.6,
@@ -7432,30 +7366,8 @@
             "km_median": 73.6,
             "past_purse_log": 15.895
           },
-          "modelScore": 0.08616404,
+          "modelScore": 0.06718372,
           "rank": 5
-        },
-        {
-          "raceId": "2026-12-12_33_10",
-          "leg": 6,
-          "number": 7,
-          "name": "Pure Atlas",
-          "prestartFeatures": {
-            "post": 7.0,
-            "distance": 2140.0,
-            "field": 12,
-            "auto": 1,
-            "starts5": 5,
-            "form_place_mean": 3.333,
-            "win5": 2,
-            "top3_5": 2,
-            "days_off": 14,
-            "gallop5": null,
-            "km_median": 73.6,
-            "past_purse_log": 15.202
-          },
-          "modelScore": 0.05628375,
-          "rank": 6
         },
         {
           "raceId": "2026-12-12_33_10",
@@ -7465,7 +7377,7 @@
           "prestartFeatures": {
             "post": 4.0,
             "distance": 2140.0,
-            "field": 12,
+            "field": 11,
             "auto": 1,
             "starts5": 5,
             "form_place_mean": 2.5,
@@ -7476,30 +7388,30 @@
             "km_median": 74.4,
             "past_purse_log": 15.068
           },
-          "modelScore": 0.0458902,
-          "rank": 7
+          "modelScore": 0.04705204,
+          "rank": 6
         },
         {
           "raceId": "2026-12-12_33_10",
           "leg": 6,
-          "number": 9,
-          "name": "Bank Angel",
+          "number": 7,
+          "name": "Pure Atlas",
           "prestartFeatures": {
-            "post": 9.0,
+            "post": 7.0,
             "distance": 2140.0,
-            "field": 12,
+            "field": 11,
             "auto": 1,
             "starts5": 5,
-            "form_place_mean": 3,
-            "win5": 1,
+            "form_place_mean": 3.333,
+            "win5": 2,
             "top3_5": 2,
-            "days_off": 27,
+            "days_off": 14,
             "gallop5": null,
-            "km_median": 73.5,
+            "km_median": 73.6,
             "past_purse_log": 15.202
           },
-          "modelScore": 0.04172799,
-          "rank": 8
+          "modelScore": 0.04480258,
+          "rank": 7
         },
         {
           "raceId": "2026-12-12_33_10",
@@ -7509,7 +7421,7 @@
           "prestartFeatures": {
             "post": 11.0,
             "distance": 2140.0,
-            "field": 12,
+            "field": 11,
             "auto": 1,
             "starts5": 5,
             "form_place_mean": 1.75,
@@ -7520,7 +7432,29 @@
             "km_median": 74.3,
             "past_purse_log": 15.202
           },
-          "modelScore": 0.03871154,
+          "modelScore": 0.04125896,
+          "rank": 8
+        },
+        {
+          "raceId": "2026-12-12_33_10",
+          "leg": 6,
+          "number": 9,
+          "name": "Bank Angel",
+          "prestartFeatures": {
+            "post": 9.0,
+            "distance": 2140.0,
+            "field": 11,
+            "auto": 1,
+            "starts5": 5,
+            "form_place_mean": 3,
+            "win5": 1,
+            "top3_5": 2,
+            "days_off": 27,
+            "gallop5": null,
+            "km_median": 73.5,
+            "past_purse_log": 15.202
+          },
+          "modelScore": 0.03702265,
           "rank": 9
         },
         {
@@ -7531,7 +7465,7 @@
           "prestartFeatures": {
             "post": 12.0,
             "distance": 2140.0,
-            "field": 12,
+            "field": 11,
             "auto": 1,
             "starts5": 5,
             "form_place_mean": 2,
@@ -7542,7 +7476,7 @@
             "km_median": 74.2,
             "past_purse_log": 14.994
           },
-          "modelScore": 0.03699795,
+          "modelScore": 0.03627887,
           "rank": 10
         },
         {
@@ -7553,7 +7487,7 @@
           "prestartFeatures": {
             "post": 8.0,
             "distance": 2140.0,
-            "field": 12,
+            "field": 11,
             "auto": 1,
             "starts5": 5,
             "form_place_mean": 3,
@@ -7564,30 +7498,8 @@
             "km_median": 73.85,
             "past_purse_log": 15.202
           },
-          "modelScore": 0.03192629,
+          "modelScore": 0.0315253,
           "rank": 11
-        },
-        {
-          "raceId": "2026-12-12_33_10",
-          "leg": 6,
-          "number": 3,
-          "name": "Staro Roseway",
-          "prestartFeatures": {
-            "post": 3.0,
-            "distance": 2140.0,
-            "field": 12,
-            "auto": 1,
-            "starts5": 5,
-            "form_place_mean": 5.25,
-            "win5": 0,
-            "top3_5": 1,
-            "days_off": 35,
-            "gallop5": null,
-            "km_median": 74.6,
-            "past_purse_log": 15.607
-          },
-          "modelScore": 0.0266469,
-          "rank": 12
         }
       ],
       "top3": [

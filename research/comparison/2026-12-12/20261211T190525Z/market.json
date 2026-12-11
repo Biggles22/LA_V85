@@ -1,0 +1,161 @@
+{
+  "capturedAt": "2026-12-11T20:03:57.568807+01:00",
+  "sourceAt": "2026-12-11T19:20:45+01:00",
+  "snapshotId": "fb244e936b135311847a055475f5c22fccb8483f9b32229730c64e0a76aa4e4e",
+  "races": [
+    {
+      "leg": 1,
+      "raceId": "2026-12-12_33_5",
+      "top3": [
+        {
+          "number": 8,
+          "name": "Set it off H.C.",
+          "pct": 38.4
+        },
+        {
+          "number": 10,
+          "name": "Elmoor Face",
+          "pct": 24.24
+        },
+        {
+          "number": 2,
+          "name": "Midnight Madness",
+          "pct": 13.1
+        }
+      ],
+      "strictOrderedTop3Eligible": true
+    },
+    {
+      "leg": 2,
+      "raceId": "2026-12-12_33_6",
+      "top3": [
+        {
+          "number": 5,
+          "name": "Satisfiction",
+          "pct": 48.3
+        },
+        {
+          "number": 8,
+          "name": "Villiam Avenue",
+          "pct": 19.83
+        },
+        {
+          "number": 6,
+          "name": "Mastroianni",
+          "pct": 7.83
+        }
+      ],
+      "strictOrderedTop3Eligible": true
+    },
+    {
+      "leg": 3,
+      "raceId": "2026-12-12_33_7",
+      "top3": [
+        {
+          "number": 9,
+          "name": "Brenne Olivia",
+          "pct": 51.29
+        },
+        {
+          "number": 14,
+          "name": "Tekno Tana",
+          "pct": 18.34
+        },
+        {
+          "number": 5,
+          "name": "Hög Decibel",
+          "pct": 8.42
+        }
+      ],
+      "strictOrderedTop3Eligible": true
+    },
+    {
+      "leg": 4,
+      "raceId": "2026-12-12_33_8",
+      "top3": [
+        {
+          "number": 4,
+          "name": "Maniac Mom Sisu",
+          "pct": 36.07
+        },
+        {
+          "number": 14,
+          "name": "Sparkling Power",
+          "pct": 19.33
+        },
+        {
+          "number": 13,
+          "name": "O.P.'s Katrin",
+          "pct": 11.05
+        }
+      ],
+      "strictOrderedTop3Eligible": true
+    },
+    {
+      "leg": 5,
+      "raceId": "2026-12-12_33_9",
+      "top3": [
+        {
+          "number": 4,
+          "name": "Tangelo Lane",
+          "pct": 60.52
+        },
+        {
+          "number": 7,
+          "name": "Clover Club",
+          "pct": 13.39
+        },
+        {
+          "number": 8,
+          "name": "Philip La Roque",
+          "pct": 12.22
+        }
+      ],
+      "strictOrderedTop3Eligible": true
+    },
+    {
+      "leg": 6,
+      "raceId": "2026-12-12_33_10",
+      "top3": [
+        {
+          "number": 10,
+          "name": "GooGoo Fairytale",
+          "pct": 41.83
+        },
+        {
+          "number": 2,
+          "name": "Lots of Fun Sisu",
+          "pct": 28.6
+        },
+        {
+          "number": 12,
+          "name": "S.G.Mistral",
+          "pct": 10.11
+        }
+      ],
+      "strictOrderedTop3Eligible": true
+    },
+    {
+      "leg": 7,
+      "raceId": "2026-12-12_33_11",
+      "top3": [
+        {
+          "number": 7,
+          "name": "The Little Plug",
+          "pct": 27.33
+        },
+        {
+          "number": 15,
+          "name": "Epsom As",
+          "pct": 23.63
+        },
+        {
+          "number": 9,
+          "name": "Readly Winner",
+          "pct": 16.82
+        }
+      ],
+      "strictOrderedTop3Eligible": true
+    }
+  ]
+}

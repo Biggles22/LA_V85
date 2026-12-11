@@ -2,7 +2,7 @@
 
 ## Aktuell omgång
 
-`rounds.json` väljer aktuell omgång. Aktuell arbetsyta är V75 Östersund 12 december 2026 med sju avdelningar. ATG-källtid 2026-12-10T19:19:30+01:00; 93 aktiva av 93 anmälda. Båda modellvarianterna, formrapporten och marknadsbaslinjen är bundna till snapshot 0a7fba3f30208d6044cbd505216cb8c5645078d4648068629b6c3be19940d2f5. Veckans preliminära rapport finns under `uppdateringar/2026-12-10/`. Åbys tidigare startsida är bevarad under `archive/2026-12-05-aby/forhand.html`; arkivering efter loppen är inte en ny förhandsfrysning.
+`rounds.json` väljer aktuell omgång. Aktuell arbetsyta är V75 Östersund 12 december 2026 med sju avdelningar. ATG-källtid 2026-12-11T19:20:45+01:00; 89 aktiva av 93 anmälda. Båda modellvarianterna, formrapporten och marknadsbaslinjen är bundna till snapshot fb244e936b135311847a055475f5c22fccb8483f9b32229730c64e0a76aa4e4e. Veckans preliminära rapport finns under `uppdateringar/2026-12-11/`. Åbys tidigare startsida är bevarad under `archive/2026-12-05-aby/forhand.html`; arkivering efter loppen är inte en ny förhandsfrysning.
 
 Huvudmenyn har tre delar: **Lördagens V85**, **Historik**, **Metod & resultat**. Startsidan har ankarlänkar till **Skrällförslag**, **Spikförslag**, **Lopp för lopp** och **Mitt urval**. En avdelning visas åt gången med sökning, sortering och hästkort i mobilvy.
 

@@ -1,0 +1,1751 @@
+{
+  "gameId": "V75_2026-12-12_33_5",
+  "previousSnapshotId": "0a7fba3f30208d6044cbd505216cb8c5645078d4648068629b6c3be19940d2f5",
+  "snapshotId": "fb244e936b135311847a055475f5c22fccb8483f9b32229730c64e0a76aa4e4e",
+  "previousSourceAt": "2026-12-10T19:19:30+01:00",
+  "sourceAt": "2026-12-11T19:20:45+01:00",
+  "previousTurnoverSEK": 1820413.0,
+  "turnoverSEK": 6290250.0,
+  "changes": [
+    {
+      "leg": 1,
+      "raceId": "2026-12-12_33_5",
+      "number": 1,
+      "name": "Roosevelt",
+      "field": "pct",
+      "before": 2.26,
+      "after": 1.96
+    },
+    {
+      "leg": 1,
+      "raceId": "2026-12-12_33_5",
+      "number": 1,
+      "name": "Roosevelt",
+      "field": "odds",
+      "before": 18.74,
+      "after": 15.66
+    },
+    {
+      "leg": 1,
+      "raceId": "2026-12-12_33_5",
+      "number": 2,
+      "name": "Midnight Madness",
+      "field": "pct",
+      "before": 9.46,
+      "after": 13.1
+    },
+    {
+      "leg": 1,
+      "raceId": "2026-12-12_33_5",
+      "number": 2,
+      "name": "Midnight Madness",
+      "field": "odds",
+      "before": 8.17,
+      "after": 5.44
+    },
+    {
+      "leg": 1,
+      "raceId": "2026-12-12_33_5",
+      "number": 3,
+      "name": "Iulius Zet",
+      "field": "pct",
+      "before": 0.86,
+      "after": 0.61
+    },
+    {
+      "leg": 1,
+      "raceId": "2026-12-12_33_5",
+      "number": 3,
+      "name": "Iulius Zet",
+      "field": "odds",
+      "before": 19.91,
+      "after": 21.58
+    },
+    {
+      "leg": 1,
+      "raceId": "2026-12-12_33_5",
+      "number": 4,
+      "name": "Alfred Gratien",
+      "field": "pct",
+      "before": 2.11,
+      "after": 3.04
+    },
+    {
+      "leg": 1,
+      "raceId": "2026-12-12_33_5",
+      "number": 4,
+      "name": "Alfred Gratien",
+      "field": "odds",
+      "before": 23.2,
+      "after": 9.32
+    },
+    {
+      "leg": 1,
+      "raceId": "2026-12-12_33_5",
+      "number": 5,
+      "name": "Elias K.J.",
+      "field": "pct",
+      "before": 4.46,
+      "after": 4.08
+    },
+    {
+      "leg": 1,
+      "raceId": "2026-12-12_33_5",
+      "number": 5,
+      "name": "Elias K.J.",
+      "field": "odds",
+      "before": null,
+      "after": 34.42
+    },
+    {
+      "leg": 1,
+      "raceId": "2026-12-12_33_5",
+      "number": 5,
+      "name": "Elias K.J.",
+      "field": "oddsCapped",
+      "before": true,
+      "after": false
+    },
+    {
+      "leg": 1,
+      "raceId": "2026-12-12_33_5",
+      "number": 6,
+      "name": "Edes Coktail",
+      "field": "scratched",
+      "before": false,
+      "after": true
+    },
+    {
+      "leg": 1,
+      "raceId": "2026-12-12_33_5",
+      "number": 6,
+      "name": "Edes Coktail",
+      "field": "pct",
+      "before": 1.98,
+      "after": 1.8
+    },
+    {
+      "leg": 1,
+      "raceId": "2026-12-12_33_5",
+      "number": 6,
+      "name": "Edes Coktail",
+      "field": "odds",
+      "before": 6.62,
+      "after": null
+    },
+    {
+      "leg": 1,
+      "raceId": "2026-12-12_33_5",
+      "number": 7,
+      "name": "Järnladyn",
+      "field": "pct",
+      "before": 1.16,
+      "after": 1.27
+    },
+    {
+      "leg": 1,
+      "raceId": "2026-12-12_33_5",
+      "number": 7,
+      "name": "Järnladyn",
+      "field": "odds",
+      "before": 33.54,
+      "after": 18.95
+    },
+    {
+      "leg": 1,
+      "raceId": "2026-12-12_33_5",
+      "number": 8,
+      "name": "Set it off H.C.",
+      "field": "pct",
+      "before": 39.85,
+      "after": 38.4
+    },
+    {
+      "leg": 1,
+      "raceId": "2026-12-12_33_5",
+      "number": 8,
+      "name": "Set it off H.C.",
+      "field": "odds",
+      "before": 2.02,
+      "after": 2.94
+    },
+    {
+      "leg": 1,
+      "raceId": "2026-12-12_33_5",
+      "number": 9,
+      "name": "Poetical Trot",
+      "field": "pct",
+      "before": 3.78,
+      "after": 4.25
+    },
+    {
+      "leg": 1,
+      "raceId": "2026-12-12_33_5",
+      "number": 9,
+      "name": "Poetical Trot",
+      "field": "odds",
+      "before": 18.25,
+      "after": 9.24
+    },
+    {
+      "leg": 1,
+      "raceId": "2026-12-12_33_5",
+      "number": 10,
+      "name": "Elmoor Face",
+      "field": "pct",
+      "before": 24.74,
+      "after": 24.24
+    },
+    {
+      "leg": 1,
+      "raceId": "2026-12-12_33_5",
+      "number": 10,
+      "name": "Elmoor Face",
+      "field": "odds",
+      "before": 9.05,
+      "after": 5.78
+    },
+    {
+      "leg": 1,
+      "raceId": "2026-12-12_33_5",
+      "number": 11,
+      "name": "Luscious Sisu",
+      "field": "pct",
+      "before": 0.56,
+      "after": 0.41
+    },
+    {
+      "leg": 1,
+      "raceId": "2026-12-12_33_5",
+      "number": 11,
+      "name": "Luscious Sisu",
+      "field": "odds",
+      "before": 39.25,
+      "after": 61.54
+    },
+    {
+      "leg": 1,
+      "raceId": "2026-12-12_33_5",
+      "number": 12,
+      "name": "Almond Remix",
+      "field": "pct",
+      "before": 8.77,
+      "after": 6.85
+    },
+    {
+      "leg": 1,
+      "raceId": "2026-12-12_33_5",
+      "number": 12,
+      "name": "Almond Remix",
+      "field": "odds",
+      "before": 26.9,
+      "after": 17.6
+    },
+    {
+      "leg": 2,
+      "raceId": "2026-12-12_33_6",
+      "number": 1,
+      "name": "Ove Schermer",
+      "field": "pct",
+      "before": 3.54,
+      "after": 4.1
+    },
+    {
+      "leg": 2,
+      "raceId": "2026-12-12_33_6",
+      "number": 1,
+      "name": "Ove Schermer",
+      "field": "odds",
+      "before": 4.43,
+      "after": 6.85
+    },
+    {
+      "leg": 2,
+      "raceId": "2026-12-12_33_6",
+      "number": 2,
+      "name": "Vidar Burge",
+      "field": "pct",
+      "before": 1.55,
+      "after": 1.51
+    },
+    {
+      "leg": 2,
+      "raceId": "2026-12-12_33_6",
+      "number": 2,
+      "name": "Vidar Burge",
+      "field": "odds",
+      "before": 16.39,
+      "after": 34.23
+    },
+    {
+      "leg": 2,
+      "raceId": "2026-12-12_33_6",
+      "number": 3,
+      "name": "Boba Fett",
+      "field": "pct",
+      "before": 0.93,
+      "after": 0.74
+    },
+    {
+      "leg": 2,
+      "raceId": "2026-12-12_33_6",
+      "number": 3,
+      "name": "Boba Fett",
+      "field": "odds",
+      "before": 36.21,
+      "after": 27.61
+    },
+    {
+      "leg": 2,
+      "raceId": "2026-12-12_33_6",
+      "number": 4,
+      "name": "Laststarinheaven",
+      "field": "pct",
+      "before": 6.84,
+      "after": 5.67
+    },
+    {
+      "leg": 2,
+      "raceId": "2026-12-12_33_6",
+      "number": 4,
+      "name": "Laststarinheaven",
+      "field": "odds",
+      "before": 8.95,
+      "after": 11.7
+    },
+    {
+      "leg": 2,
+      "raceId": "2026-12-12_33_6",
+      "number": 5,
+      "name": "Satisfiction",
+      "field": "pct",
+      "before": 49.19,
+      "after": 48.3
+    },
+    {
+      "leg": 2,
+      "raceId": "2026-12-12_33_6",
+      "number": 5,
+      "name": "Satisfiction",
+      "field": "odds",
+      "before": 4.42,
+      "after": 3.23
+    },
+    {
+      "leg": 2,
+      "raceId": "2026-12-12_33_6",
+      "number": 6,
+      "name": "Mastroianni",
+      "field": "pct",
+      "before": 5.76,
+      "after": 7.83
+    },
+    {
+      "leg": 2,
+      "raceId": "2026-12-12_33_6",
+      "number": 6,
+      "name": "Mastroianni",
+      "field": "odds",
+      "before": 9.18,
+      "after": 6.79
+    },
+    {
+      "leg": 2,
+      "raceId": "2026-12-12_33_6",
+      "number": 7,
+      "name": "Global Girlpower",
+      "field": "pct",
+      "before": 1.42,
+      "after": 1.27
+    },
+    {
+      "leg": 2,
+      "raceId": "2026-12-12_33_6",
+      "number": 7,
+      "name": "Global Girlpower",
+      "field": "odds",
+      "before": 98.48,
+      "after": 19.54
+    },
+    {
+      "leg": 2,
+      "raceId": "2026-12-12_33_6",
+      "number": 8,
+      "name": "Villiam Avenue",
+      "field": "pct",
+      "before": 18.58,
+      "after": 19.83
+    },
+    {
+      "leg": 2,
+      "raceId": "2026-12-12_33_6",
+      "number": 8,
+      "name": "Villiam Avenue",
+      "field": "odds",
+      "before": 9.37,
+      "after": 8.14
+    },
+    {
+      "leg": 2,
+      "raceId": "2026-12-12_33_6",
+      "number": 9,
+      "name": "Supercharged",
+      "field": "pct",
+      "before": 7.04,
+      "after": 7.73
+    },
+    {
+      "leg": 2,
+      "raceId": "2026-12-12_33_6",
+      "number": 9,
+      "name": "Supercharged",
+      "field": "odds",
+      "before": 5.57,
+      "after": 7.58
+    },
+    {
+      "leg": 2,
+      "raceId": "2026-12-12_33_6",
+      "number": 10,
+      "name": "Maserati Salt",
+      "field": "pct",
+      "before": 2.67,
+      "after": 1.45
+    },
+    {
+      "leg": 2,
+      "raceId": "2026-12-12_33_6",
+      "number": 10,
+      "name": "Maserati Salt",
+      "field": "odds",
+      "before": 19.55,
+      "after": 15.18
+    },
+    {
+      "leg": 2,
+      "raceId": "2026-12-12_33_6",
+      "number": 11,
+      "name": "Urgent Beat",
+      "field": "pct",
+      "before": 0.69,
+      "after": 0.4
+    },
+    {
+      "leg": 2,
+      "raceId": "2026-12-12_33_6",
+      "number": 11,
+      "name": "Urgent Beat",
+      "field": "odds",
+      "before": 16.71,
+      "after": 26.52
+    },
+    {
+      "leg": 2,
+      "raceId": "2026-12-12_33_6",
+      "number": 12,
+      "name": "Moni Debbi",
+      "field": "pct",
+      "before": 1.78,
+      "after": 1.17
+    },
+    {
+      "leg": 2,
+      "raceId": "2026-12-12_33_6",
+      "number": 12,
+      "name": "Moni Debbi",
+      "field": "odds",
+      "before": 98.48,
+      "after": 64.67
+    },
+    {
+      "leg": 3,
+      "raceId": "2026-12-12_33_7",
+      "number": 1,
+      "name": "Vejmo Märta",
+      "field": "pct",
+      "before": 7.92,
+      "after": 7.59
+    },
+    {
+      "leg": 3,
+      "raceId": "2026-12-12_33_7",
+      "number": 1,
+      "name": "Vejmo Märta",
+      "field": "odds",
+      "before": 38.56,
+      "after": 17.75
+    },
+    {
+      "leg": 3,
+      "raceId": "2026-12-12_33_7",
+      "number": 2,
+      "name": "Fjellkos Borka",
+      "field": "pct",
+      "before": 0.94,
+      "after": 0.8
+    },
+    {
+      "leg": 3,
+      "raceId": "2026-12-12_33_7",
+      "number": 2,
+      "name": "Fjellkos Borka",
+      "field": "odds",
+      "before": 13.53,
+      "after": 27.15
+    },
+    {
+      "leg": 3,
+      "raceId": "2026-12-12_33_7",
+      "number": 3,
+      "name": "Lille Rose G.L.",
+      "field": "pct",
+      "before": 1.83,
+      "after": 2.38
+    },
+    {
+      "leg": 3,
+      "raceId": "2026-12-12_33_7",
+      "number": 3,
+      "name": "Lille Rose G.L.",
+      "field": "odds",
+      "before": 19.27,
+      "after": 15.31
+    },
+    {
+      "leg": 3,
+      "raceId": "2026-12-12_33_7",
+      "number": 4,
+      "name": "Mynta V.S.",
+      "field": "pct",
+      "before": 1.81,
+      "after": 1.78
+    },
+    {
+      "leg": 3,
+      "raceId": "2026-12-12_33_7",
+      "number": 4,
+      "name": "Mynta V.S.",
+      "field": "odds",
+      "before": 8.34,
+      "after": 22.8
+    },
+    {
+      "leg": 3,
+      "raceId": "2026-12-12_33_7",
+      "number": 5,
+      "name": "Hög Decibel",
+      "field": "pct",
+      "before": 6.34,
+      "after": 8.42
+    },
+    {
+      "leg": 3,
+      "raceId": "2026-12-12_33_7",
+      "number": 5,
+      "name": "Hög Decibel",
+      "field": "odds",
+      "before": 7.42,
+      "after": 4.59
+    },
+    {
+      "leg": 3,
+      "raceId": "2026-12-12_33_7",
+      "number": 6,
+      "name": "Pave Faksa T.M.",
+      "field": "pct",
+      "before": 0.39,
+      "after": 0.26
+    },
+    {
+      "leg": 3,
+      "raceId": "2026-12-12_33_7",
+      "number": 6,
+      "name": "Pave Faksa T.M.",
+      "field": "odds",
+      "before": 41.35,
+      "after": null
+    },
+    {
+      "leg": 3,
+      "raceId": "2026-12-12_33_7",
+      "number": 6,
+      "name": "Pave Faksa T.M.",
+      "field": "oddsCapped",
+      "before": false,
+      "after": true
+    },
+    {
+      "leg": 3,
+      "raceId": "2026-12-12_33_7",
+      "number": 7,
+      "name": "LanglandsBallerina",
+      "field": "pct",
+      "before": 2.59,
+      "after": 2.46
+    },
+    {
+      "leg": 3,
+      "raceId": "2026-12-12_33_7",
+      "number": 7,
+      "name": "LanglandsBallerina",
+      "field": "odds",
+      "before": 11.02,
+      "after": 24.15
+    },
+    {
+      "leg": 3,
+      "raceId": "2026-12-12_33_7",
+      "number": 8,
+      "name": "Sjö Kosa",
+      "field": "pct",
+      "before": 0.91,
+      "after": 1.06
+    },
+    {
+      "leg": 3,
+      "raceId": "2026-12-12_33_7",
+      "number": 8,
+      "name": "Sjö Kosa",
+      "field": "odds",
+      "before": 16.85,
+      "after": 27.0
+    },
+    {
+      "leg": 3,
+      "raceId": "2026-12-12_33_7",
+      "number": 9,
+      "name": "Brenne Olivia",
+      "field": "pct",
+      "before": 55.18,
+      "after": 51.29
+    },
+    {
+      "leg": 3,
+      "raceId": "2026-12-12_33_7",
+      "number": 9,
+      "name": "Brenne Olivia",
+      "field": "odds",
+      "before": 2.64,
+      "after": 2.54
+    },
+    {
+      "leg": 3,
+      "raceId": "2026-12-12_33_7",
+      "number": 10,
+      "name": "Tiras Perla",
+      "field": "pct",
+      "before": 1.08,
+      "after": 1.39
+    },
+    {
+      "leg": 3,
+      "raceId": "2026-12-12_33_7",
+      "number": 10,
+      "name": "Tiras Perla",
+      "field": "odds",
+      "before": 15.2,
+      "after": 31.35
+    },
+    {
+      "leg": 3,
+      "raceId": "2026-12-12_33_7",
+      "number": 11,
+      "name": "Guli Stina",
+      "field": "pct",
+      "before": 2.43,
+      "after": 2.1
+    },
+    {
+      "leg": 3,
+      "raceId": "2026-12-12_33_7",
+      "number": 11,
+      "name": "Guli Stina",
+      "field": "odds",
+      "before": 12.15,
+      "after": 17.54
+    },
+    {
+      "leg": 3,
+      "raceId": "2026-12-12_33_7",
+      "number": 12,
+      "name": "Åse Fryd",
+      "field": "pct",
+      "before": 0.74,
+      "after": 0.85
+    },
+    {
+      "leg": 3,
+      "raceId": "2026-12-12_33_7",
+      "number": 12,
+      "name": "Åse Fryd",
+      "field": "odds",
+      "before": 40.68,
+      "after": 60.18
+    },
+    {
+      "leg": 3,
+      "raceId": "2026-12-12_33_7",
+      "number": 13,
+      "name": "Jonases Ninja",
+      "field": "pct",
+      "before": 0.37,
+      "after": 0.43
+    },
+    {
+      "leg": 3,
+      "raceId": "2026-12-12_33_7",
+      "number": 13,
+      "name": "Jonases Ninja",
+      "field": "odds",
+      "before": null,
+      "after": 16.3
+    },
+    {
+      "leg": 3,
+      "raceId": "2026-12-12_33_7",
+      "number": 13,
+      "name": "Jonases Ninja",
+      "field": "oddsCapped",
+      "before": true,
+      "after": false
+    },
+    {
+      "leg": 3,
+      "raceId": "2026-12-12_33_7",
+      "number": 14,
+      "name": "Tekno Tana",
+      "field": "pct",
+      "before": 16.7,
+      "after": 18.34
+    },
+    {
+      "leg": 3,
+      "raceId": "2026-12-12_33_7",
+      "number": 14,
+      "name": "Tekno Tana",
+      "field": "odds",
+      "before": 39.14,
+      "after": 13.45
+    },
+    {
+      "leg": 3,
+      "raceId": "2026-12-12_33_7",
+      "number": 15,
+      "name": "Ethel",
+      "field": "pct",
+      "before": 0.78,
+      "after": 0.85
+    },
+    {
+      "leg": 3,
+      "raceId": "2026-12-12_33_7",
+      "number": 15,
+      "name": "Ethel",
+      "field": "odds",
+      "before": 75.42,
+      "after": 28.5
+    },
+    {
+      "leg": 4,
+      "raceId": "2026-12-12_33_8",
+      "number": 1,
+      "name": "Teaberry",
+      "field": "scratched",
+      "before": false,
+      "after": true
+    },
+    {
+      "leg": 4,
+      "raceId": "2026-12-12_33_8",
+      "number": 1,
+      "name": "Teaberry",
+      "field": "pct",
+      "before": 8.97,
+      "after": 3.57
+    },
+    {
+      "leg": 4,
+      "raceId": "2026-12-12_33_8",
+      "number": 1,
+      "name": "Teaberry",
+      "field": "odds",
+      "before": 11.39,
+      "after": null
+    },
+    {
+      "leg": 4,
+      "raceId": "2026-12-12_33_8",
+      "number": 2,
+      "name": "Lindendale's Iris",
+      "field": "pct",
+      "before": 0.59,
+      "after": 0.43
+    },
+    {
+      "leg": 4,
+      "raceId": "2026-12-12_33_8",
+      "number": 2,
+      "name": "Lindendale's Iris",
+      "field": "odds",
+      "before": null,
+      "after": 58.21
+    },
+    {
+      "leg": 4,
+      "raceId": "2026-12-12_33_8",
+      "number": 2,
+      "name": "Lindendale's Iris",
+      "field": "oddsCapped",
+      "before": true,
+      "after": false
+    },
+    {
+      "leg": 4,
+      "raceId": "2026-12-12_33_8",
+      "number": 3,
+      "name": "Långstrumpan",
+      "field": "odds",
+      "before": 4.49,
+      "after": 10.03
+    },
+    {
+      "leg": 4,
+      "raceId": "2026-12-12_33_8",
+      "number": 4,
+      "name": "Maniac Mom Sisu",
+      "field": "pct",
+      "before": 31.91,
+      "after": 36.07
+    },
+    {
+      "leg": 4,
+      "raceId": "2026-12-12_33_8",
+      "number": 4,
+      "name": "Maniac Mom Sisu",
+      "field": "odds",
+      "before": 2.55,
+      "after": 3.24
+    },
+    {
+      "leg": 4,
+      "raceId": "2026-12-12_33_8",
+      "number": 5,
+      "name": "First Cookie Dream",
+      "field": "pct",
+      "before": 0.87,
+      "after": 0.73
+    },
+    {
+      "leg": 4,
+      "raceId": "2026-12-12_33_8",
+      "number": 5,
+      "name": "First Cookie Dream",
+      "field": "odds",
+      "before": 32.58,
+      "after": 65.2
+    },
+    {
+      "leg": 4,
+      "raceId": "2026-12-12_33_8",
+      "number": 6,
+      "name": "Endearing",
+      "field": "pct",
+      "before": 2.15,
+      "after": 3.29
+    },
+    {
+      "leg": 4,
+      "raceId": "2026-12-12_33_8",
+      "number": 6,
+      "name": "Endearing",
+      "field": "odds",
+      "before": 38.0,
+      "after": 4.93
+    },
+    {
+      "leg": 4,
+      "raceId": "2026-12-12_33_8",
+      "number": 7,
+      "name": "Go Girl Trot",
+      "field": "pct",
+      "before": 0.95,
+      "after": 0.82
+    },
+    {
+      "leg": 4,
+      "raceId": "2026-12-12_33_8",
+      "number": 7,
+      "name": "Go Girl Trot",
+      "field": "odds",
+      "before": 41.82,
+      "after": 59.92
+    },
+    {
+      "leg": 4,
+      "raceId": "2026-12-12_33_8",
+      "number": 8,
+      "name": "Vamos",
+      "field": "pct",
+      "before": 0.44,
+      "after": 0.4
+    },
+    {
+      "leg": 4,
+      "raceId": "2026-12-12_33_8",
+      "number": 8,
+      "name": "Vamos",
+      "field": "odds",
+      "before": null,
+      "after": 58.21
+    },
+    {
+      "leg": 4,
+      "raceId": "2026-12-12_33_8",
+      "number": 8,
+      "name": "Vamos",
+      "field": "oddsCapped",
+      "before": true,
+      "after": false
+    },
+    {
+      "leg": 4,
+      "raceId": "2026-12-12_33_8",
+      "number": 9,
+      "name": "Stylish Jog",
+      "field": "pct",
+      "before": 0.49,
+      "after": 0.6
+    },
+    {
+      "leg": 4,
+      "raceId": "2026-12-12_33_8",
+      "number": 9,
+      "name": "Stylish Jog",
+      "field": "odds",
+      "before": null,
+      "after": 74.17
+    },
+    {
+      "leg": 4,
+      "raceId": "2026-12-12_33_8",
+      "number": 9,
+      "name": "Stylish Jog",
+      "field": "oddsCapped",
+      "before": true,
+      "after": false
+    },
+    {
+      "leg": 4,
+      "raceId": "2026-12-12_33_8",
+      "number": 10,
+      "name": "Tracy Tribut",
+      "field": "pct",
+      "before": 6.09,
+      "after": 5.91
+    },
+    {
+      "leg": 4,
+      "raceId": "2026-12-12_33_8",
+      "number": 10,
+      "name": "Tracy Tribut",
+      "field": "odds",
+      "before": null,
+      "after": 14.13
+    },
+    {
+      "leg": 4,
+      "raceId": "2026-12-12_33_8",
+      "number": 10,
+      "name": "Tracy Tribut",
+      "field": "oddsCapped",
+      "before": true,
+      "after": false
+    },
+    {
+      "leg": 4,
+      "raceId": "2026-12-12_33_8",
+      "number": 11,
+      "name": "Ziva Bris",
+      "field": "pct",
+      "before": 2.87,
+      "after": 2.67
+    },
+    {
+      "leg": 4,
+      "raceId": "2026-12-12_33_8",
+      "number": 11,
+      "name": "Ziva Bris",
+      "field": "odds",
+      "before": 21.3,
+      "after": 18.06
+    },
+    {
+      "leg": 4,
+      "raceId": "2026-12-12_33_8",
+      "number": 12,
+      "name": "Virtual Reality",
+      "field": "pct",
+      "before": 1.16,
+      "after": 1.52
+    },
+    {
+      "leg": 4,
+      "raceId": "2026-12-12_33_8",
+      "number": 12,
+      "name": "Virtual Reality",
+      "field": "odds",
+      "before": 41.82,
+      "after": 30.37
+    },
+    {
+      "leg": 4,
+      "raceId": "2026-12-12_33_8",
+      "number": 13,
+      "name": "O.P.'s Katrin",
+      "field": "pct",
+      "before": 10.91,
+      "after": 11.05
+    },
+    {
+      "leg": 4,
+      "raceId": "2026-12-12_33_8",
+      "number": 13,
+      "name": "O.P.'s Katrin",
+      "field": "odds",
+      "before": 4.23,
+      "after": 9.4
+    },
+    {
+      "leg": 4,
+      "raceId": "2026-12-12_33_8",
+      "number": 14,
+      "name": "Sparkling Power",
+      "field": "pct",
+      "before": 21.75,
+      "after": 19.33
+    },
+    {
+      "leg": 4,
+      "raceId": "2026-12-12_33_8",
+      "number": 14,
+      "name": "Sparkling Power",
+      "field": "odds",
+      "before": 26.95,
+      "after": 9.62
+    },
+    {
+      "leg": 4,
+      "raceId": "2026-12-12_33_8",
+      "number": 15,
+      "name": "Adora Liss",
+      "field": "pct",
+      "before": 6.0,
+      "after": 8.75
+    },
+    {
+      "leg": 4,
+      "raceId": "2026-12-12_33_8",
+      "number": 15,
+      "name": "Adora Liss",
+      "field": "odds",
+      "before": 29.46,
+      "after": 8.51
+    },
+    {
+      "leg": 5,
+      "raceId": "2026-12-12_33_9",
+      "number": 1,
+      "name": "Nico Silver",
+      "field": "pct",
+      "before": 1.72,
+      "after": 1.62
+    },
+    {
+      "leg": 5,
+      "raceId": "2026-12-12_33_9",
+      "number": 1,
+      "name": "Nico Silver",
+      "field": "odds",
+      "before": 13.73,
+      "after": 15.15
+    },
+    {
+      "leg": 5,
+      "raceId": "2026-12-12_33_9",
+      "number": 2,
+      "name": "Shivers",
+      "field": "pct",
+      "before": 0.35,
+      "after": 0.25
+    },
+    {
+      "leg": 5,
+      "raceId": "2026-12-12_33_9",
+      "number": 2,
+      "name": "Shivers",
+      "field": "odds",
+      "before": 57.06,
+      "after": 45.01
+    },
+    {
+      "leg": 5,
+      "raceId": "2026-12-12_33_9",
+      "number": 3,
+      "name": "True Eagle",
+      "field": "pct",
+      "before": 4.01,
+      "after": 6.29
+    },
+    {
+      "leg": 5,
+      "raceId": "2026-12-12_33_9",
+      "number": 3,
+      "name": "True Eagle",
+      "field": "odds",
+      "before": 15.38,
+      "after": 15.01
+    },
+    {
+      "leg": 5,
+      "raceId": "2026-12-12_33_9",
+      "number": 4,
+      "name": "Tangelo Lane",
+      "field": "pct",
+      "before": 60.38,
+      "after": 60.52
+    },
+    {
+      "leg": 5,
+      "raceId": "2026-12-12_33_9",
+      "number": 5,
+      "name": "Tiamo Dejavu",
+      "field": "pct",
+      "before": 1.46,
+      "after": 0.87
+    },
+    {
+      "leg": 5,
+      "raceId": "2026-12-12_33_9",
+      "number": 5,
+      "name": "Tiamo Dejavu",
+      "field": "odds",
+      "before": 42.3,
+      "after": 37.06
+    },
+    {
+      "leg": 5,
+      "raceId": "2026-12-12_33_9",
+      "number": 6,
+      "name": "Bransbys Saga",
+      "field": "pct",
+      "before": 0.88,
+      "after": 0.8
+    },
+    {
+      "leg": 5,
+      "raceId": "2026-12-12_33_9",
+      "number": 6,
+      "name": "Bransbys Saga",
+      "field": "odds",
+      "before": 17.39,
+      "after": 18.53
+    },
+    {
+      "leg": 5,
+      "raceId": "2026-12-12_33_9",
+      "number": 7,
+      "name": "Clover Club",
+      "field": "pct",
+      "before": 14.43,
+      "after": 13.39
+    },
+    {
+      "leg": 5,
+      "raceId": "2026-12-12_33_9",
+      "number": 7,
+      "name": "Clover Club",
+      "field": "odds",
+      "before": 4.79,
+      "after": 5.72
+    },
+    {
+      "leg": 5,
+      "raceId": "2026-12-12_33_9",
+      "number": 8,
+      "name": "Philip La Roque",
+      "field": "odds",
+      "before": 15.11,
+      "after": 14.37
+    },
+    {
+      "leg": 5,
+      "raceId": "2026-12-12_33_9",
+      "number": 9,
+      "name": "Maxim af Djupmyra",
+      "field": "pct",
+      "before": 1.31,
+      "after": 1.47
+    },
+    {
+      "leg": 5,
+      "raceId": "2026-12-12_33_9",
+      "number": 9,
+      "name": "Maxim af Djupmyra",
+      "field": "odds",
+      "before": 25.72,
+      "after": 6.59
+    },
+    {
+      "leg": 5,
+      "raceId": "2026-12-12_33_9",
+      "number": 10,
+      "name": "Staro Timo",
+      "field": "pct",
+      "before": 1.54,
+      "after": 1.34
+    },
+    {
+      "leg": 5,
+      "raceId": "2026-12-12_33_9",
+      "number": 10,
+      "name": "Staro Timo",
+      "field": "odds",
+      "before": 32.78,
+      "after": 22.68
+    },
+    {
+      "leg": 5,
+      "raceId": "2026-12-12_33_9",
+      "number": 11,
+      "name": "Plenty Coups",
+      "field": "pct",
+      "before": 0.46,
+      "after": 0.53
+    },
+    {
+      "leg": 5,
+      "raceId": "2026-12-12_33_9",
+      "number": 11,
+      "name": "Plenty Coups",
+      "field": "odds",
+      "before": 46.02,
+      "after": 41.49
+    },
+    {
+      "leg": 5,
+      "raceId": "2026-12-12_33_9",
+      "number": 12,
+      "name": "I'm a Bad Boy",
+      "field": "scratched",
+      "before": false,
+      "after": true
+    },
+    {
+      "leg": 5,
+      "raceId": "2026-12-12_33_9",
+      "number": 12,
+      "name": "I'm a Bad Boy",
+      "field": "pct",
+      "before": 1.24,
+      "after": 0.68
+    },
+    {
+      "leg": 5,
+      "raceId": "2026-12-12_33_9",
+      "number": 12,
+      "name": "I'm a Bad Boy",
+      "field": "odds",
+      "before": 10.07,
+      "after": null
+    },
+    {
+      "leg": 6,
+      "raceId": "2026-12-12_33_10",
+      "number": 1,
+      "name": "Evergreen Bar",
+      "field": "pct",
+      "before": 0.8,
+      "after": 0.73
+    },
+    {
+      "leg": 6,
+      "raceId": "2026-12-12_33_10",
+      "number": 1,
+      "name": "Evergreen Bar",
+      "field": "odds",
+      "before": 27.9,
+      "after": 35.01
+    },
+    {
+      "leg": 6,
+      "raceId": "2026-12-12_33_10",
+      "number": 2,
+      "name": "Lots of Fun Sisu",
+      "field": "pct",
+      "before": 33.8,
+      "after": 28.6
+    },
+    {
+      "leg": 6,
+      "raceId": "2026-12-12_33_10",
+      "number": 2,
+      "name": "Lots of Fun Sisu",
+      "field": "odds",
+      "before": 2.83,
+      "after": 4.4
+    },
+    {
+      "leg": 6,
+      "raceId": "2026-12-12_33_10",
+      "number": 3,
+      "name": "Staro Roseway",
+      "field": "scratched",
+      "before": false,
+      "after": true
+    },
+    {
+      "leg": 6,
+      "raceId": "2026-12-12_33_10",
+      "number": 3,
+      "name": "Staro Roseway",
+      "field": "pct",
+      "before": 0.54,
+      "after": 0.22
+    },
+    {
+      "leg": 6,
+      "raceId": "2026-12-12_33_10",
+      "number": 3,
+      "name": "Staro Roseway",
+      "field": "oddsCapped",
+      "before": true,
+      "after": false
+    },
+    {
+      "leg": 6,
+      "raceId": "2026-12-12_33_10",
+      "number": 4,
+      "name": "Evita Jacase",
+      "field": "pct",
+      "before": 0.79,
+      "after": 0.69
+    },
+    {
+      "leg": 6,
+      "raceId": "2026-12-12_33_10",
+      "number": 5,
+      "name": "Mago Launcher",
+      "field": "pct",
+      "before": 3.47,
+      "after": 3.74
+    },
+    {
+      "leg": 6,
+      "raceId": "2026-12-12_33_10",
+      "number": 5,
+      "name": "Mago Launcher",
+      "field": "odds",
+      "before": 19.19,
+      "after": 11.23
+    },
+    {
+      "leg": 6,
+      "raceId": "2026-12-12_33_10",
+      "number": 6,
+      "name": "Sighni Burge",
+      "field": "pct",
+      "before": 0.96,
+      "after": 0.66
+    },
+    {
+      "leg": 6,
+      "raceId": "2026-12-12_33_10",
+      "number": 6,
+      "name": "Sighni Burge",
+      "field": "odds",
+      "before": 33.64,
+      "after": 32.55
+    },
+    {
+      "leg": 6,
+      "raceId": "2026-12-12_33_10",
+      "number": 7,
+      "name": "Pure Atlas",
+      "field": "pct",
+      "before": 5.97,
+      "after": 7.44
+    },
+    {
+      "leg": 6,
+      "raceId": "2026-12-12_33_10",
+      "number": 7,
+      "name": "Pure Atlas",
+      "field": "odds",
+      "before": 12.41,
+      "after": 8.99
+    },
+    {
+      "leg": 6,
+      "raceId": "2026-12-12_33_10",
+      "number": 8,
+      "name": "Västerbo Tramp",
+      "field": "pct",
+      "before": 4.12,
+      "after": 3.34
+    },
+    {
+      "leg": 6,
+      "raceId": "2026-12-12_33_10",
+      "number": 8,
+      "name": "Västerbo Tramp",
+      "field": "odds",
+      "before": 9.23,
+      "after": 11.61
+    },
+    {
+      "leg": 6,
+      "raceId": "2026-12-12_33_10",
+      "number": 9,
+      "name": "Bank Angel",
+      "field": "pct",
+      "before": 0.59,
+      "after": 0.42
+    },
+    {
+      "leg": 6,
+      "raceId": "2026-12-12_33_10",
+      "number": 9,
+      "name": "Bank Angel",
+      "field": "odds",
+      "before": 26.01,
+      "after": 18.24
+    },
+    {
+      "leg": 6,
+      "raceId": "2026-12-12_33_10",
+      "number": 10,
+      "name": "GooGoo Fairytale",
+      "field": "pct",
+      "before": 36.84,
+      "after": 41.83
+    },
+    {
+      "leg": 6,
+      "raceId": "2026-12-12_33_10",
+      "number": 10,
+      "name": "GooGoo Fairytale",
+      "field": "odds",
+      "before": 2.75,
+      "after": 3.11
+    },
+    {
+      "leg": 6,
+      "raceId": "2026-12-12_33_10",
+      "number": 11,
+      "name": "Bettle Hanover",
+      "field": "pct",
+      "before": 2.4,
+      "after": 2.23
+    },
+    {
+      "leg": 6,
+      "raceId": "2026-12-12_33_10",
+      "number": 11,
+      "name": "Bettle Hanover",
+      "field": "odds",
+      "before": 64.0,
+      "after": 17.63
+    },
+    {
+      "leg": 6,
+      "raceId": "2026-12-12_33_10",
+      "number": 12,
+      "name": "S.G.Mistral",
+      "field": "pct",
+      "before": 9.72,
+      "after": 10.11
+    },
+    {
+      "leg": 6,
+      "raceId": "2026-12-12_33_10",
+      "number": 12,
+      "name": "S.G.Mistral",
+      "field": "odds",
+      "before": 10.77,
+      "after": 6.03
+    },
+    {
+      "leg": 7,
+      "raceId": "2026-12-12_33_11",
+      "number": 1,
+      "name": "One Big Bang",
+      "field": "pct",
+      "before": 1.27,
+      "after": 1.22
+    },
+    {
+      "leg": 7,
+      "raceId": "2026-12-12_33_11",
+      "number": 1,
+      "name": "One Big Bang",
+      "field": "odds",
+      "before": 12.63,
+      "after": 19.15
+    },
+    {
+      "leg": 7,
+      "raceId": "2026-12-12_33_11",
+      "number": 2,
+      "name": "Grand Eagle",
+      "field": "pct",
+      "before": 1.22,
+      "after": 1.27
+    },
+    {
+      "leg": 7,
+      "raceId": "2026-12-12_33_11",
+      "number": 2,
+      "name": "Grand Eagle",
+      "field": "odds",
+      "before": 11.27,
+      "after": 15.0
+    },
+    {
+      "leg": 7,
+      "raceId": "2026-12-12_33_11",
+      "number": 3,
+      "name": "Moss Wood",
+      "field": "pct",
+      "before": 0.54,
+      "after": 0.46
+    },
+    {
+      "leg": 7,
+      "raceId": "2026-12-12_33_11",
+      "number": 3,
+      "name": "Moss Wood",
+      "field": "odds",
+      "before": 41.06,
+      "after": 18.58
+    },
+    {
+      "leg": 7,
+      "raceId": "2026-12-12_33_11",
+      "number": 4,
+      "name": "Lion Sisu",
+      "field": "pct",
+      "before": 7.75,
+      "after": 6.22
+    },
+    {
+      "leg": 7,
+      "raceId": "2026-12-12_33_11",
+      "number": 4,
+      "name": "Lion Sisu",
+      "field": "odds",
+      "before": 16.62,
+      "after": 10.93
+    },
+    {
+      "leg": 7,
+      "raceId": "2026-12-12_33_11",
+      "number": 5,
+      "name": "B.G.Hafsa",
+      "field": "pct",
+      "before": 0.62,
+      "after": 0.46
+    },
+    {
+      "leg": 7,
+      "raceId": "2026-12-12_33_11",
+      "number": 5,
+      "name": "B.G.Hafsa",
+      "field": "odds",
+      "before": 7.51,
+      "after": 13.19
+    },
+    {
+      "leg": 7,
+      "raceId": "2026-12-12_33_11",
+      "number": 6,
+      "name": "In Your Time",
+      "field": "pct",
+      "before": 1.77,
+      "after": 1.68
+    },
+    {
+      "leg": 7,
+      "raceId": "2026-12-12_33_11",
+      "number": 6,
+      "name": "In Your Time",
+      "field": "odds",
+      "before": 68.44,
+      "after": 19.44
+    },
+    {
+      "leg": 7,
+      "raceId": "2026-12-12_33_11",
+      "number": 7,
+      "name": "The Little Plug",
+      "field": "pct",
+      "before": 29.63,
+      "after": 27.33
+    },
+    {
+      "leg": 7,
+      "raceId": "2026-12-12_33_11",
+      "number": 7,
+      "name": "The Little Plug",
+      "field": "odds",
+      "before": 7.77,
+      "after": 9.0
+    },
+    {
+      "leg": 7,
+      "raceId": "2026-12-12_33_11",
+      "number": 8,
+      "name": "Kocu Boko",
+      "field": "pct",
+      "before": 0.45,
+      "after": 0.39
+    },
+    {
+      "leg": 7,
+      "raceId": "2026-12-12_33_11",
+      "number": 8,
+      "name": "Kocu Boko",
+      "field": "odds",
+      "before": 82.12,
+      "after": 55.85
+    },
+    {
+      "leg": 7,
+      "raceId": "2026-12-12_33_11",
+      "number": 9,
+      "name": "Readly Winner",
+      "field": "pct",
+      "before": 14.36,
+      "after": 16.82
+    },
+    {
+      "leg": 7,
+      "raceId": "2026-12-12_33_11",
+      "number": 9,
+      "name": "Readly Winner",
+      "field": "odds",
+      "before": 7.82,
+      "after": 6.51
+    },
+    {
+      "leg": 7,
+      "raceId": "2026-12-12_33_11",
+      "number": 10,
+      "name": "Global Education",
+      "field": "pct",
+      "before": 2.41,
+      "after": 4.0
+    },
+    {
+      "leg": 7,
+      "raceId": "2026-12-12_33_11",
+      "number": 10,
+      "name": "Global Education",
+      "field": "odds",
+      "before": 19.18,
+      "after": 14.11
+    },
+    {
+      "leg": 7,
+      "raceId": "2026-12-12_33_11",
+      "number": 11,
+      "name": "Perfect Harmony",
+      "field": "pct",
+      "before": 0.25,
+      "after": 0.23
+    },
+    {
+      "leg": 7,
+      "raceId": "2026-12-12_33_11",
+      "number": 11,
+      "name": "Perfect Harmony",
+      "field": "odds",
+      "before": 16.47,
+      "after": 27.24
+    },
+    {
+      "leg": 7,
+      "raceId": "2026-12-12_33_11",
+      "number": 12,
+      "name": "Rock Solid",
+      "field": "pct",
+      "before": 11.34,
+      "after": 12.91
+    },
+    {
+      "leg": 7,
+      "raceId": "2026-12-12_33_11",
+      "number": 12,
+      "name": "Rock Solid",
+      "field": "odds",
+      "before": 10.59,
+      "after": 7.79
+    },
+    {
+      "leg": 7,
+      "raceId": "2026-12-12_33_11",
+      "number": 13,
+      "name": "Hercules Godiva",
+      "field": "pct",
+      "before": 3.46,
+      "after": 2.74
+    },
+    {
+      "leg": 7,
+      "raceId": "2026-12-12_33_11",
+      "number": 13,
+      "name": "Hercules Godiva",
+      "field": "odds",
+      "before": 82.12,
+      "after": 33.96
+    },
+    {
+      "leg": 7,
+      "raceId": "2026-12-12_33_11",
+      "number": 14,
+      "name": "Viking Lane",
+      "field": "pct",
+      "before": 0.68,
+      "after": 0.65
+    },
+    {
+      "leg": 7,
+      "raceId": "2026-12-12_33_11",
+      "number": 14,
+      "name": "Viking Lane",
+      "field": "odds",
+      "before": 15.85,
+      "after": 20.51
+    },
+    {
+      "leg": 7,
+      "raceId": "2026-12-12_33_11",
+      "number": 15,
+      "name": "Epsom As",
+      "field": "pct",
+      "before": 24.24,
+      "after": 23.63
+    },
+    {
+      "leg": 7,
+      "raceId": "2026-12-12_33_11",
+      "number": 15,
+      "name": "Epsom As",
+      "field": "odds",
+      "before": 4.42,
+      "after": 5.28
+    }
+  ],
+  "note": "Utrustning jämförs mellan två anmälningar, inte som verifierad ändring sedan hästens tidigare lopp. Null är okänt.",
+  "previousBatch": "20261210T190624Z",
+  "comparedAt": "2026-12-11T19:06:46.360137+00:00"
+}

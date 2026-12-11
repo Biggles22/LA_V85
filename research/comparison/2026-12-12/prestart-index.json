@@ -2,26 +2,26 @@
   "schemaVersion": 1,
   "roundId": "2026-12-12-ostersund",
   "gameId": "V75_2026-12-12_33_5",
-  "primaryBatch": "20261210T190624Z",
-  "snapshotId": "0a7fba3f30208d6044cbd505216cb8c5645078d4648068629b6c3be19940d2f5",
-  "sourceAt": "2026-12-10T19:19:30+01:00",
-  "selectedAt": "2026-12-10T19:07:21.350132+00:00",
-  "observedAt": "2026-12-10T19:06:39.906135+00:00",
+  "primaryBatch": "20261211T190525Z",
+  "snapshotId": "fb244e936b135311847a055475f5c22fccb8483f9b32229730c64e0a76aa4e4e",
+  "sourceAt": "2026-12-11T19:20:45+01:00",
+  "selectedAt": "2026-12-11T19:06:46.422991+00:00",
+  "observedAt": "2026-12-11T19:05:38.338359+00:00",
   "captureWindow": {
-    "startedAt": "2026-12-10T19:06:24.708097+00:00",
-    "finishedAt": "2026-12-10T19:07:21.350139+00:00"
+    "startedAt": "2026-12-11T19:05:25.801963+00:00",
+    "finishedAt": "2026-12-11T19:06:46.422998+00:00"
   },
   "files": {
-    "manifest": "20261210T190624Z/manifest.json",
-    "models": "20261210T190624Z/models.json",
-    "market": "20261210T190624Z/market.json",
-    "analysis": "20261210T190624Z/analysis.json",
-    "manualReview": "20261210T190624Z/manual-review.json",
-    "externalSources": "20261210T190624Z/external-sources.json",
-    "verification": "20261210T190624Z/verification.json",
-    "versions": "20261210T190624Z/versions.json"
+    "manifest": "20261211T190525Z/manifest.json",
+    "models": "20261211T190525Z/models.json",
+    "market": "20261211T190525Z/market.json",
+    "analysis": "20261211T190525Z/analysis.json",
+    "manualReview": "20261211T190525Z/manual-review.json",
+    "externalSources": "20261211T190525Z/external-sources.json",
+    "verification": "20261211T190525Z/verification.json",
+    "versions": "20261211T190525Z/versions.json"
   },
   "bettingDeadline": "2026-12-12T15:00:00+01:00",
-  "status": "THURSDAY_PRELIMINARY",
+  "status": "FRIDAY_PRELIMINARY",
   "note": "Inte den slutliga lördagsobservationen."
 }

@@ -41,7 +41,9 @@ def capture(data):
                         for row in rows[1:]:
                             if len(row)<=column:continue
                             n=re.match(r'\d+',row[0]);v=re.fullmatch(r'\d+(?:[,.]\d+)?',row[column])
-                            if n and v and int(n[0]) in known:indices.append((int(n[0]),float(v[0].replace(',','.'))))
+                            if n and v and int(n[0]) in known:
+                                if len(row)<2 or row[1].strip().casefold()!=known[int(n[0])]['name'].strip().casefold():raise ValueError('External horse name/number mismatch')
+                                indices.append((int(n[0]),float(v[0].replace(',','.'))))
                         indices.sort(key=lambda p:(-p[1],p[0]))
                         if len({n for n,v in indices})!=len(indices):raise ValueError('Duplicate index runner')
                         if len(indices)<4:continue
