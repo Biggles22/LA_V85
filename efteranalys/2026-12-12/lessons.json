@@ -1,0 +1,15 @@
+{
+  "publishedAt": "2026-12-12T21:01:59.147533+01:00",
+  "roundId": "2026-12-12-ostersund",
+  "source": "verified frozen comparison and official ATG result",
+  "observations": [
+    "Prioriterade skrällar gav 0/3, hela kvalificerade mängden 0/14. Urval och upptäckt följs separat.",
+    "Arbetsspikarna gav 1/2. Ekonomiskt utfall för spik och gardering redovisas per system.",
+    "Modellernas tillskott utanför marknadens topp tre redovisas med race-ID och separat kumulativ statistik."
+  ],
+  "followUp": [
+    "Pröva prioritering och fullständig spikgranskning på kommande frysta omgångar.",
+    "Behåll den redan beslutade skrällregelns utfall och nämnare synliga under fortsatt utvärdering.",
+    "Registrera captureWindow.finishedAt efter sista externa hämtningen i framtida frysningar."
+  ]
+}

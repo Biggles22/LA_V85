@@ -1,0 +1,61 @@
+{
+  "verifiedAt": "2026-12-12T21:01:59.147533+01:00",
+  "status": "verified",
+  "gameId": "V75_2026-12-12_33_5",
+  "roundId": "2026-12-12-ostersund",
+  "prestartIndex": "research/comparison/2026-12-12/prestart-index.json",
+  "primaryBatch": "20261212T110333Z",
+  "manifestVerified": true,
+  "manifestFiles": 22,
+  "officialSha256": "7b70d02578919e244507ba0ec966596c1eeb80942d3397ff48a244760e4d113e",
+  "officialSourceAt": "2026-12-12 17:40:15",
+  "racesVerified": 7,
+  "payoutComplete": true,
+  "deadHeats": 0,
+  "lateScratchCount": 2,
+  "independentRaceEvidence": [
+    {
+      "sourceUrl": "https://www.atg.se/services/racinginfo/v1/api/races/2026-12-12_33_5/extended",
+      "capturedAt": "2026-12-12T21:01:48.138285+01:00",
+      "sha256": "ea9b8d60e3847231271386cde18e0f52dcab648f34f9ee796345407eb00794b3",
+      "savedAs": "official-2026-12-12_33_5.json.gz"
+    },
+    {
+      "sourceUrl": "https://www.atg.se/services/racinginfo/v1/api/races/2026-12-12_33_6/extended",
+      "capturedAt": "2026-12-12T21:01:48.769180+01:00",
+      "sha256": "e112a2341872f6f4411eb917961038e1e30ddf2fd82951a2ed4336e0b6ef29b6",
+      "savedAs": "official-2026-12-12_33_6.json.gz"
+    },
+    {
+      "sourceUrl": "https://www.atg.se/services/racinginfo/v1/api/races/2026-12-12_33_7/extended",
+      "capturedAt": "2026-12-12T21:01:48.065061+01:00",
+      "sha256": "29ab77dcc8971b470d6e67c69aec2b56fb1f45c7433f94d36541e9d53377ccd2",
+      "savedAs": "official-2026-12-12_33_7.json.gz"
+    },
+    {
+      "sourceUrl": "https://www.atg.se/services/racinginfo/v1/api/races/2026-12-12_33_8/extended",
+      "capturedAt": "2026-12-12T21:01:52.972902+01:00",
+      "sha256": "feac3ed5ad97fd366295570a8740337488b6c7489d31fd2714da270c6ba14325",
+      "savedAs": "official-2026-12-12_33_8.json.gz"
+    },
+    {
+      "sourceUrl": "https://www.atg.se/services/racinginfo/v1/api/races/2026-12-12_33_9/extended",
+      "capturedAt": "2026-12-12T21:01:53.239526+01:00",
+      "sha256": "a49973632bd4ac3b716d932462ca9d0965da4e5fffe016a66cd67fe083b455e3",
+      "savedAs": "official-2026-12-12_33_9.json.gz"
+    },
+    {
+      "sourceUrl": "https://www.atg.se/services/racinginfo/v1/api/races/2026-12-12_33_10/extended",
+      "capturedAt": "2026-12-12T21:01:59.107379+01:00",
+      "sha256": "27e5ea91f21a1cd4247d7ab97fda18ca7367b12cc79808697df66d8c5c101854",
+      "savedAs": "official-2026-12-12_33_10.json.gz"
+    },
+    {
+      "sourceUrl": "https://www.atg.se/services/racinginfo/v1/api/races/2026-12-12_33_11/extended",
+      "capturedAt": "2026-12-12T21:01:57.716907+01:00",
+      "sha256": "4054560f8030242632066085b5030887e34ad418694abceb0c6d878e883598a7",
+      "savedAs": "official-2026-12-12_33_11.json.gz"
+    }
+  ],
+  "prestartTimingNote": "Samtliga förhandsfiler, externa fångster och publiceringscommit föregår spelstopp. Observationsfönstret redovisas med verkliga capture-tider."
+}

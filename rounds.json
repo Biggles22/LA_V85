@@ -7,11 +7,12 @@
       "track": "Östersund",
       "gameType": "V75",
       "legs": 7,
-      "status": "upcoming",
+      "status": "completed",
       "data": "rounds/2026-12-12-ostersund/data.json",
       "analysis": "rounds/2026-12-12-ostersund/analysis.json",
       "overview": "uppdateringar/2026-12-12/",
-      "sourceUrl": "https://www.atg.se/spel/2026-12-12/V75/ostersund"
+      "sourceUrl": "https://www.atg.se/spel/2026-12-12/V75/ostersund",
+      "review": "efteranalys/2026-12-12/"
     },
     {
       "id": "2026-12-05-aby",
