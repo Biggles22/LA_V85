@@ -2,26 +2,26 @@
   "schemaVersion": 1,
   "roundId": "2026-12-12-ostersund",
   "gameId": "V75_2026-12-12_33_5",
-  "primaryBatch": "20261211T190525Z",
-  "snapshotId": "fb244e936b135311847a055475f5c22fccb8483f9b32229730c64e0a76aa4e4e",
-  "sourceAt": "2026-12-11T19:20:45+01:00",
-  "selectedAt": "2026-12-11T19:06:46.422991+00:00",
-  "observedAt": "2026-12-11T19:05:38.338359+00:00",
+  "bettingDeadline": "2026-12-12T15:00:00+01:00",
+  "primaryBatch": "20261212T110333Z",
+  "selectedAt": "2026-12-12T12:06:08.760053+01:00",
+  "snapshotId": "ad1ef129f8b76bfdcf4f453cb0484896977d415e9ba857deb3501f5ddc00a08d",
+  "observedAt": "2026-12-12T11:03:52.865496+00:00",
+  "sourceAt": "2026-12-12T11:59:45+01:00",
+  "status": "SATURDAY_FINAL_PRESTART",
   "captureWindow": {
-    "startedAt": "2026-12-11T19:05:25.801963+00:00",
-    "finishedAt": "2026-12-11T19:06:46.422998+00:00"
+    "startedAt": "2026-12-12T12:02:29.269977+01:00",
+    "finishedAt": "2026-12-12T12:05:12.614690+01:00"
   },
   "files": {
-    "manifest": "20261211T190525Z/manifest.json",
-    "models": "20261211T190525Z/models.json",
-    "market": "20261211T190525Z/market.json",
-    "analysis": "20261211T190525Z/analysis.json",
-    "manualReview": "20261211T190525Z/manual-review.json",
-    "externalSources": "20261211T190525Z/external-sources.json",
-    "verification": "20261211T190525Z/verification.json",
-    "versions": "20261211T190525Z/versions.json"
+    "manifest": "20261212T110333Z/manifest.json",
+    "analysis": "20261212T110333Z/analysis.json",
+    "manualReview": "20261212T110333Z/manual-review.json",
+    "market": "20261212T110333Z/market.json",
+    "models": "20261212T110333Z/models.json",
+    "externalSources": "20261212T110333Z/external-sources.json",
+    "verification": "20261212T110333Z/verification.json",
+    "versions": "20261212T110333Z/versions.json"
   },
-  "bettingDeadline": "2026-12-12T15:00:00+01:00",
-  "status": "FRIDAY_PRELIMINARY",
-  "note": "Inte den slutliga lördagsobservationen."
+  "note": "Primär lördagsfrysning före verifierat spelstopp. Torsdags- och fredagsbatcher är bevarade."
 }

@@ -3,8 +3,8 @@
   "kind": "CATBOOST_PRESTART_RANKING",
   "roundId": "2026-12-12-ostersund",
   "gameId": "V75_2026-12-12_33_5",
-  "snapshotId": "fb244e936b135311847a055475f5c22fccb8483f9b32229730c64e0a76aa4e4e",
-  "generatedAt": "2026-12-11T19:04:36.936487+00:00",
+  "snapshotId": "ad1ef129f8b76bfdcf4f453cb0484896977d415e9ba857deb3501f5ddc00a08d",
+  "generatedAt": "2026-12-12T11:03:33.514781+00:00",
   "model": "CatBoostClassifier",
   "parameters": {
     "iterations": 220,
@@ -5719,37 +5719,37 @@
     {
       "raceId": "2026-12-12_33_5",
       "sourceUrl": "https://www.atg.se/services/racinginfo/v1/api/races/2026-12-12_33_5/extended",
-      "sha256": "50ca10e28dd6cabef1954d8069c1068c07789795b0c4744cd962f964f85506f0"
+      "sha256": "5e279caf67b99745be1144ceb6e51f36b7d23a9c5c7a5637a8431fd1942771ea"
     },
     {
       "raceId": "2026-12-12_33_6",
       "sourceUrl": "https://www.atg.se/services/racinginfo/v1/api/races/2026-12-12_33_6/extended",
-      "sha256": "f9690db0267244e63f69fb514e39018a743e9ffaa706178e82b2475d54051c86"
+      "sha256": "5a5ebd7ba8ddab217921bc1ba2ce0de03c1bca855ab519fa8d9d3d22cff449ca"
     },
     {
       "raceId": "2026-12-12_33_7",
       "sourceUrl": "https://www.atg.se/services/racinginfo/v1/api/races/2026-12-12_33_7/extended",
-      "sha256": "d7a89d698cf6c12758b8f5edf2e43e9ec6db88a795b8692b60998b19e0fb31a6"
+      "sha256": "32a97d6aadfc5550471d4012c08fc777b96469fa5ec6cb6974904479ed96081f"
     },
     {
       "raceId": "2026-12-12_33_8",
       "sourceUrl": "https://www.atg.se/services/racinginfo/v1/api/races/2026-12-12_33_8/extended",
-      "sha256": "ab354ba84075af51b88402a984edf7d43229d1f3283ee00ddef795cd3f9a6b87"
+      "sha256": "5e99a5b664d77b5462c7a49ec3f7babe851ffb8610459ee0d1b3baa804c78e0c"
     },
     {
       "raceId": "2026-12-12_33_9",
       "sourceUrl": "https://www.atg.se/services/racinginfo/v1/api/races/2026-12-12_33_9/extended",
-      "sha256": "bd330e7a3f2dd5975f583796dd522ac3e2a8803419749638ddc498aee4fad9b9"
+      "sha256": "d881b758d666422c5e02cc9a3fd20a21ea2e64bae39b06b5e43f0c4cbd99fd8a"
     },
     {
       "raceId": "2026-12-12_33_10",
       "sourceUrl": "https://www.atg.se/services/racinginfo/v1/api/races/2026-12-12_33_10/extended",
-      "sha256": "463feb71aead863aafccc4a93a980e2447b179888b178af37de2ffb9f9fe91f2"
+      "sha256": "563652d38c070f196f3fb665d8a48a30c888ac87d308dd5217de10e6b0e431e0"
     },
     {
       "raceId": "2026-12-12_33_11",
       "sourceUrl": "https://www.atg.se/services/racinginfo/v1/api/races/2026-12-12_33_11/extended",
-      "sha256": "86eefd95298029d4f8365e3915a0b295e4969e08d157166c0f6b0b3f8f9257e9"
+      "sha256": "fd22e18e1cb6da9964ee34ef06ee99447bdd848fab37853b6dca146e894716ab"
     }
   ],
   "limitations": "Experimentell ranking från utvalda kompletta historiska lopp. Modellpoäng är inte kalibrerad vinstchans. Odds, streck, aktuellt resultat, hästnamn, kusk, tränare och karriärstatistik ingår inte som modellvariabler. Galoppvariabeln är avstängd för jämförbarhet med grundförsöket. Testet är retrospektivt och visar inte lönsamhet.",

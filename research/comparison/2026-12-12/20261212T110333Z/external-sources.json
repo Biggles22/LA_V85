@@ -1,0 +1,525 @@
+{
+  "gameId": "V75_2026-12-12_33_5",
+  "sources": [
+    {
+      "name": "Travia omgångsanalys",
+      "url": "https://travia.se/v75/ostersund-2026-12-12",
+      "capturedAt": "2026-12-12T11:04:53.883278+00:00",
+      "responseSha256": "134db189701a82e9d0f1a81166b6e15d444bffffd06c5b72497f08293917a5ff",
+      "status": "public_partial_unordered",
+      "publishedAt": null,
+      "highlights": [
+        {
+          "type": "outsider",
+          "leg": 4,
+          "number": 13,
+          "name": "O.P.'s Katrin"
+        },
+        {
+          "type": "overplayed",
+          "leg": 5,
+          "number": 4,
+          "name": "Tangelo Lane"
+        },
+        {
+          "type": "spike",
+          "leg": 6,
+          "number": 2,
+          "name": "Lots of Fun Sisu"
+        }
+      ],
+      "publicationTimeText": "Uppdaterad 12:03",
+      "strictOrderedTop3": false,
+      "note": "Offentliga höjdpunkter verifierade i webbkällan under körningen; A/B/C-grupper förblir oordnade."
+    },
+    {
+      "name": "Tipper Trav",
+      "url": "https://tippertrav.se/",
+      "capturedAt": "2026-12-12T11:05:02.895794+00:00",
+      "responseSha256": "603ca38f098008e404282c43c26682c9b1b6b76c268b9bb1221c0124b60aa8da",
+      "status": "public_numeric_index",
+      "publishedAt": null,
+      "races": [
+        {
+          "leg": 1,
+          "raceId": "2026-12-12_33_5",
+          "firstChoice": 8,
+          "top3": [
+            8,
+            10,
+            2
+          ],
+          "indices": [
+            {
+              "number": 8,
+              "index": 74.0
+            },
+            {
+              "number": 10,
+              "index": 52.0
+            },
+            {
+              "number": 2,
+              "index": 51.0
+            },
+            {
+              "number": 9,
+              "index": 40.0
+            },
+            {
+              "number": 4,
+              "index": 39.0
+            },
+            {
+              "number": 12,
+              "index": 30.0
+            },
+            {
+              "number": 7,
+              "index": 27.0
+            },
+            {
+              "number": 5,
+              "index": 26.0
+            },
+            {
+              "number": 1,
+              "index": 16.0
+            },
+            {
+              "number": 3,
+              "index": 10.0
+            },
+            {
+              "number": 11,
+              "index": 10.0
+            }
+          ],
+          "strictOrderedTop3Eligible": true
+        },
+        {
+          "leg": 2,
+          "raceId": "2026-12-12_33_6",
+          "firstChoice": 5,
+          "top3": [
+            5,
+            8,
+            6
+          ],
+          "indices": [
+            {
+              "number": 5,
+              "index": 76.0
+            },
+            {
+              "number": 8,
+              "index": 61.0
+            },
+            {
+              "number": 6,
+              "index": 40.0
+            },
+            {
+              "number": 1,
+              "index": 33.0
+            },
+            {
+              "number": 4,
+              "index": 31.0
+            },
+            {
+              "number": 9,
+              "index": 29.0
+            },
+            {
+              "number": 2,
+              "index": 22.0
+            },
+            {
+              "number": 7,
+              "index": 22.0
+            },
+            {
+              "number": 11,
+              "index": 20.0
+            },
+            {
+              "number": 10,
+              "index": 18.0
+            },
+            {
+              "number": 12,
+              "index": 16.0
+            },
+            {
+              "number": 3,
+              "index": 13.0
+            }
+          ],
+          "strictOrderedTop3Eligible": true
+        },
+        {
+          "leg": 3,
+          "raceId": "2026-12-12_33_7",
+          "firstChoice": 9,
+          "top3": [
+            9,
+            5,
+            14
+          ],
+          "indices": [
+            {
+              "number": 9,
+              "index": 74.0
+            },
+            {
+              "number": 5,
+              "index": 49.0
+            },
+            {
+              "number": 14,
+              "index": 45.0
+            },
+            {
+              "number": 10,
+              "index": 25.0
+            },
+            {
+              "number": 1,
+              "index": 22.0
+            },
+            {
+              "number": 3,
+              "index": 21.0
+            },
+            {
+              "number": 11,
+              "index": 21.0
+            },
+            {
+              "number": 7,
+              "index": 19.0
+            },
+            {
+              "number": 15,
+              "index": 19.0
+            },
+            {
+              "number": 12,
+              "index": 18.0
+            },
+            {
+              "number": 13,
+              "index": 18.0
+            },
+            {
+              "number": 4,
+              "index": 14.0
+            },
+            {
+              "number": 8,
+              "index": 14.0
+            },
+            {
+              "number": 6,
+              "index": 11.0
+            },
+            {
+              "number": 2,
+              "index": 10.0
+            }
+          ],
+          "strictOrderedTop3Eligible": true
+        },
+        {
+          "leg": 4,
+          "raceId": "2026-12-12_33_8",
+          "firstChoice": 4,
+          "top3": [
+            4,
+            15,
+            14
+          ],
+          "indices": [
+            {
+              "number": 4,
+              "index": 73.0
+            },
+            {
+              "number": 15,
+              "index": 40.0
+            },
+            {
+              "number": 14,
+              "index": 31.0
+            },
+            {
+              "number": 13,
+              "index": 27.0
+            },
+            {
+              "number": 6,
+              "index": 25.0
+            },
+            {
+              "number": 10,
+              "index": 25.0
+            },
+            {
+              "number": 3,
+              "index": 22.0
+            },
+            {
+              "number": 11,
+              "index": 19.0
+            },
+            {
+              "number": 9,
+              "index": 14.0
+            },
+            {
+              "number": 2,
+              "index": 13.0
+            },
+            {
+              "number": 12,
+              "index": 12.0
+            },
+            {
+              "number": 5,
+              "index": 10.0
+            },
+            {
+              "number": 7,
+              "index": 10.0
+            },
+            {
+              "number": 8,
+              "index": 8.0
+            }
+          ],
+          "strictOrderedTop3Eligible": true
+        },
+        {
+          "leg": 5,
+          "raceId": "2026-12-12_33_9",
+          "firstChoice": 4,
+          "top3": [
+            4,
+            7,
+            3
+          ],
+          "indices": [
+            {
+              "number": 4,
+              "index": 76.0
+            },
+            {
+              "number": 7,
+              "index": 37.0
+            },
+            {
+              "number": 3,
+              "index": 30.0
+            },
+            {
+              "number": 8,
+              "index": 29.0
+            },
+            {
+              "number": 9,
+              "index": 26.0
+            },
+            {
+              "number": 1,
+              "index": 21.0
+            },
+            {
+              "number": 10,
+              "index": 20.0
+            },
+            {
+              "number": 11,
+              "index": 19.0
+            },
+            {
+              "number": 6,
+              "index": 18.0
+            },
+            {
+              "number": 2,
+              "index": 17.0
+            },
+            {
+              "number": 5,
+              "index": 16.0
+            }
+          ],
+          "strictOrderedTop3Eligible": true
+        },
+        {
+          "leg": 6,
+          "raceId": "2026-12-12_33_10",
+          "firstChoice": 10,
+          "top3": [
+            10,
+            2,
+            7
+          ],
+          "indices": [
+            {
+              "number": 10,
+              "index": 78.0
+            },
+            {
+              "number": 2,
+              "index": 51.0
+            },
+            {
+              "number": 7,
+              "index": 42.0
+            },
+            {
+              "number": 12,
+              "index": 41.0
+            },
+            {
+              "number": 5,
+              "index": 32.0
+            },
+            {
+              "number": 8,
+              "index": 28.0
+            },
+            {
+              "number": 11,
+              "index": 25.0
+            },
+            {
+              "number": 6,
+              "index": 18.0
+            },
+            {
+              "number": 9,
+              "index": 17.0
+            },
+            {
+              "number": 4,
+              "index": 16.0
+            },
+            {
+              "number": 1,
+              "index": 14.0
+            }
+          ],
+          "strictOrderedTop3Eligible": true
+        },
+        {
+          "leg": 7,
+          "raceId": "2026-12-12_33_11",
+          "firstChoice": 12,
+          "top3": null,
+          "indices": [
+            {
+              "number": 12,
+              "index": 65.0
+            },
+            {
+              "number": 7,
+              "index": 63.0
+            },
+            {
+              "number": 15,
+              "index": 63.0
+            },
+            {
+              "number": 9,
+              "index": 57.0
+            },
+            {
+              "number": 10,
+              "index": 27.0
+            },
+            {
+              "number": 13,
+              "index": 21.0
+            },
+            {
+              "number": 4,
+              "index": 20.0
+            },
+            {
+              "number": 2,
+              "index": 19.0
+            },
+            {
+              "number": 6,
+              "index": 18.0
+            },
+            {
+              "number": 1,
+              "index": 16.0
+            },
+            {
+              "number": 14,
+              "index": 15.0
+            },
+            {
+              "number": 8,
+              "index": 11.0
+            },
+            {
+              "number": 3,
+              "index": 10.0
+            },
+            {
+              "number": 5,
+              "index": 8.0
+            },
+            {
+              "number": 11,
+              "index": 8.0
+            }
+          ],
+          "strictOrderedTop3Eligible": false
+        }
+      ],
+      "note": "Olösta ties ger ingen strikt topp tre; numeriskt index är inte kalibrerad vinstchans."
+    },
+    {
+      "name": "Travtips AI",
+      "url": "https://travtips.ai/sv/tips/v75",
+      "capturedAt": "2026-12-12T11:05:12.614422+00:00",
+      "responseSha256": "ccccc12d53605e18ec2e9d7bcd4a58cc24e7ba2dafdd351388f0868ab879c8e9",
+      "status": "current_prediction_not_verified",
+      "publishedAt": null,
+      "note": "Aktuell strikt omgångsranking kunde inte verifieras; inga äldre förstaval återanvänds."
+    },
+    {
+      "name": "Travmaskinen",
+      "status": "current_prediction_not_captured"
+    },
+    {
+      "name": "V46",
+      "status": "current_prediction_not_captured"
+    },
+    {
+      "name": "Travia AI",
+      "status": "current_prediction_not_captured"
+    },
+    {
+      "name": "Travtipsaren",
+      "status": "current_prediction_not_captured"
+    },
+    {
+      "name": "ATG Elli",
+      "status": "current_prediction_not_captured"
+    },
+    {
+      "name": "Simsalabim Heat Rank",
+      "status": "current_prediction_not_captured"
+    }
+  ],
+  "schemaVersion": 1,
+  "roundId": "2026-12-12-ostersund"
+}

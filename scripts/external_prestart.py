@@ -29,7 +29,7 @@ def capture(data):
         try:
             with urllib.request.urlopen(urllib.request.Request(url,headers={'User-Agent':'V75travet research'}),timeout=25) as response:raw=response.read()
             parser=Tables();parser.feed(raw.decode('utf-8'));text=' '.join(' '.join(parser.text).split())
-            record.update(responseSha256=hashlib.sha256(raw).hexdigest(),status='public_page_captured',publishedAt=None)
+            record.update(capturedAt=dt.datetime.now(dt.timezone.utc).isoformat(),responseSha256=hashlib.sha256(raw).hexdigest(),status='public_page_captured',publishedAt=None)
             if label=='Tipper Trav':
                 tables=[rows for rows in parser.tables if rows and any('Tipper AI' in c for c in rows[0])]
                 records=[]
@@ -54,12 +54,12 @@ def capture(data):
             elif label=='Travia omgångsanalys':
                 picks=[]
                 kinds={'SPIK':'spike','SKRÄLL':'outsider','ÖVERSPELAD':'overplayed'}
-                pattern=r'\b(SPIK|SKRÄLL|ÖVERSPELAD)\s+V75-(\d)\s+(?:\d+(?:[,.]\d+)?\s*%\s+spelad\s+)?(\d+)\s+'
-                for raw_kind,raw_leg,raw_number in re.findall(pattern,text):
+                pattern=r'\b(SPIK|SKRÄLL|ÖVERSPELAD)\s+V75-(\d)\s+(?:\d+(?:[,.]\d+)?\s*%\s+spelad\s+)?(\d+)\s+(?=(.{1,120}))'
+                for raw_kind,raw_leg,raw_number,following_text in re.findall(pattern,text):
                     leg,number=int(raw_leg),int(raw_number)
                     if not (1<=leg<=data['legs']):continue
                     h=next((h for h in data['races'][leg-1]['starts'] if h['number']==number and not h['scratched']),None)
-                    item={'type':kinds[raw_kind],'leg':leg,'number':number,'name':h['name']} if h else None
+                    item={'type':kinds[raw_kind],'leg':leg,'number':number,'name':h['name']} if h and (following_text.casefold()+' ').startswith(h['name'].casefold()+' ') else None
                     if item and item not in picks:picks.append(item)
                 stamp=re.search(r'Uppdaterad\s+(\d\d:\d\d)',text)
                 current_date=dt.date.fromisoformat(data['date'])

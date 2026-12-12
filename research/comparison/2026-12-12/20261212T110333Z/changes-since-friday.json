@@ -1,0 +1,224 @@
+{
+  "comparedAt": "2026-12-12T12:04:44.056495+01:00",
+  "previousTurnoverSEK": 6290250.0,
+  "turnoverSEK": 23979330.0,
+  "changes": [
+    {
+      "leg": 1,
+      "number": 2,
+      "name": "Midnight Madness",
+      "type": "marketPct",
+      "before": 13.1,
+      "after": 16.89
+    },
+    {
+      "leg": 1,
+      "number": 4,
+      "name": "Alfred Gratien",
+      "type": "marketPct",
+      "before": 3.04,
+      "after": 4.83
+    },
+    {
+      "leg": 1,
+      "number": 8,
+      "name": "Set it off H.C.",
+      "type": "marketPct",
+      "before": 38.4,
+      "after": 34.65
+    },
+    {
+      "leg": 1,
+      "number": 9,
+      "name": "Poetical Trot",
+      "type": "marketPct",
+      "before": 4.25,
+      "after": 6.41
+    },
+    {
+      "leg": 1,
+      "number": 10,
+      "name": "Elmoor Face",
+      "type": "marketPct",
+      "before": 24.24,
+      "after": 22.83
+    },
+    {
+      "leg": 1,
+      "number": 12,
+      "name": "Almond Remix",
+      "type": "marketPct",
+      "before": 6.85,
+      "after": 5.79
+    },
+    {
+      "leg": 2,
+      "number": 5,
+      "name": "Satisfiction",
+      "type": "marketPct",
+      "before": 48.3,
+      "after": 45.28
+    },
+    {
+      "leg": 2,
+      "number": 6,
+      "name": "Mastroianni",
+      "type": "marketPct",
+      "before": 7.83,
+      "after": 10.63
+    },
+    {
+      "leg": 3,
+      "number": 5,
+      "name": "Hög Decibel",
+      "type": "marketPct",
+      "before": 8.42,
+      "after": 13.03
+    },
+    {
+      "leg": 3,
+      "number": 9,
+      "name": "Brenne Olivia",
+      "type": "marketPct",
+      "before": 51.29,
+      "after": 44.95
+    },
+    {
+      "leg": 3,
+      "number": 14,
+      "name": "Tekno Tana",
+      "type": "marketPct",
+      "before": 18.34,
+      "after": 20.31
+    },
+    {
+      "leg": 4,
+      "number": 4,
+      "name": "Maniac Mom Sisu",
+      "type": "marketPct",
+      "before": 36.07,
+      "after": 38.27
+    },
+    {
+      "leg": 4,
+      "number": 6,
+      "name": "Endearing",
+      "type": "marketPct",
+      "before": 3.29,
+      "after": 5.07
+    },
+    {
+      "leg": 4,
+      "number": 14,
+      "name": "Sparkling Power",
+      "type": "marketPct",
+      "before": 19.33,
+      "after": 16.34
+    },
+    {
+      "leg": 4,
+      "number": 15,
+      "name": "Adora Liss",
+      "type": "marketPct",
+      "before": 8.75,
+      "after": 12.78
+    },
+    {
+      "leg": 5,
+      "number": 4,
+      "name": "Tangelo Lane",
+      "type": "marketPct",
+      "before": 60.52,
+      "after": 64.1
+    },
+    {
+      "leg": 5,
+      "number": 7,
+      "name": "Clover Club",
+      "type": "marketPct",
+      "before": 13.39,
+      "after": 11.71
+    },
+    {
+      "leg": 5,
+      "number": 8,
+      "name": "Philip La Roque",
+      "type": "marketPct",
+      "before": 12.22,
+      "after": 10.09
+    },
+    {
+      "leg": 6,
+      "number": 2,
+      "name": "Lots of Fun Sisu",
+      "type": "marketPct",
+      "before": 28.6,
+      "after": 23.69
+    },
+    {
+      "leg": 6,
+      "number": 7,
+      "name": "Pure Atlas",
+      "type": "marketPct",
+      "before": 7.44,
+      "after": 9.77
+    },
+    {
+      "leg": 6,
+      "number": 10,
+      "name": "GooGoo Fairytale",
+      "type": "marketPct",
+      "before": 41.83,
+      "after": 45.15
+    },
+    {
+      "leg": 7,
+      "number": 4,
+      "name": "Lion Sisu",
+      "type": "marketPct",
+      "before": 6.22,
+      "after": 5.06
+    },
+    {
+      "leg": 7,
+      "number": 7,
+      "name": "The Little Plug",
+      "type": "marketPct",
+      "before": 27.33,
+      "after": 24.59
+    },
+    {
+      "leg": 7,
+      "number": 9,
+      "name": "Readly Winner",
+      "type": "marketPct",
+      "before": 16.82,
+      "after": 19.32
+    },
+    {
+      "leg": 7,
+      "number": 10,
+      "name": "Global Education",
+      "type": "marketPct",
+      "before": 4.0,
+      "after": 5.81
+    },
+    {
+      "leg": 7,
+      "number": 12,
+      "name": "Rock Solid",
+      "type": "marketPct",
+      "before": 12.91,
+      "after": 15.92
+    },
+    {
+      "leg": 7,
+      "number": 15,
+      "name": "Epsom As",
+      "type": "marketPct",
+      "before": 23.63,
+      "after": 20.79
+    }
+  ],
+  "newScratches": []
+}
