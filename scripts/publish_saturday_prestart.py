@@ -67,20 +67,46 @@ def main():
     if not (data["gameId"] == historical["gameId"] == models["gameId"]):
         raise SystemExit("gameId mismatch")
 
-    previous_index = load(comparison_dir / "prestart-index.json")
-    friday_batch = comparison_dir / previous_index["primaryBatch"]
-    if previous_index["status"] != "FRIDAY_PRELIMINARY":
-        raise SystemExit("Expected Friday preliminary index before Saturday finalization")
-    friday_data = load(friday_batch / "published-data.json")
-    friday_analysis = load(friday_batch / "analysis.json")
-    friday_models = load(friday_batch / "models.json")
-    friday_report = info["overview"].rstrip("/").split("/")[-1]
-    comparisons = {"fredag": compare(friday_data, data, friday_models, models)}
-    thursday = comparison_dir / load(friday_batch / "changes-since-previous.json")["previousBatch"]
-    comparisons["torsdag"] = compare(load(thursday / "published-data.json"), data,
-                                      load(thursday / "models.json"), models)
-    for day, comparison in comparisons.items():
-        dump(batch / f"changes-from-{day}.json", comparison)
+    # Use only genuinely published, immutable preceding observations.
+    # A missing Thursday/Friday run must not block a verified Saturday capture.
+    previous_batches = {}
+    for previous in sorted(comparison_dir.glob("*/manifest.json")):
+        folder = previous.parent
+        old_data = load(folder / "published-data.json")
+        old_models = load(folder / "models.json")
+        old_analysis = load(folder / "analysis.json")
+        if old_data["gameId"] != data["gameId"] or old_models["snapshotId"] != old_data["snapshotId"]:
+            continue
+        old_time = dt.datetime.fromisoformat(old_data["retrievedAt"]).astimezone(TZ)
+        if old_time >= dt.datetime.fromisoformat(data["retrievedAt"]) or old_time >= deadline:
+            continue
+        day_label = {3: "torsdag", 4: "fredag", 5: "tidigare-lordag"}.get(old_time.weekday())
+        if day_label:
+            for relative, expected in load(previous)["files"].items():
+                assert digest(folder / relative) == expected["sha256"]
+            previous_batches[day_label] = (folder, old_data, old_models, old_analysis)
+    comparisons = {}
+    for day, (folder, old_data, old_models, _) in previous_batches.items():
+        comparisons[day] = compare(old_data, data, old_models, models)
+        comparisons[day]["previousBatch"] = folder.name
+        dump(batch / f"changes-from-{day}.json", comparisons[day])
+    baseline = previous_batches.get("fredag") or previous_batches.get("torsdag") or previous_batches.get("tidigare-lordag")
+    friday_data = baseline[1] if baseline else {"races": [], "snapshotId": None, "turnoverSEK": None}
+    friday_models = baseline[2] if baseline else {"races": []}
+    friday_analysis = baseline[3] if baseline else {"spikeCandidates": []}
+    friday_report = (dt.datetime.fromisoformat(friday_data["retrievedAt"]).astimezone(TZ).date().isoformat()
+                     if baseline else None)
+    comparison_note = ("Torsdags- och fredagsunderlag saknas i aktuell main; inga förändringar från dessa dagar kan verifieras."
+                       if not any(k in comparisons for k in ("torsdag", "fredag")) else
+                       "Jämförelser visas endast där en verklig tidigare frysning finns.")
+    comparison_html = "<p>" + esc(comparison_note) + "</p>"
+    for missing_day in ("torsdag", "fredag"):
+        if missing_day not in comparisons:
+            comparison_html += f"<p>{missing_day.capitalize()}: verifierat förhandsunderlag saknas.</p>"
+    for day, result in comparisons.items():
+        comparison_html += (f"<p>{esc(day)}: {result['previousSourceAt']}. Omsättning "
+                            f"{result['previousTurnoverSEK']:,.0f} → {data['turnoverSEK']:,.0f} kr. "
+                            f"<a href='{{PREFIX}}changes-from-{day}.json'>Fullständiga ändringar</a>.</p>")
     latest_coupon = max(load(ROOT / "resultat/data.json")["rounds"], key=lambda r: r["date"])
     budget_limit = latest_coupon["costSEK"]
     # Official ATG pricing for the relaunched V75, used only for the theoretical calculation.
@@ -132,6 +158,13 @@ def main():
                 reason += f" Formproxy {form_proxy['rank']}/{form_proxy['covered']}."
             if class_proxy:
                 reason += f" Klassproxy {class_proxy['rank']}/{class_proxy['covered']}."
+            reason += f" Kusk: {h['driver']}."
+            equipment = m.get("equipment") or {}
+            for key, label in (("front_shoe", "fram"), ("back_shoe", "bak")):
+                value = equipment.get(key)
+                reason += " Anmält " + ("skor " if value == 1 else "barfota " if value == 0 else "okänt ") + label + "."
+            if m["prestartFeatures"].get("days_off") is not None:
+                reason += f" {m['prestartFeatures']['days_off']} dagar sedan senaste start."
             risk = (f"Motbud: {', '.join(opponents)}. Spår {h['postPosition']}, {h['distance']} meter "
                     f"{races[leg]['startMethod']}; faktisk spetschans och dagsform är inte verifierade.")
             if h["distance"] > races[leg]["distance"]:
@@ -165,12 +198,21 @@ def main():
             used_legs.add(item["leg"])
 
     previous_spikes = {(s["leg"], s["number"]) for s in friday_analysis.get("spikeCandidates", [])}
+    if not baseline:
+        # Same consensus rule as the weekly preview, but on today's real snapshot.
+        consensus = [(r["leg"], r["top3"]["historyScore"][0]) for r in models["races"]
+                     if r["top3"]["historyScore"][0] == r["top3"]["expandedScore"][0]]
+        consensus.sort(key=lambda pair: (-horse(*pair)["pct"], pair[0]))
+        previous_spikes = set(consensus[:2])
     spikes = []
     for leg, number in sorted(previous_spikes):
         if horse(leg, number)["scratched"]:
             continue
         race_models = next(r for r in models["races"] if r["leg"] == leg)
         if race_models["top3"]["historyScore"][0] != number or race_models["top3"]["expandedScore"][0] != number:
+            continue
+        if any(sum(h[key] == model_horses[(leg, number)][key] for h in race_models["horses"]) > 1
+               for key in ("historyScore", "expandedScore")):
             continue
         ordered = sorted(active(leg), key=lambda h: (-h["pct"], h["number"]))
         opponents = [h for h in ordered if h["number"] != number][:2]
@@ -288,18 +330,21 @@ def main():
                     "track": data["track"], "raceIds": [races[l]["raceId"] for l in races],
                     "active": len(reviewed), "scratched": sum(h["scratched"] for r in races.values() for h in r["starts"]),
                     "deadline": data["startTime"], "turnoverSEK": data["turnoverSEK"],
-                    "changesSinceFriday": changes, "newScratchesSinceFriday": new_scratches,
-                    "fridaySnapshotId": friday_data["snapshotId"]}
+                    "changesSinceFriday": changes if "fredag" in previous_batches else None, "newScratchesSinceFriday": new_scratches if "fredag" in previous_batches else None,
+                    "fridaySnapshotId": previous_batches["fredag"][1]["snapshotId"] if "fredag" in previous_batches else None, "priorComparisonStatus": comparison_note}
     dump(batch / "verification.json", verification)
-    dump(batch / "changes-since-friday.json", {"comparedAt": now.isoformat(), "previousTurnoverSEK": friday_data["turnoverSEK"],
-                                               "turnoverSEK": data["turnoverSEK"], "changes": changes,
-                                               "newScratches": new_scratches})
+    if "fredag" in previous_batches:
+        dump(batch / "changes-since-friday.json", {"comparedAt": now.isoformat(), "previousTurnoverSEK": previous_batches["fredag"][1]["turnoverSEK"],
+                                                  "turnoverSEK": data["turnoverSEK"], "changes": changes,
+                                                  "newScratches": new_scratches})
     versions = {"capturedAt": now.isoformat(), "software": historical["software"],
                 "parameters": historical["parameters"], "training": historical["training"],
                 "codeCommitAtRunStart": subprocess.check_output(["git", "rev-parse", "HEAD"], cwd=ROOT, text=True).strip(),
                 "scriptSha256": {n: digest(ROOT / "scripts" / n) for n in
                                  ("publish_saturday_prestart.py", "preview_changes.py", "external_prestart.py", "rank_current_catboost.py", "compare_current_models.py")},
                 "validationScope": "V85_ONLY; V75 application prospective"}
+    for filename in versions["scriptSha256"]:
+        shutil.copy2(ROOT / "scripts" / filename, batch / "raw" / filename)
     versions["dependencyLock"] = (ROOT / "scripts/requirements-current-model.txt").read_text().splitlines()
     dump(batch / "versions.json", versions)
     for source, destination in ((round_dir / "data.json", batch / "published-data.json"),
@@ -316,12 +361,12 @@ def main():
         "schemaVersion": 1, "roundId": data["roundId"], "gameId": data["gameId"],
         "bettingDeadline": data["startTime"], "primaryBatch": batch_id, "selectedAt": now.isoformat(),
         "snapshotId": data["snapshotId"], "observedAt": models["observedAt"], "sourceAt": data["sourceAt"],
-        "status": "SATURDAY_FINAL_PRESTART", "captureWindow": {"startedAt": models["runStartedAt"], "finishedAt": finished.isoformat()},
+        "status": "SATURDAY_FINAL_PRESTART", "captureWindow": {"startedAt": min((models["runStartedAt"], data["retrievedAt"]), key=dt.datetime.fromisoformat), "finishedAt": finished.isoformat()},
         "files": {key: f"{batch_id}/{value}" for key, value in {
             "manifest": "manifest.json", "analysis": "analysis.json", "manualReview": "manual-review.json",
             "market": "market.json", "models": "models.json", "externalSources": "external-sources.json",
             "verification": "verification.json", "versions": "versions.json"}.items()},
-        "note": "Primär lördagsfrysning före verifierat spelstopp. Torsdags- och fredagsbatcher är bevarade."
+        "note": "Primär lördagsobservation före verifierat spelstopp. Bedömningarna är preliminära och tidigare frysningar överskrivs inte."
     })
 
     def model_names(leg, key):
@@ -358,27 +403,40 @@ def main():
     report_dir.mkdir(parents=True, exist_ok=True)
     prefix = f"../../research/comparison/{data['date']}/{batch_id}/"
     total = sum(len(r["starts"]) for r in races.values())
-    friday_delta = comparisons["fredag"]["changes"]
-    driver_updates = sum(c["field"] == "driver" for c in friday_delta)
-    gear_updates = sum(c.get("interpretation") == "reported_value_change" for c in friday_delta)
-    coverage_updates = sum(c.get("interpretation") == "reporting_coverage_change" for c in friday_delta)
-    report = f'''<!doctype html><html lang="sv"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{esc(data['track'])} {data['date']} – slutlig lördagsfrysning | V75travet.se</title><link rel="stylesheet" href="../../site-shell.css"><link rel="stylesheet" href="../../v75-brand.css"><link rel="stylesheet" href="../../efteranalys/reports.css"><script src="../../site-navigation.js" defer></script></head><body class="review-page"><main><a href="../../">V75travet.se</a><h1>{esc(data['track'])} {data['date']} – slutlig lördagsfrysning</h1><p>ATG-källtid {data['sourceAt']}, hämtad {data['retrievedAt']}. {len(reviewed)} aktiva av {total} anmälda, {total-len(reviewed)} strukna. Omsättning {data['turnoverSEK']:,.0f} kr. Spelstopp {data['startTime']}.</p><p>Snapshot {data['snapshotId']}. Modellpoäng är inte kalibrerade vinstchanser. Den utökade CatBoost-modellen är experimentell och marknadspåverkad; publicerade testmått gäller V85.</p><h2>Förändringar sedan fredag</h2><p>Nya strykningar: {esc(scratch_text)}. Omsättning {friday_data['turnoverSEK']:,.0f} → {data['turnoverSEK']:,.0f} kr.</p><p>Kuskändringar {driver_updates}. Ändrade rapporterade utrustningsvärden {gear_updates} och ändrad tillgänglighet för utrustningsuppgifter {coverage_updates}.</p><ul>{change_items}</ul><p><a href="{prefix}changes-from-fredag.json">Alla ändringar sedan fredag</a> · <a href="{prefix}changes-from-torsdag.json">Alla ändringar sedan torsdag</a></p><h2>Prioriterade skrällar</h2>{pick_cards}<p>Urvalet följer den frysta regeln: högst tre, högst en per lopp, under 10 %, historikrank 1–6 och bästa tredjedelen i form eller klass med minst halva fältet täckt.</p><h2>Arbetsspikar och motbud</h2>{spike_cards}<p>Arbetsspik är ett systemval och ingen kalibrerad vinstchans över 50 procent.</p><h2>Modeller och marknadsbaslinje</h2><div class="table-wrap"><table><tr><th>Avd</th><th>Historisk CatBoost</th><th>Experimentell utökad CatBoost</th><th>ATG-marknad topp tre</th></tr>{''.join(model_rows)}</table></div><h2>Fullständiga teoretiska system</h2><p>Radpris {row_price:.2f} kr enligt <a href="{price_url}">ATG:s V75-regler</a>. Insatsandel 100 %. Budgettak {budget_limit:.2f} kr utifrån senast bekräftad kupong. Systemen är teoretiska.</p><div class="table-wrap"><table><tr><th>Alternativ</th><th>Val avd 1–7</th><th>Rader</th><th>Kostnad</th></tr>{system_rows}</table></div><p>Oskuret B kostar {systems['BUncut']['costSEK']-systems['A']['costSEK']:.2f} kr mer än A. För B inom A:s kostnad tas följande bort: {esc(removed_text)}. Full reservordning är fryst i analysfilen.</p><h2>Granskning av favoriter och lopp</h2>{''.join(race_reviews)}<h2>Externa källor</h2><ul>{''.join(source_lines)}</ul><p>Oordnade grupper och olösta ties har inte gjorts om till strikt topp tre. Saknade och ej verifierade källor redovisas som sådana.</p><p><a href="{prefix}manual-review.json">Granskning av alla aktiva</a> · <a href="{prefix}analysis.json">Urval, system och reserver</a> · <a href="{prefix}models.json">Båda modellernas prognoser</a> · <a href="{prefix}market.json">Marknadsbaslinje</a> · <a href="{prefix}external-sources.json">Externa källor</a> · <a href="../../research/comparison/{data['date']}/prestart-index.json">Primärt prestart-index</a> · <a href="../{friday_report}/">Fredagens bevarade rapport</a></p></main></body></html>'''
+    comparison_html = comparison_html.replace("{PREFIX}", prefix)
+    if baseline:
+        comparison_html += "<ul>" + change_items + "</ul>"
+    else:
+        comparison_html += "<p>Ingen tidigare verifierad observation finns för dagens omgång.</p>"
+    scratches = [f"V75-{r['leg']} #{h['number']} {h['name']}" for r in races.values() for h in r["starts"] if h["scratched"]]
+    all_horses = "".join(f"<details><summary>V75-{p['leg']} #{p['number']} {esc(p['name'])} · {p['pct']:.2f} % · odds {p['odds'] if p['odds'] is not None else 'saknas/censurerat'}</summary><p>{esc(p['reason'])}</p><p>{esc(p['risk'])}</p><p><a href='{esc(p['sources'][1])}'>ATG form- och identitetskälla</a></p></details>" for p in reviewed)
+    report = f'''<!doctype html><html lang="sv"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{esc(data['track'])} {data['date']} – lördagsobservation | V75travet.se</title><link rel="stylesheet" href="../../site-shell.css"><link rel="stylesheet" href="../../v75-brand.css"><link rel="stylesheet" href="../../efteranalys/reports.css"><script src="../../site-navigation.js" defer></script></head><body class="review-page"><main style="overflow-wrap:anywhere"><a href="../../">V75travet.se</a><h1>{esc(data['track'])} {data['date']} – lördagsobservation</h1><p>ATG-källtid {data['sourceAt']}, hämtad {data['retrievedAt']}. {len(reviewed)} aktiva av {total} anmälda, {total-len(reviewed)} strukna. Omsättning {data['turnoverSEK']:,.0f} kr. Spelstopp {data['startTime']}. Preliminära bedömningar före spelstopp; inga spel är lagda.</p><p>Snapshot {data['snapshotId']}. Modellpoäng är inte kalibrerade vinstchanser. Den utökade CatBoost-modellen är experimentell och marknadspåverkad; publicerade testmått gäller V85.</p><h2>Strykningar och förändringar</h2><p>Strukna: {esc(", ".join(scratches) or "inga")}.</p>{comparison_html}<h2>Prioriterade skrällar</h2>{pick_cards}<p>Urvalet följer den frysta regeln: högst tre, högst en per lopp, under 10 %, historikrank 1–6 och bästa tredjedelen i form eller klass med minst halva fältet täckt.</p><h2>Arbetsspikar och motbud</h2>{spike_cards}<p>Arbetsspik är ett systemval och ingen kalibrerad vinstchans över 50 procent.</p><h2>Modeller och marknadsbaslinje</h2><div class="table-wrap"><table><tr><th>Avd</th><th>Historisk CatBoost</th><th>Experimentell utökad CatBoost</th><th>ATG-marknad topp tre</th></tr>{''.join(model_rows)}</table></div><h2>Fullständiga teoretiska system</h2><p>Radpris {row_price:.2f} kr enligt <a href="{price_url}">ATG:s V75-regler</a>. Insatsandel 100 %. Budgettak {budget_limit:.2f} kr utifrån senast bekräftad kupong. Systemen är teoretiska.</p><div class="table-wrap"><table><tr><th>Alternativ</th><th>Val avd 1–7</th><th>Rader</th><th>Kostnad</th></tr>{system_rows}</table></div><p>Oskuret B kostar {systems['BUncut']['costSEK']-systems['A']['costSEK']:.2f} kr mer än A. För B inom A:s kostnad tas följande bort: {esc(removed_text)}. Full reservordning är fryst i analysfilen.</p><h2>Granskning av favoriter och lopp</h2>{''.join(race_reviews)}<h2>Samtliga aktiva hästar</h2><p>Historiska form- och klassproxyer, distans, spår, kusk, anmäld utrustning och risk; faktisk loppbild och dagsform kan inte verifieras i förväg.</p>{all_horses}<h2>Externa källor</h2><ul>{''.join(source_lines)}</ul><p>Oordnade grupper och olösta ties har inte gjorts om till strikt topp tre. Saknade och ej verifierade källor redovisas som sådana.</p><p><a href="{prefix}manual-review.json">Granskning av alla aktiva</a> · <a href="{prefix}analysis.json">Urval, system och reserver</a> · <a href="{prefix}models.json">Båda modellernas prognoser</a> · <a href="{prefix}market.json">Marknadsbaslinje</a> · <a href="{prefix}external-sources.json">Externa källor</a> · <a href="../../research/comparison/{data['date']}/prestart-index.json">Primärt prestart-index</a></p></main></body></html>'''
     (report_dir / "index.html").write_text(report, encoding="utf-8")
 
     info["overview"] = f"uppdateringar/{data['date']}/"
     dump(ROOT / "rounds.json", cfg)
     home_path = ROOT / "index.html"
     home = home_path.read_text(encoding="utf-8")
-    home = re.sub(r'<meta name="description" content="[^"]*">', f'<meta name="description" content="Slutligt förhandsunderlag inför {data["gameType"]} på {esc(data["track"])} {data["date"]}.">', home, count=1)
-    home = re.sub(r'(<span id="round-phase" class="status-pill">).*?(</span>)', r'\1Slutlig lördagsfrysning\2', home)
-    source_label = dt.datetime.fromisoformat(data["sourceAt"]).strftime("%d december %H.%M")
-    home = re.sub(r'(<dd id="source-time">).*?(</dd>)', lambda m: m[1] + source_label + m[2], home)
+    month = ("januari", "februari", "mars", "april", "maj", "juni", "juli", "augusti", "september", "oktober", "november", "december")[now.month-1]
+    date_label = f"{now.day} {month}"
+    home = re.sub(r"<title>.*?</title>", f"<title>{esc(data['track'])} {date_label} · V75 skrällar &amp; spikar | V75travet.se</title>", home, count=1)
+    home = re.sub(r'<meta name="description" content="[^"]*">', f'<meta name="description" content="Förhandsunderlag inför V75 på {esc(data["track"])} {data["date"]}.">', home, count=1)
+    def replace_by_id(markup, tag, ident, value):
+        return re.sub(r'(<'+tag+r'[^>]*id="'+ident+r'"[^>]*>).*?(</'+tag+r'>)', lambda m: m[1]+esc(value)+m[2], markup, count=1)
+    for tag, ident, value in (("span","hero-date",f"{date_label.upper()} {now.year}"),("span","round-track",data["track"]+"."),("dd","round-date","Lördag "+date_label),("span","round-phase","Lördagsobservation"),("dd","source-time",data["sourceAt"])):
+        home = replace_by_id(home, tag, ident, value)
+    home = re.sub(r'(<a id="official-link" href=")[^"]*',lambda m:m[1]+esc(info["sourceUrl"]),home,count=1)
     home = re.sub(r'<div id="data-status".*?</div>', f'<div id="data-status" class="data-notice">Verifierat ATG-underlag: {len(reviewed)} aktiva. Källtid {data["sourceAt"]}.</div>', home, count=1)
-    home = re.sub(r'<p class="data-notice"><strong>Preliminär .*?</p>', f'<p class="data-notice"><strong>Slutlig lördagsfrysning.</strong> Omsättning {data["turnoverSEK"]:.0f} kr. <a href="./uppdateringar/{data["date"]}/">Lördagsrapport, system och marknadsbaslinje</a> · <a href="./uppdateringar/{friday_report}/">Bevarad fredagsrapport</a></p>', home, count=1)
-    home = re.sub(r'<p class="data-notice"><a href="\./uppdateringar/2026-12-04/">Fredagsrapport.*?</p>', f'<p class="data-notice"><a href="./uppdateringar/{data["date"]}/">Slutlig lördagsrapport med modeller, reservordning och prissatta system →</a></p>', home, count=1)
-    home = re.sub(r'<p class="data-notice">Prioriterade skrällar:.*?</p>', '<p class="data-notice">Prioriterade skrällar: ' + esc(", ".join(f"V75-{p['leg']} {p['number']} {p['name']} ({p['pct']:.2f} %)" for p in picks)) + '.</p>', home)
-    home = re.sub(r'<p>Preliminära arbetsspikar:.*?</p>', '<p>Slutliga arbetsspikar: ' + esc(", ".join(f"V75-{s['leg']} {s['number']} {s['name']}" for s in spikes)) + '. Motbud och risker finns i korten och rapporten.</p>', home)
-    home = home.replace(f'./uppdateringar/{friday_report}/">veckorapporten', f'./uppdateringar/{data["date"]}/">lördagsrapporten').replace(f'./uppdateringar/{friday_report}/">Preliminär veckorapport', f'./uppdateringar/{data["date"]}/">Slutlig lördagsrapport')
+    home = re.sub(r'<p class="data-notice"><strong>.*?</p>', f'<p class="data-notice"><strong>Lördagsobservation, preliminära bedömningar.</strong> Omsättning {data["turnoverSEK"]:.0f} kr. <a href="./uppdateringar/{data["date"]}/">Lördagsrapport, system och marknadsbaslinje</a></p>', home, count=1)
+    home = re.sub(r'<p class="data-notice"><a href="\./uppdateringar/[^"]+">.*?</p>', f'<p class="data-notice"><a href="./uppdateringar/{data["date"]}/">Lördagsrapport med modeller, reservordning och prissatta system →</a></p>', home, count=1)
+    home = re.sub(r'<p class="data-notice">Prioriterade skrällar:.*?</p>', '<p class="data-notice">Prioriterade skrällar: ' + esc(", ".join(f"V75-{p['leg']} {p['number']} {p['name']} ({p['pct']:.2f} %)" for p in picks) or "inga enligt urvalsregeln") + '.</p>', home)
+    home = re.sub(r'<p>(?:Slutliga|Preliminära) arbetsspikar:.*?</p>', '<p>Preliminära arbetsspikar: ' + esc(", ".join(f"V75-{s['leg']} {s['number']} {s['name']}" for s in spikes) or "inga enligt urvalsregeln") + '. Motbud och risker finns i korten och rapporten.</p>', home)
+    home = re.sub(r'(<a href=")\./uppdateringar/[^"]+/(">lördagsrapporten)',lambda m:m[1]+f'./uppdateringar/{data["date"]}/'+m[2],home)
+    home = re.sub(r'\./rounds/[^"]+/model.json',f'./rounds/{info["id"]}/model.json',home)
+    home = re.sub(r'verifierade [^<]+-snapshoten',f'verifierade {esc(data["track"])}-snapshoten',home)
+    previous_round = next((r for r in cfg["rounds"] if r["id"] != info["id"] and r.get("status") == "completed"), None)
+    if previous_round and previous_round.get("overview", "").startswith("archive/"):
+        home = re.sub(r'<p class="fine-print"><a href="\./archive/[^"]+">[^<]+ tidigare startsida är sparad i historiken</a>.</p>', f'<p class="fine-print"><a href="./{previous_round["overview"]}">{esc(previous_round["track"])}s tidigare startsida är sparad i historiken</a>.</p>', home, count=1)
     home_path.write_text(home, encoding="utf-8")
 
     site_path = ROOT / "SITE_STRUCTURE.md"
@@ -387,11 +445,12 @@ def main():
     end = site.index("\n", start)
     summary = (f"Aktuell arbetsyta är V75 {data['track']} {data['date']}: {data['legs']} lopp, {total} anmälda och {len(reviewed)} aktiva "
                f"är identitetskontrollerade mot ATG:s lördagssnapshot med källtid {data['sourceAt']}. Startlista, form, "
-               f"historisk CatBoost, experimentell utökad CatBoost och marknadsbaslinje är bundna till samma snapshot. Slutlig rapport "
+               f"historisk CatBoost, experimentell utökad CatBoost och marknadsbaslinje är bundna till samma snapshot. Lördagsrapport med preliminära bedömningar "
                f"finns under `uppdateringar/{data['date']}/` och primär oföränderlig frysning under `research/comparison/{data['date']}/{batch_id}/`. "
-               "Historikmodellens publicerade testmått avser V85 och ska inte presenteras som separat V75-validering. Fredagens rapport och tidigare arkiv är oförändrade.")
+               "Historikmodellens publicerade testmått avser V85 och ska inte presenteras som separat V75-validering. Tidigare frysningar och arkiv är oförändrade.")
     site_path.write_text(site[:start] + summary + site[end:], encoding="utf-8")
 
+    shutil.copy2(report_dir / "index.html", batch / "raw" / "report.html")
     files = {}
     for path in sorted(batch.rglob("*")):
         if path.is_file() and path.name != "manifest.json":
@@ -399,6 +458,8 @@ def main():
     dump(batch / "manifest.json", {"schemaVersion": 1, "batchId": batch_id, "roundId": data["roundId"],
                                    "gameId": data["gameId"], "snapshotId": data["snapshotId"],
                                    "capturedAt": finished.isoformat(), "immutable": True, "files": files})
+    if dt.datetime.now(TZ) >= deadline:
+        raise SystemExit("Report generation crossed the deadline")
     print(json.dumps({"batch": batch_id, "snapshotId": data["snapshotId"], "sourceAt": data["sourceAt"],
                       "active": len(reviewed), "newScratches": new_scratches,
                       "picks": [(p["leg"], p["number"], p["name"], p["pct"]) for p in picks],

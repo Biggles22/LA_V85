@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "batchId": "20261219T094203Z",
+  "roundId": "2026-12-19-halmstad",
+  "gameId": "V75_2026-12-19_18_5",
+  "snapshotId": "92e624815842e80136aa8bbe8f2afcb4d22104f21570f16cf79cbcb7d81f0ed4",
+  "capturedAt": "2026-12-19T10:44:10.437465+01:00",
+  "immutable": true,
+  "files": {
+    "analysis.json": {
+      "sha256": "8bc69cfa92d215baffe33082f2a70934e2a478cacaac97f4e3e00610bac5d96f",
+      "bytes": 82165
+    },
+    "data.json": {
+      "sha256": "93149d91626dde27dba4ff140c80ae1cbd799b09488d2846341189a264176f25",
+      "bytes": 36411
+    },
+    "external-sources.json": {
+      "sha256": "70ddf42c0d1c1018a71ad9c7c1c7abfe51c028cfc469d5d75b32acb0c5fc7ff3",
+      "bytes": 11625
+    },
+    "form.json": {
+      "sha256": "a17e3e9573fec6cf63f4a3bcce0940f858fadd5968e6ba91496baa25017fbda6",
+      "bytes": 259111
+    },
+    "manual-review.json": {
+      "sha256": "51ac8ed9fd00e87c0d7d5f7400f63ed2182ab91834e84c07f22e60f91f56a5ea",
+      "bytes": 274841
+    },
+    "market.json": {
+      "sha256": "b554746632b1ce8aa6c50701ce358bacd16b39ed7e45297410d7cd090b853110",
+      "bytes": 3226
+    },
+    "model.json": {
+      "sha256": "41b985f434a6f56189947030e92f457a4338777f7d20d55cdb34a0850d3c80f2",
+      "bytes": 167144
+    },
+    "models.json": {
+      "sha256": "6b54e48dc31e5befa0fdd33a5e441e891d65c156f05998d8dff4bc89f6ff95e4",
+      "bytes": 971979
+    },
+    "published-data.json": {
+      "sha256": "8333280b2a789263eab99896b079fc9ecc6b9e8f60ef1d84b79c6594d23f1665",
+      "bytes": 36412
+    },
+    "raw/20261219T094203Z_2026-12-19_18_10.json.gz": {
+      "sha256": "62a04698178c6cfddee455bc58a128b009ffa02139f759364ca5d766101425f1",
+      "bytes": 12191
+    },
+    "raw/20261219T094203Z_2026-12-19_18_11.json.gz": {
+      "sha256": "22484bf94d7a7aa3ff0cedf74d2728e7a0eb90fed90000fc5814f0c2c4a7250c",
+      "bytes": 14745
+    },
+    "raw/20261219T094203Z_2026-12-19_18_5.json.gz": {
+      "sha256": "81ab569c8050a1427fe6e36c185c23cdcdcac1126ecdc407bef8b15f5be8aeee",
+      "bytes": 11421
+    },
+    "raw/20261219T094203Z_2026-12-19_18_6.json.gz": {
+      "sha256": "357a7de5e77a2f6acce246021388aa2eeddc6adf8855a8907a3ddeb1882e1f9e",
+      "bytes": 14365
+    },
+    "raw/20261219T094203Z_2026-12-19_18_7.json.gz": {
+      "sha256": "b33d1387053a90d0e8778ec123114774c4759ce2abbc1269810ebcf87429c780",
+      "bytes": 10772
+    },
+    "raw/20261219T094203Z_2026-12-19_18_8.json.gz": {
+      "sha256": "956a2ed51f2d1aeb2efa014f4aa464432e6750f8c9dc9b3c47eb8995061aa878",
+      "bytes": 14506
+    },
+    "raw/20261219T094203Z_2026-12-19_18_9.json.gz": {
+      "sha256": "a0f4f7fe22d76669b0e9a5abcf5623ff777c485b7c68d159bb0a9b2f9ea23d8f",
+      "bytes": 11530
+    },
+    "raw/20261219T094203Z_game.json.gz": {
+      "sha256": "4c88ff337a11bcc28e9b33b30ce51536b8c3307b1349ac49d6c83d86153d141d",
+      "bytes": 43908
+    },
+    "raw/compare_current_models.py": {
+      "sha256": "8e7738e096c5580c36dc865df1cb485bf280fb2c1d097a1cb1de049eb057a1c1",
+      "bytes": 10527
+    },
+    "raw/external_prestart.py": {
+      "sha256": "5b498c7ff689af6c3e8cf9412576256dfb00027f372fe64eb4ff81c9fc1693f1",
+      "bytes": 5996
+    },
+    "raw/preview_changes.py": {
+      "sha256": "4abbaede46ca3aff922ed3af1e49d43af2a73168d74586e8908d181a586e4642",
+      "bytes": 2254
+    },
+    "raw/publish_saturday_prestart.py": {
+      "sha256": "ab7f2e4d90a07b636ecec35a88faf186c3a3d56ca6cd78b52e21178ddbcd1987",
+      "bytes": 36259
+    },
+    "raw/rank_current_catboost.py": {
+      "sha256": "b0d573b58af922996f9ece4b092e6d8de6718d736e1be601599b65f7aba75776",
+      "bytes": 12585
+    },
+    "raw/report.html": {
+      "sha256": "93be55de21245829ddd465392e4403db986b666492b82b05b7b92fc979a28eac",
+      "bytes": 63737
+    },
+    "verification.json": {
+      "sha256": "71f7bb6ea8a30a6cd63c39ff6314390911d0c4e15a8a1b0b2dd64f9227d705ab",
+      "bytes": 835
+    },
+    "versions.json": {
+      "sha256": "c3459cbadd318f965b4d47db5a4d141614180db6e019ace29ba7317a1db40d7f",
+      "bytes": 1651
+    }
+  }
+}

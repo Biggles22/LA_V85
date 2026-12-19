@@ -1,0 +1,26 @@
+{
+  "verifiedAt": "2026-12-19T10:43:55.665007+01:00",
+  "sourceAt": "2026-12-19T10:39:00+01:00",
+  "retrievedAt": "2026-12-19T10:41:38.244878+01:00",
+  "gameId": "V75_2026-12-19_18_5",
+  "snapshotId": "92e624815842e80136aa8bbe8f2afcb4d22104f21570f16cf79cbcb7d81f0ed4",
+  "date": "2026-12-19",
+  "track": "Halmstad",
+  "raceIds": [
+    "2026-12-19_18_5",
+    "2026-12-19_18_6",
+    "2026-12-19_18_7",
+    "2026-12-19_18_8",
+    "2026-12-19_18_9",
+    "2026-12-19_18_10",
+    "2026-12-19_18_11"
+  ],
+  "active": 89,
+  "scratched": 3,
+  "deadline": "2026-12-19T15:00:00+01:00",
+  "turnoverSEK": 15182227.0,
+  "changesSinceFriday": null,
+  "newScratchesSinceFriday": null,
+  "fridaySnapshotId": null,
+  "priorComparisonStatus": "Torsdags- och fredagsunderlag saknas i aktuell main; inga förändringar från dessa dagar kan verifieras."
+}
