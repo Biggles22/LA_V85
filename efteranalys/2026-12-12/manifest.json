@@ -2,8 +2,8 @@
   "publishedAt": "2026-12-12T21:01:59.147533+01:00",
   "files": {
     "results.json": {
-      "sha256": "15e2fd90ef6cfe7b8dbbf686349e55c25d2b856a27ecf1c720651e733d6559d5",
-      "bytes": 112618
+      "sha256": "942424be7127d7719a089a9650daa456c0dc4f3935b0eac7b8fb1470c84f3945",
+      "bytes": 114058
     },
     "official-game.json.gz": {
       "sha256": "79d23961ff942a60c05b5d3e7887bf8cc5e38e83ce61198007c78b41280eabca",
@@ -42,12 +42,13 @@
       "bytes": 12998
     },
     "verification.json": {
-      "sha256": "5a77924b51e18fefb9b1848b58c87ae87a5c598d58f32823fa1f40e8e9d666ca",
-      "bytes": 2878
+      "sha256": "96c294bfd51a51e2331f95cdf4368dc66f5e3afae69e2461800908935b80feda",
+      "bytes": 2969
     },
     "index.html": {
-      "sha256": "a66dc3a7e65f7cd2dd1092983c45a766c4d62da4072101e3e424a198d61eb9c0",
-      "bytes": 11240
+      "sha256": "3c2698dc901df78cffb00762a32ee80bda2b3d37fa7d4a1e41f247985a27a36b",
+      "bytes": 11727
     }
-  }
+  },
+  "correctedAt": "2026-12-19T11:09:01.588471+01:00"
 }

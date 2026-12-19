@@ -1,9 +1,259 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-07T23:32:37.232922+01:00",
-  "systemSource": "Tio inlämningskvitton från 3 oktober till 5 december 2026. V85-kupongerna har 50 % insats och V75-kupongerna 100 % insats.",
-  "settlementNote": "Beräknad utdelning från kupongens rader och ATG:s slutliga utdelningar, utan Boost. Inte bekräftad kontoutbetalning. Inga valda hästar var strukna. Döda lopp behandlas som flera godkända vinnare i samma avdelning.",
+  "checkedAt": "2026-12-19T11:09:01.588471+01:00",
+  "systemSource": "Elva inlämningskvitton från 3 oktober till 12 december 2026. V85-kupongerna har 50 % insats och V75-kupongerna 100 % insats.",
+  "settlementNote": "Beräknad utdelning från kupongernas rader och ATG:s slutliga utdelningar, utan Boost. Östersundskvittot visar dessutom faktiskt utbetalt belopp. För äldre kuponger är kontoutbetalning inte verifierad. Ingen häst i de redovisade slutliga urvalen var struken. Ursprunglig reservordning och eventuell reservaktivering för Östersund är okända. Döda lopp behandlas som flera godkända vinnare i samma avdelning.",
   "rounds": [
+    {
+      "date": "2026-12-12",
+      "track": "Östersund",
+      "gameType": "V75",
+      "gameId": "V75_2026-12-12_33_5",
+      "submittedAt": "2026-12-12 13:11",
+      "raceStartShownOnReceipt": "2026-12-12 15:12",
+      "costSEK": 960,
+      "stakeFraction": 1,
+      "rowPriceSEK": 0.6,
+      "rows": 1600,
+      "legs": [
+        {
+          "leg": 1,
+          "selected": [
+            {
+              "number": 2,
+              "name": "Midnight Madness"
+            },
+            {
+              "number": 3,
+              "name": "Iulius Zet"
+            },
+            {
+              "number": 8,
+              "name": "Set it off H.C."
+            },
+            {
+              "number": 9,
+              "name": "Poetical Trot"
+            }
+          ],
+          "reserves": null,
+          "winners": [
+            {
+              "number": 4,
+              "name": "Alfred Gratien"
+            }
+          ],
+          "hit": false,
+          "scratchedSelected": []
+        },
+        {
+          "leg": 2,
+          "selected": [
+            {
+              "number": 2,
+              "name": "Vidar Burge"
+            },
+            {
+              "number": 5,
+              "name": "Satisfiction"
+            },
+            {
+              "number": 6,
+              "name": "Mastroianni"
+            },
+            {
+              "number": 8,
+              "name": "Villiam Avenue"
+            },
+            {
+              "number": 9,
+              "name": "Supercharged"
+            }
+          ],
+          "reserves": null,
+          "winners": [
+            {
+              "number": 8,
+              "name": "Villiam Avenue"
+            }
+          ],
+          "hit": true,
+          "scratchedSelected": []
+        },
+        {
+          "leg": 3,
+          "selected": [
+            {
+              "number": 9,
+              "name": "Brenne Olivia"
+            }
+          ],
+          "reserves": null,
+          "winners": [
+            {
+              "number": 9,
+              "name": "Brenne Olivia"
+            }
+          ],
+          "hit": true,
+          "scratchedSelected": []
+        },
+        {
+          "leg": 4,
+          "selected": [
+            {
+              "number": 3,
+              "name": "Långstrumpan"
+            },
+            {
+              "number": 4,
+              "name": "Maniac Mom Sisu"
+            },
+            {
+              "number": 6,
+              "name": "Endearing"
+            },
+            {
+              "number": 14,
+              "name": "Sparkling Power"
+            },
+            {
+              "number": 15,
+              "name": "Adora Liss"
+            }
+          ],
+          "reserves": null,
+          "winners": [
+            {
+              "number": 4,
+              "name": "Maniac Mom Sisu"
+            }
+          ],
+          "hit": true,
+          "scratchedSelected": []
+        },
+        {
+          "leg": 5,
+          "selected": [
+            {
+              "number": 4,
+              "name": "Tangelo Lane"
+            }
+          ],
+          "reserves": null,
+          "winners": [
+            {
+              "number": 3,
+              "name": "True Eagle"
+            }
+          ],
+          "hit": false,
+          "scratchedSelected": []
+        },
+        {
+          "leg": 6,
+          "selected": [
+            {
+              "number": 2,
+              "name": "Lots of Fun Sisu"
+            },
+            {
+              "number": 5,
+              "name": "Mago Launcher"
+            },
+            {
+              "number": 7,
+              "name": "Pure Atlas"
+            },
+            {
+              "number": 10,
+              "name": "GooGoo Fairytale"
+            }
+          ],
+          "reserves": null,
+          "winners": [
+            {
+              "number": 10,
+              "name": "GooGoo Fairytale"
+            }
+          ],
+          "hit": true,
+          "scratchedSelected": []
+        },
+        {
+          "leg": 7,
+          "selected": [
+            {
+              "number": 1,
+              "name": "One Big Bang"
+            },
+            {
+              "number": 7,
+              "name": "The Little Plug"
+            },
+            {
+              "number": 12,
+              "name": "Rock Solid"
+            },
+            {
+              "number": 15,
+              "name": "Epsom As"
+            }
+          ],
+          "reserves": null,
+          "winners": [
+            {
+              "number": 12,
+              "name": "Rock Solid"
+            }
+          ],
+          "hit": true,
+          "scratchedSelected": []
+        }
+      ],
+      "payouts": {
+        "5": {
+          "amountSEK": 22.0,
+          "jackpot": false
+        },
+        "6": {
+          "amountSEK": 154.0,
+          "jackpot": false
+        },
+        "7": {
+          "amountSEK": 10764.0,
+          "jackpot": false
+        }
+      },
+      "hits": 5,
+      "winningRows": {
+        "5": 4,
+        "6": 0,
+        "7": 0
+      },
+      "prizeSEK": 88,
+      "netSEK": -872,
+      "paidOutSEK": 88,
+      "payoutEvidence": "Kvittot visar Utbetalt: 88,00 kr. Beloppet överensstämmer med oberoende rättning mot officiellt sparat ATG-resultat.",
+      "reviewUrl": "../efteranalys/2026-12-12/",
+      "sourceUrl": "https://www.atg.se/services/racinginfo/v1/api/games/V75_2026-12-12_33_5",
+      "sourceSha256": "7b70d02578919e244507ba0ec966596c1eeb80942d3397ff48a244760e4d113e",
+      "sourceTimestamp": "2026-12-12 17:40:15",
+      "sourceCapturedAt": "2026-12-12T21:01:40.439479+01:00",
+      "sourceEvidencePath": "efteranalys/2026-12-12/official-game.json.gz",
+      "resultUrl": "https://www.atg.se/spel/2026-12-12/V75/ostersund/resultat",
+      "receiptSource": "Användarens rättade kupong, mottagen 19 december 2026.",
+      "receiptEvidence": {
+        "path": "resultat/kvitton/2026-12-12.png",
+        "sha256": "9eb948b52ab01e98a90dcc155ab17c9fe61d9a0799a131c8fcdb088d4c71fa86",
+        "confirmedAt": "2026-12-19T11:09:01.588471+01:00",
+        "originalSha256": "622178d10fde552c9f130a0237edfc53889412dc500b0c237add725d7d2969fc",
+        "imageNote": "Synligt innehåll bevarat i PNG-format utan ursprunglig bildmetadata."
+      },
+      "stakeEvidence": "1 600 rader × 0,60 kr = 960 kr (100 % insats).",
+      "selectionBasis": "Hästarna som visas på rättad kupong. Ursprunglig reservordning och eventuell reservaktivering framgår inte av bilden.",
+      "reserveActivation": null
+    },
     {
       "date": "2026-12-05",
       "track": "Åby",

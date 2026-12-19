@@ -57,5 +57,7 @@
       "savedAs": "official-2026-12-12_33_11.json.gz"
     }
   ],
-  "prestartTimingNote": "Samtliga förhandsfiler, externa fångster och publiceringscommit föregår spelstopp. Observationsfönstret redovisas med verkliga capture-tider."
+  "prestartTimingNote": "Samtliga förhandsfiler, externa fångster och publiceringscommit föregår spelstopp. Observationsfönstret redovisas med verkliga capture-tider.",
+  "confirmedUserCoupon": true,
+  "receiptCorrectedAt": "2026-12-19T11:09:01.588471+01:00"
 }

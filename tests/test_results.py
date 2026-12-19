@@ -18,7 +18,7 @@ class ResultsTest(unittest.TestCase):
                     '2026-10-17': (540, 2, 0), '2026-10-24': (486, 5, 108),
                     '2026-10-31': (648, 8, 1338), '2026-11-07': (1000, 7, 12.5),
                     '2026-11-14': (960, 6, 238.5), '2026-11-21': (900, 4, 0),
-                    '2026-11-28': (1200, 6, 230), '2026-12-05': (921.6, 4, 0)}
+                    '2026-11-28': (1200, 6, 230), '2026-12-05': (921.6, 4, 0), '2026-12-12': (960, 5, 88)}
         for round_ in self.data['rounds']:
             with self.subTest(track=round_['track']):
                 choices = [[h['number'] for h in leg['selected']] for leg in round_['legs']]
@@ -52,14 +52,39 @@ class ResultsTest(unittest.TestCase):
 
     def test_totals_and_home_navigation(self):
         rounds = self.data['rounds']
-        self.assertAlmostEqual(sum(r['costSEK'] for r in rounds), 7861.6)
-        self.assertEqual(sum(r['prizeSEK'] for r in rounds), 2578.5)
-        self.assertAlmostEqual(sum(r['netSEK'] for r in rounds), -5283.1)
+        self.assertAlmostEqual(sum(r['costSEK'] for r in rounds), 8821.6)
+        self.assertEqual(sum(r['prizeSEK'] for r in rounds), 2666.5)
+        self.assertAlmostEqual(sum(r['netSEK'] for r in rounds), -6155.1)
         self.assertEqual(sum(r['netSEK'] > 0 for r in rounds), 2)
-        for value in ['7 861,60', '2 578,50', '−5 283,10', '32,8']:
+        for value in ['8 821,60', '2 666,50', '−6 155,10', '30,2']:
             self.assertIn(value, self.html)
         self.assertIn('href="./resultat/"', (ROOT / 'index.html').read_text())
         self.assertIn("url('resultat/')", (ROOT / 'site-navigation.js').read_text())
+
+    def test_ostersund_settled_receipt(self):
+        import gzip
+        import hashlib
+        r = self.data['rounds'][0]
+        self.assertEqual(r['date'], '2026-12-12')
+        self.assertEqual(r['submittedAt'], '2026-12-12 13:11')
+        self.assertEqual(r['gameId'], 'V75_2026-12-12_33_5')
+        self.assertEqual([[h['number'] for h in leg['selected']] for leg in r['legs']],
+                         [[2,3,8,9],[2,5,6,8,9],[9],[3,4,6,14,15],[4],[2,5,7,10],[1,7,12,15]])
+        self.assertEqual(r['rows'], 1600)
+        self.assertEqual(r['winningRows'], {'5':4,'6':0,'7':0})
+        self.assertEqual(r['paidOutSEK'], 88)
+        self.assertEqual(r['netSEK'], -872)
+        self.assertTrue(all(leg['reserves'] is None for leg in r['legs']))
+        self.assertIsNone(r['reserveActivation'])
+        evidence = ROOT / r['sourceEvidencePath']
+        self.assertEqual(hashlib.sha256(gzip.decompress(evidence.read_bytes())).hexdigest(), r['sourceSha256'])
+        receipt = ROOT / r['receiptEvidence']['path']
+        self.assertEqual(hashlib.sha256(receipt.read_bytes()).hexdigest(), r['receiptEvidence']['sha256'])
+        report = json.loads((ROOT / 'efteranalys/2026-12-12/results.json').read_text())
+        self.assertEqual(report['confirmedUserCoupon']['paidOutSEK'], 88)
+        self.assertEqual(report['confirmedUserCoupon']['status'], 'verified')
+        self.assertIn('Ej visade', self.html)
+        self.assertIn('−872 kr', self.html)
 
     def test_dead_heats_and_jackpot(self):
         jagersro = next(r for r in self.data['rounds'] if r['date'] == '2026-10-24')
@@ -71,7 +96,7 @@ class ResultsTest(unittest.TestCase):
         self.assertEqual(bjerke['payouts']['6']['amountSEK'], 0)
 
     def test_new_v75_receipts_keep_full_stake_and_reserves(self):
-        self.assertEqual(len({r['date'] for r in self.data['rounds']}), 10)
+        self.assertEqual(len({r['date'] for r in self.data['rounds']}), 11)
         aby = next(r for r in self.data['rounds'] if r['date'] == '2026-12-05')
         self.assertEqual(aby['rows'], 1536)
         self.assertEqual(aby['stakeFraction'], 1)

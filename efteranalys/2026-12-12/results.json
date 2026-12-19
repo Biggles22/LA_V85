@@ -4200,8 +4200,33 @@
     }
   },
   "confirmedUserCoupon": {
-    "status": "missing",
-    "note": "Bekräftad kupong för denna omgång saknas i repot."
+    "status": "verified",
+    "receiptCheckedAt": "2026-12-19T11:09:01.588471+01:00",
+    "dataPath": "resultat/data.json",
+    "receiptEvidence": {
+      "path": "resultat/kvitton/2026-12-12.png",
+      "sha256": "9eb948b52ab01e98a90dcc155ab17c9fe61d9a0799a131c8fcdb088d4c71fa86",
+      "confirmedAt": "2026-12-19T11:09:01.588471+01:00",
+      "originalSha256": "622178d10fde552c9f130a0237edfc53889412dc500b0c237add725d7d2969fc",
+      "imageNote": "Synligt innehåll bevarat i PNG-format utan ursprunglig bildmetadata."
+    },
+    "submittedAt": "2026-12-12 13:11",
+    "rows": 1600,
+    "rowPriceSEK": 0.6,
+    "stakeFraction": 1,
+    "costSEK": 960,
+    "hits": 5,
+    "winningRows": {
+      "5": 4,
+      "6": 0,
+      "7": 0
+    },
+    "prizeSEK": 88,
+    "netSEK": -872,
+    "paidOutSEK": 88,
+    "selectionBasis": "Hästarna som visas på rättad kupong. Ursprunglig reservordning och eventuell reservaktivering framgår inte av bilden.",
+    "reserveActivation": null,
+    "note": "Bekräftad rättad kupong, 5 av 7 rätt. Utbetalt 88 kr enligt kvittot; originalreservordning saknas."
   },
   "cumulative": {
     "roundDates": [
@@ -4476,5 +4501,16 @@
       "candidates": 9
     },
     "note": "Skilda veckoversioner och källtäckning. Kumulativ uppföljning av publicerade primärfrysningar."
-  }
+  },
+  "correctedAt": "2026-12-19T11:09:01.588471+01:00",
+  "corrections": [
+    {
+      "at": "2026-12-19T11:09:01.588471+01:00",
+      "reason": "Rättad Östersundskupong mottagen från användaren 19 december och avstämd mot officiella resultat. Ingen förhandsprognos ändrad.",
+      "previousConfirmedUserCoupon": {
+        "status": "missing",
+        "note": "Bekräftad kupong för denna omgång saknas i repot."
+      }
+    }
+  ]
 }

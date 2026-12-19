@@ -116,7 +116,7 @@ Efter `python3 scripts/update_current_round.py`, kör `python3 scripts/update_cu
 
 ## Våra inlämnade resultat
 
-`resultat/` samlar användarens sex V85-kuponger från oktober–november 2026. `data.json` bevarar alla streck, reserver, inlämningstider, ATG-källor, SHA-256 för källsvaren, vinnare och utdelningsberäkningar. HTML är förgenererad och läsbar utan JavaScript. Filtret påverkar bara omgångslistan; totalsiffrorna avser alla sex. Beräknad utdelning är inte verifierad kontoutbetalning. Alla sex kuponger har 50 % insats och inga valda strykningar. Jägersros döda lopp har flera godkända vinnare per avdelning; en rad räknas endast en gång. Nya kuponger kräver ny avläsning, kontroll av strykningar/reserver och ny beräkning. Startsidan och huvudmenyn länkar till resultatöversikten.
+`resultat/` samlar användarens elva inlämnade V75- och V85-kuponger från 3 oktober till 12 december 2026. `data.json` bevarar streck, kända reserver, inlämningstider, ATG-källor, SHA-256 för källsvaren, vinnare och utdelningsberäkningar. HTML är förgenererad; totalsiffrorna avser alla elva kuponger. Åtta V85-kuponger har 50 % insats och tre V75-kuponger 100 %. Östersundskvittot visar utbetalt 88 kr; ursprunglig reservordning och eventuell reservaktivering saknas. Övriga utdelningar beräknas från officiella ATG-resultat och är inte verifierade kontoutbetalningar. Döda lopp räknas en gång per systemrad. Nya kvitton ska kontrolleras mot rätt officiella resultat; äldre förhandsfrysningar ändras aldrig.
 
 - `uppdateringar/2026-11-21/` — primär lördagsuppdatering före spelstopp för Jägersro 21 november.
 - `research/comparison/2026-11-21/prestart-index.json` — pekar ut den gemensamma primära lördagsfrysningen `20261121T110417Z`.
