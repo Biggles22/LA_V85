@@ -2,8 +2,8 @@
   "schemaVersion": 2,
   "roundId": "2026-12-19-halmstad",
   "gameId": "V75_2026-12-19_18_5",
-  "snapshotId": "92e624815842e80136aa8bbe8f2afcb4d22104f21570f16cf79cbcb7d81f0ed4",
-  "retrievedAt": "2026-12-19T10:41:48.629937+01:00",
+  "snapshotId": "a6400704de82943d61161a42e10e581b7f58dace33f2fb232cd71a126cf60e95",
+  "retrievedAt": "2026-12-19T12:03:21.406468+01:00",
   "method": "Preliminär delranking från historisk form, klass och tempo/spår där underlag finns. Ingen kalibrerad vinstchans eller tränad XGBoost/CatBoost-prognos.",
   "races": [
     {

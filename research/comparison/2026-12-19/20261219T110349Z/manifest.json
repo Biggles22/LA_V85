@@ -1,0 +1,115 @@
+{
+  "schemaVersion": 1,
+  "batchId": "20261219T110349Z",
+  "roundId": "2026-12-19-halmstad",
+  "gameId": "V75_2026-12-19_18_5",
+  "snapshotId": "a6400704de82943d61161a42e10e581b7f58dace33f2fb232cd71a126cf60e95",
+  "capturedAt": "2026-12-19T11:05:17.121310+00:00",
+  "immutable": true,
+  "files": {
+    "analysis.json": {
+      "sha256": "06d05149a717c97301becfe92ea8d3a4aa49fd3ee89d0b8dc144dfd52ab64b24",
+      "bytes": 78899
+    },
+    "changes-from-tidigare-lordag.json": {
+      "sha256": "d6a212efa2637621554b620d0464d77086bf1d301a649076dcbc5778ac44bbf3",
+      "bytes": 32827
+    },
+    "data.json": {
+      "sha256": "5104bb6f3130764d35d549a7d416ce2735a6390a0136d1df914fedffe5c8c7a4",
+      "bytes": 36421
+    },
+    "external-sources.json": {
+      "sha256": "7cdbaaf17db644c40af6821553f9f3f8f5c057a4eed1e58ed2ad1b6753ec8f86",
+      "bytes": 12522
+    },
+    "form.json": {
+      "sha256": "5468954504010baa177117d67fd0fc23221ab54e161c3f68e93d9b51672117a7",
+      "bytes": 259111
+    },
+    "manual-review.json": {
+      "sha256": "20c4e1363f39db412d3895a0fe8b0e597d8ac66f524de40ac66f76da322ef97c",
+      "bytes": 274852
+    },
+    "market.json": {
+      "sha256": "e3a414385cd6090c21779435b7568c357a4c98ab35713c9d2d3c67a2d55fb3c7",
+      "bytes": 3227
+    },
+    "model.json": {
+      "sha256": "2a97d7766263af2360dde58c1154412395eb241dce9a49ab8c1658a696a51898",
+      "bytes": 167144
+    },
+    "models.json": {
+      "sha256": "286d311156476aa8e85fa6fdb8aa55d5e2faf095fbf466c400fdbae7cb148f4e",
+      "bytes": 971997
+    },
+    "published-data.json": {
+      "sha256": "0d5a1154a5280622352a5509ff9b9c7bf3f86d92563ce76b5bf86980da725ed2",
+      "bytes": 36422
+    },
+    "raw/20261219T110349Z_2026-12-19_18_10.json.gz": {
+      "sha256": "95d2dfbe00e86602a7ee8505bb745b5036887da0261be05b7c2df59a46b81b81",
+      "bytes": 12191
+    },
+    "raw/20261219T110349Z_2026-12-19_18_11.json.gz": {
+      "sha256": "5ca6aacaa906d13303265f2270f2ca61d0db608e1f7e5bc4301b8cb81b820c7a",
+      "bytes": 14745
+    },
+    "raw/20261219T110349Z_2026-12-19_18_5.json.gz": {
+      "sha256": "6f0905e689f1819c23d31c6e4aa660f39b8a3416174f7ccb693013a750c67f53",
+      "bytes": 11448
+    },
+    "raw/20261219T110349Z_2026-12-19_18_6.json.gz": {
+      "sha256": "67dd5f0d7a2e5903889a5c4e5b3d2f27be5ddd4149186267a215b8e3d8d48a7b",
+      "bytes": 14398
+    },
+    "raw/20261219T110349Z_2026-12-19_18_7.json.gz": {
+      "sha256": "97b99c419942460f808b40508316d2fb7a5510631acfb4895001b7181adca492",
+      "bytes": 10772
+    },
+    "raw/20261219T110349Z_2026-12-19_18_8.json.gz": {
+      "sha256": "4b0bc9ca0cbf163d742c917e17022291394d7aaaffa3de2d63c42d7559497357",
+      "bytes": 14506
+    },
+    "raw/20261219T110349Z_2026-12-19_18_9.json.gz": {
+      "sha256": "bcb08388abae953562cfdf121c03345c0cb8654195934b0454c29d642b1e2cbf",
+      "bytes": 11530
+    },
+    "raw/20261219T110349Z_game.json.gz": {
+      "sha256": "2122db8368d50c9cc9a909f6625cfe436e57d45f84465c0db48d2135d31e2e4b",
+      "bytes": 43878
+    },
+    "raw/compare_current_models.py": {
+      "sha256": "8e7738e096c5580c36dc865df1cb485bf280fb2c1d097a1cb1de049eb057a1c1",
+      "bytes": 10527
+    },
+    "raw/external_prestart.py": {
+      "sha256": "5b498c7ff689af6c3e8cf9412576256dfb00027f372fe64eb4ff81c9fc1693f1",
+      "bytes": 5996
+    },
+    "raw/preview_changes.py": {
+      "sha256": "4abbaede46ca3aff922ed3af1e49d43af2a73168d74586e8908d181a586e4642",
+      "bytes": 2254
+    },
+    "raw/publish_saturday_prestart.py": {
+      "sha256": "899beb34fb36d9cdc627a6ce51df893205cb18864e59a2ab65c4472a99ee30af",
+      "bytes": 36091
+    },
+    "raw/rank_current_catboost.py": {
+      "sha256": "b0d573b58af922996f9ece4b092e6d8de6718d736e1be601599b65f7aba75776",
+      "bytes": 12585
+    },
+    "raw/report.html": {
+      "sha256": "0c7270808dd70e20b1ab4f062699aa354527ebf2012f3e01708f1fdb9728e460",
+      "bytes": 64413
+    },
+    "verification.json": {
+      "sha256": "0677df6b593e4422071a35d5b14e3b7b586d84db916a6a364210a1512121ac0f",
+      "bytes": 835
+    },
+    "versions.json": {
+      "sha256": "7b0a31578cc7a33b5af179229986e25890a597dcebae70ac34f750829b0250d2",
+      "bytes": 1651
+    }
+  }
+}

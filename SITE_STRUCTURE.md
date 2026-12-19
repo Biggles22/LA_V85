@@ -2,7 +2,7 @@
 
 ## Aktuell omgång
 
-`rounds.json` väljer aktuell omgång. Aktuell arbetsyta är V75 Halmstad 2026-12-19: 7 lopp, 92 anmälda och 89 aktiva är identitetskontrollerade mot ATG:s lördagssnapshot med källtid 2026-12-19T10:39:00+01:00. Startlista, form, historisk CatBoost, experimentell utökad CatBoost och marknadsbaslinje är bundna till samma snapshot. Lördagsrapport med preliminära bedömningar finns under `uppdateringar/2026-12-19/` och primär oföränderlig frysning under `research/comparison/2026-12-19/20261219T094203Z/`. Historikmodellens publicerade testmått avser V85 och ska inte presenteras som separat V75-validering. Tidigare frysningar och arkiv är oförändrade.
+`rounds.json` väljer aktuell omgång. Aktuell arbetsyta är V75 Halmstad 2026-12-19: 7 lopp, 92 anmälda och 89 aktiva är identitetskontrollerade mot ATG:s lördagssnapshot med källtid 2026-12-19T12:03:00+01:00. Startlista, form, historisk CatBoost, experimentell utökad CatBoost och marknadsbaslinje är bundna till samma snapshot. Slutlig förhandsrapport finns under `uppdateringar/2026-12-19/` och primär oföränderlig frysning under `research/comparison/2026-12-19/20261219T110349Z/`. Historikmodellens publicerade testmått avser V85 och ska inte presenteras som separat V75-validering. Tidigare frysningar och arkiv är oförändrade.
 
 Huvudmenyn har tre delar: **Lördagens V85**, **Historik**, **Metod & resultat**. Startsidan har ankarlänkar till **Skrällförslag**, **Spikförslag**, **Lopp för lopp** och **Mitt urval**. En avdelning visas åt gången med sökning, sortering och hästkort i mobilvy.
 

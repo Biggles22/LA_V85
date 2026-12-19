@@ -1,0 +1,161 @@
+{
+  "capturedAt": "2026-12-19T12:03:11.859791+01:00",
+  "sourceAt": "2026-12-19T12:03:00+01:00",
+  "snapshotId": "a6400704de82943d61161a42e10e581b7f58dace33f2fb232cd71a126cf60e95",
+  "races": [
+    {
+      "leg": 1,
+      "raceId": "2026-12-19_18_5",
+      "top3": [
+        {
+          "number": 3,
+          "name": "Wiener Sängerknabe",
+          "pct": 33.03
+        },
+        {
+          "number": 12,
+          "name": "Wingait Stefan",
+          "pct": 21.35
+        },
+        {
+          "number": 5,
+          "name": "Paleo Boko",
+          "pct": 17.2
+        }
+      ],
+      "strictOrderedTop3Eligible": true
+    },
+    {
+      "leg": 2,
+      "raceId": "2026-12-19_18_6",
+      "top3": [
+        {
+          "number": 5,
+          "name": "Mellby Nosey",
+          "pct": 25.66
+        },
+        {
+          "number": 15,
+          "name": "May Day",
+          "pct": 19.86
+        },
+        {
+          "number": 1,
+          "name": "Matrix",
+          "pct": 12.8
+        }
+      ],
+      "strictOrderedTop3Eligible": true
+    },
+    {
+      "leg": 3,
+      "raceId": "2026-12-19_18_7",
+      "top3": [
+        {
+          "number": 6,
+          "name": "Million Moni",
+          "pct": 68.43
+        },
+        {
+          "number": 4,
+          "name": "Harmonique Dream",
+          "pct": 11.25
+        },
+        {
+          "number": 1,
+          "name": "Global Heartbreak",
+          "pct": 6.49
+        }
+      ],
+      "strictOrderedTop3Eligible": true
+    },
+    {
+      "leg": 4,
+      "raceId": "2026-12-19_18_8",
+      "top3": [
+        {
+          "number": 3,
+          "name": "Notorious Jog",
+          "pct": 49.22
+        },
+        {
+          "number": 14,
+          "name": "Henrik S.H.",
+          "pct": 21.16
+        },
+        {
+          "number": 13,
+          "name": "Stensjös Farit",
+          "pct": 10.33
+        }
+      ],
+      "strictOrderedTop3Eligible": true
+    },
+    {
+      "leg": 5,
+      "raceId": "2026-12-19_18_9",
+      "top3": [
+        {
+          "number": 6,
+          "name": "I.D.Jee Jazz",
+          "pct": 44.5
+        },
+        {
+          "number": 3,
+          "name": "Levelup",
+          "pct": 27.14
+        },
+        {
+          "number": 5,
+          "name": "Motson",
+          "pct": 12.48
+        }
+      ],
+      "strictOrderedTop3Eligible": true
+    },
+    {
+      "leg": 6,
+      "raceId": "2026-12-19_18_10",
+      "top3": [
+        {
+          "number": 2,
+          "name": "Bonus Credit",
+          "pct": 26.18
+        },
+        {
+          "number": 5,
+          "name": "Fly Express",
+          "pct": 25.41
+        },
+        {
+          "number": 8,
+          "name": "Kaiser Mearas",
+          "pct": 17.36
+        }
+      ],
+      "strictOrderedTop3Eligible": true
+    },
+    {
+      "leg": 7,
+      "raceId": "2026-12-19_18_11",
+      "top3": [
+        {
+          "number": 1,
+          "name": "It's Sizzling Away",
+          "pct": 47.02
+        },
+        {
+          "number": 15,
+          "name": "Dark Photon Face",
+          "pct": 17.67
+        },
+        {
+          "number": 13,
+          "name": "Staro Steven",
+          "pct": 11.33
+        }
+      ],
+      "strictOrderedTop3Eligible": true
+    }
+  ]
+}

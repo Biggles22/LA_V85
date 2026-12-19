@@ -3,9 +3,9 @@
   "version": "2026-12-19-saturday-final",
   "roundId": "2026-12-19-halmstad",
   "gameId": "V75_2026-12-19_18_5",
-  "snapshotId": "92e624815842e80136aa8bbe8f2afcb4d22104f21570f16cf79cbcb7d81f0ed4",
-  "sourceAt": "2026-12-19T10:39:00+01:00",
-  "reviewedAt": "2026-12-19T10:43:55.665007+01:00",
+  "snapshotId": "a6400704de82943d61161a42e10e581b7f58dace33f2fb232cd71a126cf60e95",
+  "sourceAt": "2026-12-19T12:03:00+01:00",
+  "reviewedAt": "2026-12-19T12:04:45.639572+01:00",
   "status": "SATURDAY_FINAL_PRESTART",
   "picks": [
     {
@@ -16,14 +16,14 @@
       "postPosition": 6,
       "distance": 2140,
       "scratched": false,
-      "pct": 4.0,
-      "odds": 17.17,
+      "pct": 3.63,
+      "odds": 24.13,
       "oddsCapped": false,
-      "trend": -1.17,
+      "trend": -0.65,
       "history": [],
       "leg": 6,
       "historicalRank": 1,
-      "expandedRank": 9,
+      "expandedRank": 10,
       "formProxy": {
         "rank": 2,
         "covered": 12,
@@ -107,8 +107,8 @@
         "american": 0.0,
         "sulky_changed": 0.0
       },
-      "reason": "Historikrank 1, utökad rank 9; 2 segrar och 4 topp tre i femstartersunderlaget. Formproxy 2/12. Klassproxy 5/11. Kusk: Victor S Sundgren. Anmält skor fram. Anmält skor bak. 24 dagar sedan senaste start.",
-      "risk": "Motbud: Fly Express, Bonus Credit. Spår 6, 2140 meter auto; faktisk spetschans och dagsform är inte verifierade. Yttre spår kan ge en krävande väg in i första sväng. Den utökade modellen ger svagt stöd.",
+      "reason": "Historikrank 1, utökad rank 10; 2 segrar och 4 topp tre i femstartersunderlaget. Formproxy 2/12. Klassproxy 5/11. Kusk: Victor S Sundgren. Anmält skor fram. Anmält skor bak. 24 dagar sedan senaste start.",
+      "risk": "Motbud: Bonus Credit, Fly Express. Spår 6, 2140 meter auto; faktisk spetschans och dagsform är inte verifierade. Yttre spår kan ge en krävande väg in i första sväng. Den utökade modellen ger svagt stöd.",
       "sources": [
         "https://www.atg.se/services/racinginfo/v1/api/games/V75_2026-12-19_18_5",
         "https://www.atg.se/services/racinginfo/v1/api/races/2026-12-19_18_10/extended"
@@ -132,14 +132,14 @@
       "postPosition": 5,
       "distance": 2140,
       "scratched": false,
-      "pct": 5.67,
-      "odds": 10.25,
+      "pct": 5.51,
+      "odds": 11.41,
       "oddsCapped": false,
-      "trend": -0.25,
+      "trend": -0.3,
       "history": [],
       "leg": 7,
       "historicalRank": 1,
-      "expandedRank": 4,
+      "expandedRank": 5,
       "formProxy": {
         "rank": 3,
         "covered": 14,
@@ -223,7 +223,7 @@
         "american": 0.0,
         "sulky_changed": 0.0
       },
-      "reason": "Historikrank 1, utökad rank 4; 1 segrar och 4 topp tre i femstartersunderlaget. Formproxy 3/14. Klassproxy 7/14. Kusk: Tyler Mifsud. Anmält skor fram. Anmält skor bak. 15 dagar sedan senaste start.",
+      "reason": "Historikrank 1, utökad rank 5; 1 segrar och 4 topp tre i femstartersunderlaget. Formproxy 3/14. Klassproxy 7/14. Kusk: Tyler Mifsud. Anmält skor fram. Anmält skor bak. 15 dagar sedan senaste start.",
       "risk": "Motbud: It's Sizzling Away, Dark Photon Face. Spår 5, 2140 meter volte; faktisk spetschans och dagsform är inte verifierade.",
       "sources": [
         "https://www.atg.se/services/racinginfo/v1/api/games/V75_2026-12-19_18_5",
@@ -248,10 +248,10 @@
       "postPosition": 8,
       "distance": 2140,
       "scratched": false,
-      "pct": 5.6,
-      "odds": 10.71,
+      "pct": 5.49,
+      "odds": 14.62,
       "oddsCapped": false,
-      "trend": -0.16,
+      "trend": -0.24,
       "history": [],
       "leg": 2,
       "historicalRank": 2,
@@ -366,10 +366,10 @@
       "postPosition": 6,
       "distance": 2140,
       "scratched": false,
-      "pct": 66.84,
-      "odds": 2.16,
+      "pct": 68.43,
+      "odds": 1.94,
       "oddsCapped": false,
-      "trend": 3.97,
+      "trend": 2.75,
       "history": [],
       "leg": 3,
       "historicalRank": 1,
@@ -472,12 +472,12 @@
         {
           "number": 4,
           "name": "Harmonique Dream",
-          "pct": 11.84
+          "pct": 11.25
         },
         {
           "number": 1,
           "name": "Global Heartbreak",
-          "pct": 7.1
+          "pct": 6.49
         }
       ]
     },
@@ -489,10 +489,10 @@
       "postPosition": 6,
       "distance": 1640,
       "scratched": false,
-      "pct": 44.7,
-      "odds": 2.41,
+      "pct": 44.5,
+      "odds": 2.43,
       "oddsCapped": false,
-      "trend": 0.35,
+      "trend": -0.72,
       "history": [],
       "leg": 5,
       "historicalRank": 1,
@@ -583,12 +583,12 @@
         {
           "number": 3,
           "name": "Levelup",
-          "pct": 26.52
+          "pct": 27.14
         },
         {
           "number": 5,
           "name": "Motson",
-          "pct": 12.43
+          "pct": 12.48
         }
       ]
     }
@@ -602,14 +602,14 @@
       "postPosition": 6,
       "distance": 2140,
       "scratched": false,
-      "pct": 4.0,
-      "odds": 17.17,
+      "pct": 3.63,
+      "odds": 24.13,
       "oddsCapped": false,
-      "trend": -1.17,
+      "trend": -0.65,
       "history": [],
       "leg": 6,
       "historicalRank": 1,
-      "expandedRank": 9,
+      "expandedRank": 10,
       "formProxy": {
         "rank": 2,
         "covered": 12,
@@ -693,8 +693,8 @@
         "american": 0.0,
         "sulky_changed": 0.0
       },
-      "reason": "Historikrank 1, utökad rank 9; 2 segrar och 4 topp tre i femstartersunderlaget. Formproxy 2/12. Klassproxy 5/11. Kusk: Victor S Sundgren. Anmält skor fram. Anmält skor bak. 24 dagar sedan senaste start.",
-      "risk": "Motbud: Fly Express, Bonus Credit. Spår 6, 2140 meter auto; faktisk spetschans och dagsform är inte verifierade. Yttre spår kan ge en krävande väg in i första sväng. Den utökade modellen ger svagt stöd.",
+      "reason": "Historikrank 1, utökad rank 10; 2 segrar och 4 topp tre i femstartersunderlaget. Formproxy 2/12. Klassproxy 5/11. Kusk: Victor S Sundgren. Anmält skor fram. Anmält skor bak. 24 dagar sedan senaste start.",
+      "risk": "Motbud: Bonus Credit, Fly Express. Spår 6, 2140 meter auto; faktisk spetschans och dagsform är inte verifierade. Yttre spår kan ge en krävande väg in i första sväng. Den utökade modellen ger svagt stöd.",
       "sources": [
         "https://www.atg.se/services/racinginfo/v1/api/games/V75_2026-12-19_18_5",
         "https://www.atg.se/services/racinginfo/v1/api/races/2026-12-19_18_10/extended"
@@ -717,14 +717,14 @@
       "postPosition": 5,
       "distance": 2140,
       "scratched": false,
-      "pct": 5.67,
-      "odds": 10.25,
+      "pct": 5.51,
+      "odds": 11.41,
       "oddsCapped": false,
-      "trend": -0.25,
+      "trend": -0.3,
       "history": [],
       "leg": 7,
       "historicalRank": 1,
-      "expandedRank": 4,
+      "expandedRank": 5,
       "formProxy": {
         "rank": 3,
         "covered": 14,
@@ -808,7 +808,7 @@
         "american": 0.0,
         "sulky_changed": 0.0
       },
-      "reason": "Historikrank 1, utökad rank 4; 1 segrar och 4 topp tre i femstartersunderlaget. Formproxy 3/14. Klassproxy 7/14. Kusk: Tyler Mifsud. Anmält skor fram. Anmält skor bak. 15 dagar sedan senaste start.",
+      "reason": "Historikrank 1, utökad rank 5; 1 segrar och 4 topp tre i femstartersunderlaget. Formproxy 3/14. Klassproxy 7/14. Kusk: Tyler Mifsud. Anmält skor fram. Anmält skor bak. 15 dagar sedan senaste start.",
       "risk": "Motbud: It's Sizzling Away, Dark Photon Face. Spår 5, 2140 meter volte; faktisk spetschans och dagsform är inte verifierade.",
       "sources": [
         "https://www.atg.se/services/racinginfo/v1/api/games/V75_2026-12-19_18_5",
@@ -832,10 +832,10 @@
       "postPosition": 8,
       "distance": 2140,
       "scratched": false,
-      "pct": 5.6,
-      "odds": 10.71,
+      "pct": 5.49,
+      "odds": 14.62,
       "oddsCapped": false,
-      "trend": -0.16,
+      "trend": -0.24,
       "history": [],
       "leg": 2,
       "historicalRank": 2,
@@ -947,10 +947,10 @@
       "postPosition": 1,
       "distance": 2160,
       "scratched": false,
-      "pct": 7.62,
-      "odds": 7.23,
+      "pct": 7.43,
+      "odds": 8.7,
       "oddsCapped": false,
-      "trend": -0.23,
+      "trend": -0.37,
       "history": [],
       "leg": 7,
       "historicalRank": 2,
@@ -1062,14 +1062,14 @@
       "postPosition": 2,
       "distance": 2160,
       "scratched": false,
-      "pct": 0.76,
-      "odds": 36.91,
+      "pct": 0.7,
+      "odds": 52.67,
       "oddsCapped": false,
-      "trend": -0.13,
+      "trend": -0.07,
       "history": [],
       "leg": 2,
       "historicalRank": 3,
-      "expandedRank": 12,
+      "expandedRank": 13,
       "formProxy": {
         "rank": 3,
         "covered": 15,
@@ -1153,7 +1153,7 @@
         "american": 0.0,
         "sulky_changed": 0.0
       },
-      "reason": "Historikrank 3, utökad rank 12; 1 segrar och 3 topp tre i femstartersunderlaget. Formproxy 3/15. Klassproxy 2/15. Kusk: Per Linderoth. Anmält skor fram. Anmält skor bak. 24 dagar sedan senaste start.",
+      "reason": "Historikrank 3, utökad rank 13; 1 segrar och 3 topp tre i femstartersunderlaget. Formproxy 3/15. Klassproxy 2/15. Kusk: Per Linderoth. Anmält skor fram. Anmält skor bak. 24 dagar sedan senaste start.",
       "risk": "Motbud: Mellby Nosey, May Day. Spår 2, 2160 meter volte; faktisk spetschans och dagsform är inte verifierade. Tillägg 20 meter från grunddistansen. Den utökade modellen ger svagt stöd.",
       "sources": [
         "https://www.atg.se/services/racinginfo/v1/api/games/V75_2026-12-19_18_5",
@@ -1184,10 +1184,10 @@
       "postPosition": 7,
       "distance": 2140,
       "scratched": false,
-      "pct": 1.8,
-      "odds": 10.14,
+      "pct": 1.81,
+      "odds": 11.9,
       "oddsCapped": false,
-      "trend": 0.02,
+      "trend": -0.06,
       "history": [],
       "leg": 3,
       "historicalRank": 3,
@@ -1299,10 +1299,10 @@
       "postPosition": 7,
       "distance": 1640,
       "scratched": false,
-      "pct": 4.56,
-      "odds": 19.35,
+      "pct": 4.49,
+      "odds": 18.18,
       "oddsCapped": false,
-      "trend": -0.3,
+      "trend": -0.12,
       "history": [],
       "leg": 5,
       "historicalRank": 3,
@@ -1414,10 +1414,10 @@
       "postPosition": 1,
       "distance": 2140,
       "scratched": false,
-      "pct": 0.78,
-      "odds": 25.1,
+      "pct": 0.72,
+      "odds": 28.91,
       "oddsCapped": false,
-      "trend": -0.19,
+      "trend": -0.08,
       "history": [],
       "leg": 6,
       "historicalRank": 4,
@@ -1506,7 +1506,7 @@
         "sulky_changed": 0.0
       },
       "reason": "Historikrank 4, utökad rank 11; 1 segrar och 2 topp tre i femstartersunderlaget. Formproxy 10/12. Klassproxy 3/11. Kusk: Kevin Oscarsson. Anmält skor fram. Anmält skor bak. 14 dagar sedan senaste start.",
-      "risk": "Motbud: Fly Express, Bonus Credit. Spår 1, 2140 meter auto; faktisk spetschans och dagsform är inte verifierade. Den utökade modellen ger svagt stöd.",
+      "risk": "Motbud: Bonus Credit, Fly Express. Spår 1, 2140 meter auto; faktisk spetschans och dagsform är inte verifierade. Den utökade modellen ger svagt stöd.",
       "sources": [
         "https://www.atg.se/services/racinginfo/v1/api/games/V75_2026-12-19_18_5",
         "https://www.atg.se/services/racinginfo/v1/api/races/2026-12-19_18_10/extended"
@@ -1529,10 +1529,10 @@
       "postPosition": 4,
       "distance": 2160,
       "scratched": false,
-      "pct": 0.86,
-      "odds": 14.32,
+      "pct": 0.8,
+      "odds": 18.39,
       "oddsCapped": false,
-      "trend": -0.03,
+      "trend": -0.12,
       "history": [],
       "leg": 7,
       "historicalRank": 4,
@@ -1644,14 +1644,14 @@
       "postPosition": 4,
       "distance": 2160,
       "scratched": false,
-      "pct": 1.18,
-      "odds": 12.37,
+      "pct": 1.19,
+      "odds": 15.28,
       "oddsCapped": false,
-      "trend": 0.08,
+      "trend": -0.01,
       "history": [],
       "leg": 4,
       "historicalRank": 4,
-      "expandedRank": 7,
+      "expandedRank": 8,
       "formProxy": {
         "rank": 14,
         "covered": 14,
@@ -1735,7 +1735,7 @@
         "american": 0.0,
         "sulky_changed": 0.0
       },
-      "reason": "Historikrank 4, utökad rank 7; 0 segrar och 1 topp tre i femstartersunderlaget. Formproxy 14/14. Klassproxy 2/13. Kusk: Wilma Karlsson. Anmält skor fram. Anmält skor bak. 14 dagar sedan senaste start.",
+      "reason": "Historikrank 4, utökad rank 8; 0 segrar och 1 topp tre i femstartersunderlaget. Formproxy 14/14. Klassproxy 2/13. Kusk: Wilma Karlsson. Anmält skor fram. Anmält skor bak. 14 dagar sedan senaste start.",
       "risk": "Motbud: Notorious Jog, Henrik S.H.. Spår 4, 2160 meter volte; faktisk spetschans och dagsform är inte verifierade. Tillägg 20 meter från grunddistansen. Den utökade modellen ger svagt stöd.",
       "sources": [
         "https://www.atg.se/services/racinginfo/v1/api/games/V75_2026-12-19_18_5",
@@ -1759,14 +1759,14 @@
       "postPosition": 4,
       "distance": 2140,
       "scratched": false,
-      "pct": 4.99,
-      "odds": 11.32,
+      "pct": 5.31,
+      "odds": 10.71,
       "oddsCapped": false,
-      "trend": 0.91,
+      "trend": 0.59,
       "history": [],
       "leg": 1,
       "historicalRank": 4,
-      "expandedRank": 5,
+      "expandedRank": 4,
       "formProxy": {
         "rank": 1,
         "covered": 11,
@@ -1845,7 +1845,7 @@
         "american": 0.0,
         "sulky_changed": 0.0
       },
-      "reason": "Historikrank 4, utökad rank 5; 2 segrar och 5 topp tre i femstartersunderlaget. Formproxy 1/11. Kusk: Nicklas Korfitsen. Anmält skor fram. Anmält skor bak. 19 dagar sedan senaste start.",
+      "reason": "Historikrank 4, utökad rank 4; 2 segrar och 5 topp tre i femstartersunderlaget. Formproxy 1/11. Kusk: Nicklas Korfitsen. Anmält skor fram. Anmält skor bak. 19 dagar sedan senaste start.",
       "risk": "Motbud: Wiener Sängerknabe, Wingait Stefan. Spår 4, 2140 meter auto; faktisk spetschans och dagsform är inte verifierade.",
       "sources": [
         "https://www.atg.se/services/racinginfo/v1/api/games/V75_2026-12-19_18_5",
@@ -1869,14 +1869,14 @@
       "postPosition": 6,
       "distance": 2140,
       "scratched": false,
-      "pct": 5.86,
-      "odds": 8.86,
+      "pct": 6.04,
+      "odds": 7.72,
       "oddsCapped": false,
-      "trend": 0.55,
+      "trend": 0.37,
       "history": [],
       "leg": 4,
       "historicalRank": 5,
-      "expandedRank": 3,
+      "expandedRank": 4,
       "formProxy": {
         "rank": 13,
         "covered": 14,
@@ -1960,7 +1960,7 @@
         "american": 0.0,
         "sulky_changed": 0.0
       },
-      "reason": "Historikrank 5, utökad rank 3; 0 segrar och 2 topp tre i femstartersunderlaget. Formproxy 13/14. Klassproxy 4/13. Kusk: Thomas Uhrberg. Anmält skor fram. Anmält skor bak. 45 dagar sedan senaste start.",
+      "reason": "Historikrank 5, utökad rank 4; 0 segrar och 2 topp tre i femstartersunderlaget. Formproxy 13/14. Klassproxy 4/13. Kusk: Thomas Uhrberg. Anmält skor fram. Anmält skor bak. 45 dagar sedan senaste start.",
       "risk": "Motbud: Notorious Jog, Henrik S.H.. Spår 6, 2140 meter volte; faktisk spetschans och dagsform är inte verifierade.",
       "sources": [
         "https://www.atg.se/services/racinginfo/v1/api/games/V75_2026-12-19_18_5",
@@ -1984,10 +1984,10 @@
       "postPosition": 1,
       "distance": 2140,
       "scratched": false,
-      "pct": 7.1,
-      "odds": 9.92,
+      "pct": 6.49,
+      "odds": 10.81,
       "oddsCapped": false,
-      "trend": -1.41,
+      "trend": -1.08,
       "history": [],
       "leg": 3,
       "historicalRank": 5,
@@ -2099,10 +2099,10 @@
       "postPosition": 6,
       "distance": 2140,
       "scratched": false,
-      "pct": 7.46,
-      "odds": 17.17,
+      "pct": 6.88,
+      "odds": 20.07,
       "oddsCapped": false,
-      "trend": -0.99,
+      "trend": -1.12,
       "history": [],
       "leg": 1,
       "historicalRank": 5,
@@ -2221,10 +2221,10 @@
       "postPosition": 11,
       "distance": 1640,
       "scratched": false,
-      "pct": 1.07,
-      "odds": 24.48,
+      "pct": 0.96,
+      "odds": 27.62,
       "oddsCapped": false,
-      "trend": -0.22,
+      "trend": -0.17,
       "history": [],
       "leg": 5,
       "historicalRank": 6,
@@ -2336,14 +2336,14 @@
       "postPosition": 9,
       "distance": 2140,
       "scratched": false,
-      "pct": 3.79,
-      "odds": 11.42,
+      "pct": 3.72,
+      "odds": 12.61,
       "oddsCapped": false,
-      "trend": -0.11,
+      "trend": -0.06,
       "history": [],
       "leg": 3,
       "historicalRank": 6,
-      "expandedRank": 5,
+      "expandedRank": 4,
       "formProxy": {
         "rank": 3,
         "covered": 11,
@@ -2427,7 +2427,7 @@
         "american": 0.0,
         "sulky_changed": 0.0
       },
-      "reason": "Historikrank 6, utökad rank 5; 2 segrar och 3 topp tre i femstartersunderlaget. Formproxy 3/11. Klassproxy 2/10. Kusk: Joakim Lövgren. Anmält skor fram. Anmält skor bak. 31 dagar sedan senaste start.",
+      "reason": "Historikrank 6, utökad rank 4; 2 segrar och 3 topp tre i femstartersunderlaget. Formproxy 3/11. Klassproxy 2/10. Kusk: Joakim Lövgren. Anmält skor fram. Anmält skor bak. 31 dagar sedan senaste start.",
       "risk": "Motbud: Million Moni, Harmonique Dream. Spår 9, 2140 meter auto; faktisk spetschans och dagsform är inte verifierade. Bakspår bakom bilen ökar beroendet av ryggar och tempo.",
       "sources": [
         "https://www.atg.se/services/racinginfo/v1/api/games/V75_2026-12-19_18_5",
@@ -2449,121 +2449,6 @@
           "value": 3.15
         }
       ]
-    },
-    {
-      "number": 13,
-      "name": "Stensjös Farit",
-      "driver": "Carl Johan Jepson",
-      "trainer": "Marcus Sundberg",
-      "postPosition": 7,
-      "distance": 2160,
-      "scratched": false,
-      "pct": 9.49,
-      "odds": 5.83,
-      "oddsCapped": false,
-      "trend": 1.96,
-      "history": [],
-      "leg": 4,
-      "historicalRank": 6,
-      "expandedRank": 2,
-      "formProxy": {
-        "rank": 11,
-        "covered": 14,
-        "cutoff": 5,
-        "value": 2.02
-      },
-      "classProxy": {
-        "rank": 5,
-        "covered": 13,
-        "cutoff": 5,
-        "value": 2.51
-      },
-      "lastFive": [
-        {
-          "date": "2026-12-09",
-          "place": 5,
-          "country": "SE",
-          "pastFirstPrize": 3500000.0,
-          "postPosition": 11,
-          "startMethod": "auto",
-          "kmSeconds": 76.8,
-          "galloped": null,
-          "distance": 2640,
-          "raceId": "2026-12-09_15_2"
-        },
-        {
-          "date": "2026-11-30",
-          "place": 0,
-          "country": "SE",
-          "pastFirstPrize": 3500000.0,
-          "postPosition": 9,
-          "startMethod": "auto",
-          "kmSeconds": 78.4,
-          "galloped": true,
-          "distance": 2140,
-          "raceId": "2026-11-30_15_1"
-        },
-        {
-          "date": "2026-11-17",
-          "place": 4,
-          "country": "SE",
-          "pastFirstPrize": 4000000.0,
-          "postPosition": 4,
-          "startMethod": "volte",
-          "kmSeconds": 75.0,
-          "galloped": true,
-          "distance": 2160,
-          "raceId": "2026-11-17_8_6"
-        },
-        {
-          "date": "2026-10-22",
-          "place": 1,
-          "country": "SE",
-          "pastFirstPrize": 3500000.0,
-          "postPosition": 2,
-          "startMethod": "volte",
-          "kmSeconds": 74.3,
-          "galloped": null,
-          "distance": 2160,
-          "raceId": "2026-10-22_32_10"
-        },
-        {
-          "date": "2026-09-29",
-          "place": null,
-          "country": "SE",
-          "pastFirstPrize": 4000000.0,
-          "postPosition": 3,
-          "startMethod": "volte",
-          "kmSeconds": null,
-          "galloped": true,
-          "distance": 2160,
-          "raceId": "2026-09-29_8_5"
-        }
-      ],
-      "equipment": {
-        "age": 7,
-        "front_shoe": 1.0,
-        "back_shoe": 1.0,
-        "front_changed": 0.0,
-        "back_changed": 0.0,
-        "american": 0.0,
-        "sulky_changed": 0.0
-      },
-      "reason": "Historikrank 6, utökad rank 2; 1 segrar och 1 topp tre i femstartersunderlaget. Formproxy 11/14. Klassproxy 5/13. Kusk: Carl Johan Jepson. Anmält skor fram. Anmält skor bak. 10 dagar sedan senaste start.",
-      "risk": "Motbud: Notorious Jog, Henrik S.H.. Spår 7, 2160 meter volte; faktisk spetschans och dagsform är inte verifierade. Tillägg 20 meter från grunddistansen.",
-      "sources": [
-        "https://www.atg.se/services/racinginfo/v1/api/games/V75_2026-12-19_18_5",
-        "https://www.atg.se/services/racinginfo/v1/api/races/2026-12-19_18_8/extended"
-      ],
-      "qualifyingProxies": [
-        {
-          "type": "class",
-          "rank": 5,
-          "covered": 13,
-          "cutoff": 5,
-          "value": 2.51
-        }
-      ]
     }
   ],
   "outsiderRuleSource": "efteranalys/2026-11-21/lessons.json#followUp",
@@ -2572,7 +2457,7 @@
     "rowPriceSource": "https://atg-extern.kb.kundo.se/guide/v75-ar-tillbaka-28-november-2026?category=hast",
     "stakeFraction": 1.0,
     "budgetExampleSEK": 900.0,
-    "budgetSource": "Senast bekräftad kupong 2026-12-05: 921.60 kr. Kostnaden för A jämförs med B.",
+    "budgetSource": "Senast bekräftad kupong 2026-12-12: 960.00 kr. Kostnaden för A jämförs med B.",
     "A": {
       "label": "2 arbetsspikar",
       "selections": [
@@ -2585,8 +2470,8 @@
           15,
           8,
           11,
-          5,
-          1
+          1,
+          5
         ],
         [
           6
@@ -2595,8 +2480,7 @@
           14,
           12,
           3,
-          13,
-          6
+          13
         ],
         [
           6
@@ -2612,7 +2496,8 @@
           5,
           6,
           13,
-          1
+          1,
+          15
         ]
       ],
       "reserveOrder": [
@@ -2656,8 +2541,8 @@
             7,
             2,
             10,
-            3,
             8,
+            3,
             5
           ],
           "basis": "ATG streckandel fallande; startnummer bryter lika värde"
@@ -2665,6 +2550,7 @@
         {
           "leg": 4,
           "numbers": [
+            6,
             2,
             9,
             10,
@@ -2710,13 +2596,12 @@
         {
           "leg": 7,
           "numbers": [
-            15,
             10,
-            4,
             2,
-            14,
-            7,
+            4,
             3,
+            7,
+            14,
             9,
             8,
             12
@@ -2739,8 +2624,8 @@
           15,
           8,
           11,
-          5,
-          1
+          1,
+          5
         ],
         [
           6,
@@ -2750,8 +2635,7 @@
           14,
           12,
           3,
-          13,
-          6
+          13
         ],
         [
           6,
@@ -2768,7 +2652,8 @@
           5,
           6,
           13,
-          1
+          1,
+          15
         ]
       ],
       "reserveOrder": [
@@ -2811,8 +2696,8 @@
             7,
             2,
             10,
-            3,
             8,
+            3,
             5
           ],
           "basis": "ATG streckandel fallande; startnummer bryter lika värde"
@@ -2820,6 +2705,7 @@
         {
           "leg": 4,
           "numbers": [
+            6,
             2,
             9,
             10,
@@ -2864,13 +2750,12 @@
         {
           "leg": 7,
           "numbers": [
-            15,
             10,
-            4,
             2,
-            14,
-            7,
+            4,
             3,
+            7,
+            14,
             9,
             8,
             12
@@ -2891,8 +2776,8 @@
           15,
           8,
           11,
-          5,
-          1
+          1,
+          5
         ],
         [
           6,
@@ -2901,9 +2786,7 @@
         [
           14,
           12,
-          3,
-          13,
-          6
+          3
         ],
         [
           6,
@@ -2919,7 +2802,9 @@
         [
           5,
           6,
-          13
+          13,
+          1,
+          15
         ]
       ],
       "reserveOrder": [
@@ -2964,8 +2849,8 @@
             7,
             2,
             10,
-            3,
             8,
+            3,
             5
           ],
           "basis": "ATG streckandel fallande; startnummer bryter lika värde"
@@ -2973,6 +2858,8 @@
         {
           "leg": 4,
           "numbers": [
+            13,
+            6,
             2,
             9,
             10,
@@ -3017,14 +2904,12 @@
         {
           "leg": 7,
           "numbers": [
-            1,
-            15,
             10,
-            4,
             2,
-            14,
-            7,
+            4,
             3,
+            7,
+            14,
             9,
             8,
             12
@@ -3046,9 +2931,9 @@
           "name": "Wingait Stefan"
         },
         {
-          "leg": 7,
-          "number": 1,
-          "name": "It's Sizzling Away"
+          "leg": 4,
+          "number": 13,
+          "name": "Stensjös Farit"
         }
       ]
     }

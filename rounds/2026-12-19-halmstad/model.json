@@ -3,8 +3,8 @@
   "kind": "CATBOOST_PRESTART_RANKING",
   "roundId": "2026-12-19-halmstad",
   "gameId": "V75_2026-12-19_18_5",
-  "snapshotId": "92e624815842e80136aa8bbe8f2afcb4d22104f21570f16cf79cbcb7d81f0ed4",
-  "generatedAt": "2026-12-19T09:42:03.629469+00:00",
+  "snapshotId": "a6400704de82943d61161a42e10e581b7f58dace33f2fb232cd71a126cf60e95",
+  "generatedAt": "2026-12-19T11:03:49.199716+00:00",
   "model": "CatBoostClassifier",
   "parameters": {
     "iterations": 220,
@@ -5719,12 +5719,12 @@
     {
       "raceId": "2026-12-19_18_5",
       "sourceUrl": "https://www.atg.se/services/racinginfo/v1/api/races/2026-12-19_18_5/extended",
-      "sha256": "65725b6f23e1a56bc1537fdfc2914adfafdf0d1bc15cb5a25d5acd6879afd164"
+      "sha256": "3219701101f062eebb0d2ce86c6336b2012c20714a3fa09f4235007f7db5d19b"
     },
     {
       "raceId": "2026-12-19_18_6",
       "sourceUrl": "https://www.atg.se/services/racinginfo/v1/api/races/2026-12-19_18_6/extended",
-      "sha256": "3e449ba4e49b215529b768798635940dde3877b8a43d10b7c4111a583009a4ec"
+      "sha256": "b5c6a6a8bbf8fded7f34e725e848f7c66b495d10fac57ead59e82ac7e1a8d0f2"
     },
     {
       "raceId": "2026-12-19_18_7",

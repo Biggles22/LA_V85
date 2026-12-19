@@ -201,7 +201,7 @@ def main():
     for source in external["sources"]:
         label = source["name"]
         rankings[label] = {"first": {}, "top3": {}}
-        if source["status"] != "public_numeric_index":
+        if source["status"] not in {"public_numeric_index", "public_ordered_ranking"}:
             continue
         for race in source.get("races", []):
             rid = race["raceId"]

@@ -3,25 +3,25 @@
   "roundId": "2026-12-19-halmstad",
   "gameId": "V75_2026-12-19_18_5",
   "bettingDeadline": "2026-12-19T15:00:00+01:00",
-  "primaryBatch": "20261219T094203Z",
-  "selectedAt": "2026-12-19T10:43:55.665007+01:00",
-  "snapshotId": "92e624815842e80136aa8bbe8f2afcb4d22104f21570f16cf79cbcb7d81f0ed4",
-  "observedAt": "2026-12-19T09:42:14.592913+00:00",
-  "sourceAt": "2026-12-19T10:39:00+01:00",
+  "primaryBatch": "20261219T110349Z",
+  "selectedAt": "2026-12-19T12:04:45.639572+01:00",
+  "snapshotId": "a6400704de82943d61161a42e10e581b7f58dace33f2fb232cd71a126cf60e95",
+  "observedAt": "2026-12-19T11:03:59.998345+00:00",
+  "sourceAt": "2026-12-19T12:03:00+01:00",
   "status": "SATURDAY_FINAL_PRESTART",
   "captureWindow": {
-    "startedAt": "2026-12-19T10:41:38.244878+01:00",
-    "finishedAt": "2026-12-19T10:44:10.437465+01:00"
+    "startedAt": "2026-12-19T12:03:11.859791+01:00",
+    "finishedAt": "2026-12-19T11:05:17.121310+00:00"
   },
   "files": {
-    "manifest": "20261219T094203Z/manifest.json",
-    "analysis": "20261219T094203Z/analysis.json",
-    "manualReview": "20261219T094203Z/manual-review.json",
-    "market": "20261219T094203Z/market.json",
-    "models": "20261219T094203Z/models.json",
-    "externalSources": "20261219T094203Z/external-sources.json",
-    "verification": "20261219T094203Z/verification.json",
-    "versions": "20261219T094203Z/versions.json"
+    "manifest": "20261219T110349Z/manifest.json",
+    "analysis": "20261219T110349Z/analysis.json",
+    "manualReview": "20261219T110349Z/manual-review.json",
+    "market": "20261219T110349Z/market.json",
+    "models": "20261219T110349Z/models.json",
+    "externalSources": "20261219T110349Z/external-sources.json",
+    "verification": "20261219T110349Z/verification.json",
+    "versions": "20261219T110349Z/versions.json"
   },
   "note": "Primär lördagsobservation före verifierat spelstopp. Bedömningarna är preliminära och tidigare frysningar överskrivs inte."
 }

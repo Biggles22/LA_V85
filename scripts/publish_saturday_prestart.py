@@ -93,7 +93,6 @@ def main():
     baseline = previous_batches.get("fredag") or previous_batches.get("torsdag") or previous_batches.get("tidigare-lordag")
     friday_data = baseline[1] if baseline else {"races": [], "snapshotId": None, "turnoverSEK": None}
     friday_models = baseline[2] if baseline else {"races": []}
-    friday_analysis = baseline[3] if baseline else {"spikeCandidates": []}
     friday_report = (dt.datetime.fromisoformat(friday_data["retrievedAt"]).astimezone(TZ).date().isoformat()
                      if baseline else None)
     comparison_note = ("Torsdags- och fredagsunderlag saknas i aktuell main; inga förändringar från dessa dagar kan verifieras."
@@ -104,7 +103,8 @@ def main():
         if missing_day not in comparisons:
             comparison_html += f"<p>{missing_day.capitalize()}: verifierat förhandsunderlag saknas.</p>"
     for day, result in comparisons.items():
-        comparison_html += (f"<p>{esc(day)}: {result['previousSourceAt']}. Omsättning "
+        label = "Lördagsmorgon" if day == "tidigare-lordag" else day.capitalize()
+        comparison_html += (f"<p>{esc(label)}: {result['previousSourceAt']}. Omsättning "
                             f"{result['previousTurnoverSEK']:,.0f} → {data['turnoverSEK']:,.0f} kr. "
                             f"<a href='{{PREFIX}}changes-from-{day}.json'>Fullständiga ändringar</a>.</p>")
     latest_coupon = max(load(ROOT / "resultat/data.json")["rounds"], key=lambda r: r["date"])
@@ -197,15 +197,12 @@ def main():
             picks.append({**item, "type": "outsider"})
             used_legs.add(item["leg"])
 
-    previous_spikes = {(s["leg"], s["number"]) for s in friday_analysis.get("spikeCandidates", [])}
-    if not baseline:
-        # Same consensus rule as the weekly preview, but on today's real snapshot.
-        consensus = [(r["leg"], r["top3"]["historyScore"][0]) for r in models["races"]
-                     if r["top3"]["historyScore"][0] == r["top3"]["expandedScore"][0]]
-        consensus.sort(key=lambda pair: (-horse(*pair)["pct"], pair[0]))
-        previous_spikes = set(consensus[:2])
+    # Reassess the full field at the final capture using the preview consensus rule.
+    consensus = [(r["leg"], r["top3"]["historyScore"][0]) for r in models["races"]
+                 if r["top3"]["historyScore"][0] == r["top3"]["expandedScore"][0]]
+    consensus.sort(key=lambda pair: (-horse(*pair)["pct"], pair[0]))
     spikes = []
-    for leg, number in sorted(previous_spikes):
+    for leg, number in consensus:
         if horse(leg, number)["scratched"]:
             continue
         race_models = next(r for r in models["races"] if r["leg"] == leg)
@@ -226,6 +223,7 @@ def main():
                        "reason": item["reason"] + " Förstaval i båda modellerna i lördagens snapshot.",
                        "risk": item["risk"] + extra})
 
+    spikes = spikes[:2]
     spike_by_leg = {s["leg"]: s for s in spikes}
     selections = []
     for leg in range(1, data["legs"] + 1):
@@ -410,7 +408,7 @@ def main():
         comparison_html += "<p>Ingen tidigare verifierad observation finns för dagens omgång.</p>"
     scratches = [f"V75-{r['leg']} #{h['number']} {h['name']}" for r in races.values() for h in r["starts"] if h["scratched"]]
     all_horses = "".join(f"<details><summary>V75-{p['leg']} #{p['number']} {esc(p['name'])} · {p['pct']:.2f} % · odds {p['odds'] if p['odds'] is not None else 'saknas/censurerat'}</summary><p>{esc(p['reason'])}</p><p>{esc(p['risk'])}</p><p><a href='{esc(p['sources'][1])}'>ATG form- och identitetskälla</a></p></details>" for p in reviewed)
-    report = f'''<!doctype html><html lang="sv"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{esc(data['track'])} {data['date']} – lördagsobservation | V75travet.se</title><link rel="stylesheet" href="../../site-shell.css"><link rel="stylesheet" href="../../v75-brand.css"><link rel="stylesheet" href="../../efteranalys/reports.css"><script src="../../site-navigation.js" defer></script></head><body class="review-page"><main style="overflow-wrap:anywhere"><a href="../../">V75travet.se</a><h1>{esc(data['track'])} {data['date']} – lördagsobservation</h1><p>ATG-källtid {data['sourceAt']}, hämtad {data['retrievedAt']}. {len(reviewed)} aktiva av {total} anmälda, {total-len(reviewed)} strukna. Omsättning {data['turnoverSEK']:,.0f} kr. Spelstopp {data['startTime']}. Preliminära bedömningar före spelstopp; inga spel är lagda.</p><p>Snapshot {data['snapshotId']}. Modellpoäng är inte kalibrerade vinstchanser. Den utökade CatBoost-modellen är experimentell och marknadspåverkad; publicerade testmått gäller V85.</p><h2>Strykningar och förändringar</h2><p>Strukna: {esc(", ".join(scratches) or "inga")}.</p>{comparison_html}<h2>Prioriterade skrällar</h2>{pick_cards}<p>Urvalet följer den frysta regeln: högst tre, högst en per lopp, under 10 %, historikrank 1–6 och bästa tredjedelen i form eller klass med minst halva fältet täckt.</p><h2>Arbetsspikar och motbud</h2>{spike_cards}<p>Arbetsspik är ett systemval och ingen kalibrerad vinstchans över 50 procent.</p><h2>Modeller och marknadsbaslinje</h2><div class="table-wrap"><table><tr><th>Avd</th><th>Historisk CatBoost</th><th>Experimentell utökad CatBoost</th><th>ATG-marknad topp tre</th></tr>{''.join(model_rows)}</table></div><h2>Fullständiga teoretiska system</h2><p>Radpris {row_price:.2f} kr enligt <a href="{price_url}">ATG:s V75-regler</a>. Insatsandel 100 %. Budgettak {budget_limit:.2f} kr utifrån senast bekräftad kupong. Systemen är teoretiska.</p><div class="table-wrap"><table><tr><th>Alternativ</th><th>Val avd 1–7</th><th>Rader</th><th>Kostnad</th></tr>{system_rows}</table></div><p>Oskuret B kostar {systems['BUncut']['costSEK']-systems['A']['costSEK']:.2f} kr mer än A. För B inom A:s kostnad tas följande bort: {esc(removed_text)}. Full reservordning är fryst i analysfilen.</p><h2>Granskning av favoriter och lopp</h2>{''.join(race_reviews)}<h2>Samtliga aktiva hästar</h2><p>Historiska form- och klassproxyer, distans, spår, kusk, anmäld utrustning och risk; faktisk loppbild och dagsform kan inte verifieras i förväg.</p>{all_horses}<h2>Externa källor</h2><ul>{''.join(source_lines)}</ul><p>Oordnade grupper och olösta ties har inte gjorts om till strikt topp tre. Saknade och ej verifierade källor redovisas som sådana.</p><p><a href="{prefix}manual-review.json">Granskning av alla aktiva</a> · <a href="{prefix}analysis.json">Urval, system och reserver</a> · <a href="{prefix}models.json">Båda modellernas prognoser</a> · <a href="{prefix}market.json">Marknadsbaslinje</a> · <a href="{prefix}external-sources.json">Externa källor</a> · <a href="../../research/comparison/{data['date']}/prestart-index.json">Primärt prestart-index</a></p></main></body></html>'''
+    report = f'''<!doctype html><html lang="sv"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{esc(data['track'])} {data['date']} – slutlig förhandsuppdatering | V75travet.se</title><link rel="stylesheet" href="../../site-shell.css"><link rel="stylesheet" href="../../v75-brand.css"><link rel="stylesheet" href="../../efteranalys/reports.css"><script src="../../site-navigation.js" defer></script></head><body class="review-page"><main style="overflow-wrap:anywhere"><a href="../../">V75travet.se</a><h1>{esc(data['track'])} {data['date']} – slutlig förhandsuppdatering</h1><p>ATG-källtid {data['sourceAt']}, hämtad {data['retrievedAt']}. {len(reviewed)} aktiva av {total} anmälda, {total-len(reviewed)} strukna. Omsättning {data['turnoverSEK']:,.0f} kr. Spelstopp {data['startTime']}. Preliminära bedömningar före spelstopp; inga spel är lagda.</p><p>Snapshot {data['snapshotId']}. Modellpoäng är inte kalibrerade vinstchanser. Den utökade CatBoost-modellen är experimentell och marknadspåverkad; publicerade testmått gäller V85.</p><h2>Strykningar och förändringar</h2><p>Strukna: {esc(", ".join(scratches) or "inga")}.</p>{comparison_html}<h2>Prioriterade skrällar</h2>{pick_cards}<p>Urvalet följer den frysta regeln: högst tre, högst en per lopp, under 10 %, historikrank 1–6 och bästa tredjedelen i form eller klass med minst halva fältet täckt.</p><h2>Arbetsspikar och motbud</h2>{spike_cards}<p>Arbetsspik är ett systemval och ingen kalibrerad vinstchans över 50 procent.</p><h2>Modeller och marknadsbaslinje</h2><div class="table-wrap"><table><tr><th>Avd</th><th>Historisk CatBoost</th><th>Experimentell utökad CatBoost</th><th>ATG-marknad topp tre</th></tr>{''.join(model_rows)}</table></div><h2>Fullständiga teoretiska system</h2><p>Radpris {row_price:.2f} kr enligt <a href="{price_url}">ATG:s V75-regler</a>. Insatsandel 100 %. Budgettak {budget_limit:.2f} kr utifrån senast bekräftad kupong. Systemen är teoretiska.</p><div class="table-wrap"><table><tr><th>Alternativ</th><th>Val avd 1–7</th><th>Rader</th><th>Kostnad</th></tr>{system_rows}</table></div><p>Oskuret B kostar {systems['BUncut']['costSEK']-systems['A']['costSEK']:.2f} kr mer än A. För B inom A:s kostnad tas följande bort: {esc(removed_text)}. Full reservordning är fryst i analysfilen.</p><h2>Granskning av favoriter och lopp</h2>{''.join(race_reviews)}<h2>Samtliga aktiva hästar</h2><p>Historiska form- och klassproxyer, distans, spår, kusk, anmäld utrustning och risk; faktisk loppbild och dagsform kan inte verifieras i förväg.</p>{all_horses}<h2>Externa källor</h2><ul>{''.join(source_lines)}</ul><p>Oordnade grupper och olösta ties har inte gjorts om till strikt topp tre. Saknade och ej verifierade källor redovisas som sådana.</p><p><a href="{prefix}manual-review.json">Granskning av alla aktiva</a> · <a href="{prefix}analysis.json">Urval, system och reserver</a> · <a href="{prefix}models.json">Båda modellernas prognoser</a> · <a href="{prefix}market.json">Marknadsbaslinje</a> · <a href="{prefix}external-sources.json">Externa källor</a> · <a href="../../research/comparison/{data['date']}/prestart-index.json">Primärt prestart-index</a></p></main></body></html>'''
     (report_dir / "index.html").write_text(report, encoding="utf-8")
 
     info["overview"] = f"uppdateringar/{data['date']}/"
@@ -423,11 +421,11 @@ def main():
     home = re.sub(r'<meta name="description" content="[^"]*">', f'<meta name="description" content="Förhandsunderlag inför V75 på {esc(data["track"])} {data["date"]}.">', home, count=1)
     def replace_by_id(markup, tag, ident, value):
         return re.sub(r'(<'+tag+r'[^>]*id="'+ident+r'"[^>]*>).*?(</'+tag+r'>)', lambda m: m[1]+esc(value)+m[2], markup, count=1)
-    for tag, ident, value in (("span","hero-date",f"{date_label.upper()} {now.year}"),("span","round-track",data["track"]+"."),("dd","round-date","Lördag "+date_label),("span","round-phase","Lördagsobservation"),("dd","source-time",data["sourceAt"])):
+    for tag, ident, value in (("span","hero-date",f"{date_label.upper()} {now.year}"),("span","round-track",data["track"]+"."),("dd","round-date","Lördag "+date_label),("span","round-phase","Slutlig förhandsuppdatering"),("dd","source-time",data["sourceAt"])):
         home = replace_by_id(home, tag, ident, value)
     home = re.sub(r'(<a id="official-link" href=")[^"]*',lambda m:m[1]+esc(info["sourceUrl"]),home,count=1)
     home = re.sub(r'<div id="data-status".*?</div>', f'<div id="data-status" class="data-notice">Verifierat ATG-underlag: {len(reviewed)} aktiva. Källtid {data["sourceAt"]}.</div>', home, count=1)
-    home = re.sub(r'<p class="data-notice"><strong>.*?</p>', f'<p class="data-notice"><strong>Lördagsobservation, preliminära bedömningar.</strong> Omsättning {data["turnoverSEK"]:.0f} kr. <a href="./uppdateringar/{data["date"]}/">Lördagsrapport, system och marknadsbaslinje</a></p>', home, count=1)
+    home = re.sub(r'<p class="data-notice"><strong>.*?</p>', f'<p class="data-notice"><strong>Slutlig förhandsuppdatering.</strong> Omsättning {data["turnoverSEK"]:.0f} kr. <a href="./uppdateringar/{data["date"]}/">Lördagsrapport, system och marknadsbaslinje</a></p>', home, count=1)
     home = re.sub(r'<p class="data-notice"><a href="\./uppdateringar/[^"]+">.*?</p>', f'<p class="data-notice"><a href="./uppdateringar/{data["date"]}/">Lördagsrapport med modeller, reservordning och prissatta system →</a></p>', home, count=1)
     home = re.sub(r'<p class="data-notice">Prioriterade skrällar:.*?</p>', '<p class="data-notice">Prioriterade skrällar: ' + esc(", ".join(f"V75-{p['leg']} {p['number']} {p['name']} ({p['pct']:.2f} %)" for p in picks) or "inga enligt urvalsregeln") + '.</p>', home)
     home = re.sub(r'<p>(?:Slutliga|Preliminära) arbetsspikar:.*?</p>', '<p>Preliminära arbetsspikar: ' + esc(", ".join(f"V75-{s['leg']} {s['number']} {s['name']}" for s in spikes) or "inga enligt urvalsregeln") + '. Motbud och risker finns i korten och rapporten.</p>', home)
@@ -445,7 +443,7 @@ def main():
     end = site.index("\n", start)
     summary = (f"Aktuell arbetsyta är V75 {data['track']} {data['date']}: {data['legs']} lopp, {total} anmälda och {len(reviewed)} aktiva "
                f"är identitetskontrollerade mot ATG:s lördagssnapshot med källtid {data['sourceAt']}. Startlista, form, "
-               f"historisk CatBoost, experimentell utökad CatBoost och marknadsbaslinje är bundna till samma snapshot. Lördagsrapport med preliminära bedömningar "
+               f"historisk CatBoost, experimentell utökad CatBoost och marknadsbaslinje är bundna till samma snapshot. Slutlig förhandsrapport "
                f"finns under `uppdateringar/{data['date']}/` och primär oföränderlig frysning under `research/comparison/{data['date']}/{batch_id}/`. "
                "Historikmodellens publicerade testmått avser V85 och ska inte presenteras som separat V75-validering. Tidigare frysningar och arkiv är oförändrade.")
     site_path.write_text(site[:start] + summary + site[end:], encoding="utf-8")
