@@ -1,9 +1,307 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-19T11:09:01.588471+01:00",
-  "systemSource": "Elva inlämningskvitton från 3 oktober till 12 december 2026. V85-kupongerna har 50 % insats och V75-kupongerna 100 % insats.",
+  "checkedAt": "2026-12-19",
+  "systemSource": "Tolv inlämningskvitton från 3 oktober till 19 december 2026. V85-kupongerna har 50 % insats och V75-kupongerna 100 % insats.",
   "settlementNote": "Beräknad utdelning från kupongernas rader och ATG:s slutliga utdelningar, utan Boost. Östersundskvittot visar dessutom faktiskt utbetalt belopp. För äldre kuponger är kontoutbetalning inte verifierad. Ingen häst i de redovisade slutliga urvalen var struken. Ursprunglig reservordning och eventuell reservaktivering för Östersund är okända. Döda lopp behandlas som flera godkända vinnare i samma avdelning.",
   "rounds": [
+    {
+      "date": "2026-12-19",
+      "track": "Halmstad",
+      "gameType": "V75",
+      "gameId": "V75_2026-12-19_18_5",
+      "submittedAt": "2026-12-19 13:10",
+      "raceStartShownOnReceipt": "2026-12-19 15:00",
+      "costSEK": 810,
+      "stakeFraction": 1,
+      "rowPriceSEK": 0.6,
+      "rows": 1350,
+      "legs": [
+        {
+          "leg": 1,
+          "selected": [
+            {
+              "number": 3,
+              "name": "Wiener Sängerknabe"
+            },
+            {
+              "number": 5,
+              "name": "Paleo Boko"
+            },
+            {
+              "number": 12,
+              "name": "Wingait Stefan"
+            }
+          ],
+          "reserves": [
+            4,
+            9
+          ],
+          "winners": [
+            {
+              "number": 2,
+              "name": "Passarella Boko"
+            }
+          ],
+          "hit": false,
+          "scratchedSelected": []
+        },
+        {
+          "leg": 2,
+          "selected": [
+            {
+              "number": 1,
+              "name": "Matrix"
+            },
+            {
+              "number": 5,
+              "name": "Mellby Nosey"
+            },
+            {
+              "number": 8,
+              "name": "Out or In"
+            },
+            {
+              "number": 11,
+              "name": "Dorito Pellini"
+            },
+            {
+              "number": 15,
+              "name": "May Day"
+            }
+          ],
+          "reserves": [
+            7,
+            9
+          ],
+          "winners": [
+            {
+              "number": 3,
+              "name": "Bambola Rhyme"
+            }
+          ],
+          "hit": false,
+          "scratchedSelected": []
+        },
+        {
+          "leg": 3,
+          "selected": [
+            {
+              "number": 6,
+              "name": "Million Moni"
+            }
+          ],
+          "reserves": [
+            4,
+            9
+          ],
+          "winners": [
+            {
+              "number": 10,
+              "name": "MissMoneypennyS.F."
+            }
+          ],
+          "hit": false,
+          "scratchedSelected": []
+        },
+        {
+          "leg": 4,
+          "selected": [
+            {
+              "number": 3,
+              "name": "Notorious Jog"
+            },
+            {
+              "number": 12,
+              "name": "Altura"
+            },
+            {
+              "number": 14,
+              "name": "Henrik S.H."
+            }
+          ],
+          "reserves": [
+            13,
+            6
+          ],
+          "winners": [
+            {
+              "number": 3,
+              "name": "Notorious Jog"
+            }
+          ],
+          "hit": true,
+          "scratchedSelected": []
+        },
+        {
+          "leg": 5,
+          "selected": [
+            {
+              "number": 6,
+              "name": "I.D.Jee Jazz"
+            }
+          ],
+          "reserves": [
+            3,
+            5
+          ],
+          "winners": [
+            {
+              "number": 6,
+              "name": "I.D.Jee Jazz"
+            }
+          ],
+          "hit": true,
+          "scratchedSelected": []
+        },
+        {
+          "leg": 6,
+          "selected": [
+            {
+              "number": 2,
+              "name": "Bonus Credit"
+            },
+            {
+              "number": 3,
+              "name": "Jula Redmile Champ"
+            },
+            {
+              "number": 4,
+              "name": "Quintus Tooma"
+            },
+            {
+              "number": 5,
+              "name": "Fly Express"
+            },
+            {
+              "number": 6,
+              "name": "J.C."
+            },
+            {
+              "number": 8,
+              "name": "Kaiser Mearas"
+            }
+          ],
+          "reserves": [
+            12,
+            7
+          ],
+          "winners": [
+            {
+              "number": 12,
+              "name": "King Okay"
+            }
+          ],
+          "hit": false,
+          "scratchedSelected": []
+        },
+        {
+          "leg": 7,
+          "selected": [
+            {
+              "number": 1,
+              "name": "It's Sizzling Away"
+            },
+            {
+              "number": 5,
+              "name": "Le Peak"
+            },
+            {
+              "number": 6,
+              "name": "Mooseisloose C.C."
+            },
+            {
+              "number": 13,
+              "name": "Staro Steven"
+            },
+            {
+              "number": 15,
+              "name": "Dark Photon Face"
+            }
+          ],
+          "reserves": [
+            14,
+            10
+          ],
+          "winners": [
+            {
+              "number": 1,
+              "name": "It's Sizzling Away"
+            }
+          ],
+          "hit": true,
+          "scratchedSelected": []
+        }
+      ],
+      "payouts": {
+        "5": {
+          "amountSEK": 293,
+          "jackpot": false
+        },
+        "6": {
+          "amountSEK": 7678,
+          "jackpot": false
+        },
+        "7": {
+          "amountSEK": 2133545,
+          "jackpot": false
+        }
+      },
+      "hits": 3,
+      "winningRows": {
+        "5": 0,
+        "6": 0,
+        "7": 0
+      },
+      "prizeSEK": 0,
+      "netSEK": -810,
+      "sourceUrl": "https://www.atg.se/spel/2026-12-19/V75/halmstad/resultat",
+      "resultUrl": "https://www.atg.se/spel/2026-12-19/V75/halmstad/resultat",
+      "receiptSource": "Användarens inlämningskvitto mottaget 19 december 2026; avläst från bild.",
+      "sourceEvidence": "ATG:s officiella avslutade omgång och resultatlistor för alla sju avdelningar kontrollerade 19 december. Omsättning och systemantal på resultatsidan senast uppdaterade 17:36.",
+      "sourceCapturedAt": "2026-12-19",
+      "stakeEvidence": "1 350 rader × 0,60 kr = 810 kr (100 % insats).",
+      "reserveActivation": [],
+      "scratchedByLeg": [
+        {
+          "leg": 1,
+          "numbers": [
+            1
+          ]
+        },
+        {
+          "leg": 2,
+          "numbers": [
+            14
+          ]
+        },
+        {
+          "leg": 3,
+          "numbers": []
+        },
+        {
+          "leg": 4,
+          "numbers": [
+            15
+          ]
+        },
+        {
+          "leg": 5,
+          "numbers": []
+        },
+        {
+          "leg": 6,
+          "numbers": []
+        },
+        {
+          "leg": 7,
+          "numbers": [
+            11
+          ]
+        }
+      ],
+      "selectionBasis": "Inlämnad kupong. Samtliga valda hästar startade; ingen reserv aktiverades.",
+      "payoutEvidence": "ATG:s slutliga utdelning, noll vinstgivande rader. Kontoutbetalning ej separat verifierad."
+    },
     {
       "date": "2026-12-12",
       "track": "Östersund",
@@ -213,15 +511,15 @@
       ],
       "payouts": {
         "5": {
-          "amountSEK": 22.0,
+          "amountSEK": 22,
           "jackpot": false
         },
         "6": {
-          "amountSEK": 154.0,
+          "amountSEK": 154,
           "jackpot": false
         },
         "7": {
-          "amountSEK": 10764.0,
+          "amountSEK": 10764,
           "jackpot": false
         }
       },
@@ -483,15 +781,15 @@
       ],
       "payouts": {
         "5": {
-          "amountSEK": 126.0,
+          "amountSEK": 126,
           "jackpot": false
         },
         "6": {
-          "amountSEK": 2246.0,
+          "amountSEK": 2246,
           "jackpot": false
         },
         "7": {
-          "amountSEK": 1046734.0,
+          "amountSEK": 1046734,
           "jackpot": false
         }
       },
@@ -501,7 +799,7 @@
         "6": 0,
         "7": 0
       },
-      "prizeSEK": 0.0,
+      "prizeSEK": 0,
       "netSEK": -921.6,
       "reviewUrl": "../efteranalys/2026-12-05/",
       "sourceUrl": "https://www.atg.se/services/racinginfo/v1/api/games/V75_2026-12-05_6_5",
@@ -751,15 +1049,15 @@
       ],
       "payouts": {
         "5": {
-          "amountSEK": 0.0,
+          "amountSEK": 0,
           "jackpot": true
         },
         "6": {
-          "amountSEK": 46.0,
+          "amountSEK": 46,
           "jackpot": false
         },
         "7": {
-          "amountSEK": 3538.0,
+          "amountSEK": 3538,
           "jackpot": false
         }
       },
@@ -769,8 +1067,8 @@
         "6": 5,
         "7": 0
       },
-      "prizeSEK": 230.0,
-      "netSEK": -970.0,
+      "prizeSEK": 230,
+      "netSEK": -970,
       "reviewUrl": "../efteranalys/2026-11-28/",
       "sourceUrl": "https://www.atg.se/services/racinginfo/v1/api/games/V75_2026-11-28_5_5",
       "sourceSha256": "b049b02a76667d7fd97830cabbdb13d9987ab894046e864b53ec85a1b0062ed8",
